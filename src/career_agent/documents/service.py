@@ -10,7 +10,7 @@ from career_agent.documents.resume import TAILOR_INSTRUCTIONS, ResumeDocument, R
 from career_agent.domain.models import Job
 from career_agent.domain.profile import CandidateProfile
 
-PROMPT_VERSION = "resume-v1"
+PROMPT_VERSION = "resume-v2"
 
 
 class ResumeRejected(Exception):

@@ -403,3 +403,28 @@ def test_india_jobs_unaffected_by_authorization_wording():
     )
     assert r.gate is Gate.PASS
     assert gate_in(job(locs=("Remote, India",), workplace="REMOTE")).gate is Gate.PASS
+
+
+def test_overlong_model_fields_are_trimmed_not_rejected():
+    """Live: 2 of 20 answers were discarded for exceeding length limits."""
+    raw = assessment().model_dump()
+    raw["technical"]["rationale"] = "x" * 2000
+    raw["requirements"] = [
+        {"requirement": "r" * 500, "must_have": False, "status": "met", "evidence_fact_ids": []}
+    ] * 30
+    a = MatchAssessment.model_validate(raw)
+    assert len(a.technical.rationale) == 400 and len(a.requirements) == 15 and len(a.requirements[0].requirement) == 200
+
+
+def test_double_strike_reviews_are_not_sent_to_the_model():
+    from career_agent.matching.prefilter import worth_matching
+
+    r = gate_in(job(title="Senior Backend Engineer", locs=("London",), desc="Java"))
+    assert r.gate is Gate.REVIEW and not worth_matching(r, INDIA_ONLY)
+    assert worth_matching(gate_in(job(locs=("London",))), INDIA_ONLY)
+
+
+def test_model_is_told_candidate_location_and_authorization():
+    svc, backend, _ = service([good()])
+    svc.evaluate(job(), company())
+    assert "Work authorization:" in backend.calls[0]["prompt"] and "Based in Pune, India" in backend.calls[0]["prompt"]

@@ -20,7 +20,7 @@ VOCAB: set[str] = set()
 
 def tailoring(**kw):
     base = {
-        "summary": [{"fact_id": "E1.1", "text": "Built Java 21 and Spring Boot microservices on Apache Kafka."}],
+        "summary": [{"fact_id": "E1.2", "text": "Built an internal AI agent portal using Google ADK and MCP."}],
         "roles": [
             {
                 "role_id": "E1",
@@ -193,3 +193,35 @@ def test_service_rejects_unextractable_pdf(monkeypatch):
     svc = ResumeService(LLMGateway(FakeBackend([]), InMemoryStore(), clock=lambda: NOW), PROFILE)
     with pytest.raises(ResumeRejected):
         svc.baseline()
+
+
+# ---------------- live-run regressions (2026-12-13) ----------------
+
+
+def test_dropping_attribution_words_is_caught():
+    """Live: 'contributing to approximately EUR 200K' was rephrased as 'driving approximately EUR 200K'."""
+    src = "Developed a platform, contributing to approximately 200K in annual savings."
+    assert any(
+        p.startswith("dropped_attribution")
+        for p in check_line("Developed a platform, driving approximately 200K in annual savings.", src, VOCAB)
+    )
+    assert check_line("Developed a platform contributing to approximately 200K in yearly savings.", src, VOCAB) == []
+
+
+def test_summary_may_not_repeat_a_bullet():
+    t = tailoring(summary=[{"fact_id": "E1.1", "text": FACTS["E1.1"].text}])
+    doc = build_document(PROFILE, t)
+    assert doc.summary == [] and "summary_repeats_bullet:E1.1 -> dropped" in doc.violations
+
+
+def test_one_page_caps_per_role_kind_and_projects():
+    many = [{"fact_id": f, "text": FACTS[f].text} for f in ("I1.1",)] * 1
+    t = tailoring(
+        roles=[
+            {"role_id": "E1", "bullets": [{"fact_id": f, "text": FACTS[f].text} for f in ("E1.1", "E1.2", "E1.3")]},
+            {"role_id": "I1", "bullets": many},
+        ],
+        projects=[{"fact_id": "P1.1", "text": FACTS["P1.1"].text}] * 3,
+    )
+    doc = build_document(PROFILE, t)
+    assert len(doc.projects) <= 2 and all(len(rb.bullets) <= 5 for rb in doc.roles)

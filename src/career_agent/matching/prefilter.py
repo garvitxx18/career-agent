@@ -195,6 +195,7 @@ MODEL_RESOLVABLE_REVIEW = (
     "official_url_unverified",
     "visa_sponsorship_needed",  # owner is open to relocation with sponsorship; fit is still worth knowing
 )
+STRIKES = ("requires_", "senior_title_no_stated_years", "visa_sponsorship_needed")
 OWNER_ONLY_REVIEW = ("remote_region_restricted", "location_outside_preferences", "work_authorization_mentioned")
 
 
@@ -210,5 +211,10 @@ def worth_matching(result: PrefilterResult, profile: CandidateProfile) -> bool:
         return False
     owner_only = [r for r in result.reasons if r.startswith(OWNER_ONLY_REVIEW)]
     if owner_only and not profile.work_authorization.known():
+        return False
+    # Two independent strikes (e.g. needs a visa AND 5+ years / senior) cannot reach a good tier:
+    # live run 2026-12-13 spent 15/20 calls on such jobs, all ending SKIP.
+    strikes = sum(1 for r in result.reasons if r.startswith(STRIKES))
+    if strikes >= 2:
         return False
     return all(r.startswith(MODEL_RESOLVABLE_REVIEW + OWNER_ONLY_REVIEW) for r in result.reasons)

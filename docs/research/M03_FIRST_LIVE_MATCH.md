@@ -27,3 +27,19 @@ Main skip reasons: title excluded (1,117), title not a target role (560), ≥6 y
 ## Observations for tuning (not yet changed)
 - The registry's confirmed boards are mostly US/EU-heavy: only 12 of 1,817 jobs passed. India-centric boards (Razorpay, PhonePe, Postman, Groww) need their tokens verified (`make capture` probes them).
 - No PRIORITY results. Experience is capped at 80 when a posting states no years, so the best achievable is ≈ 87 with near-perfect other categories. This is intentional for now; recalibrate after the golden set.
+
+---
+
+## Run 3 (02:57 IST): work authorization applied + first live tailored resume
+
+**Match (20 calls, $0.064):** 64 foreign-only remote jobs skipped by work authorization; 57 foreign on-site jobs sent to review as `visa_sponsorship_needed`. Top: GitLab Enterprise Applications Developer, Enterprise AI (Bangalore) 82.5 STANDARD; Databricks Software Engineer – Backend 82.0 (REVIEW, visa).
+
+**Defects → fixed in the commit after 229aa83:**
+1. 15 of 20 calls went to jobs with two strikes (visa + senior/5+ years); all ended SKIP. `worth_matching` now excludes ≥2 strikes.
+2. 2 of 20 answers were discarded for exceeding length limits. Model output is now trimmed, not rejected (match and resume schemas).
+3. The model marked "Remote – India eligibility" as unknown because it wasn't told the candidate's location or authorization. These are now given as trusted context (match-v3).
+
+**Resume (gemini-3.8-flash, 6,687 tokens, $0.029):** all employers, dates and metrics correct; 1 line correctly reverted (a new acronym).
+4. **Claim inflation not caught by v1 checks:** an attribution phrase ("contributing to") was replaced by a stronger verb ("driving"). New `dropped_attribution` check: hedge/attribution words in the source must survive the rephrase.
+5. The summary repeated three bullets and introduced a self-label not in the facts. Summary lines may no longer reuse bullet facts (max 2, under 200 chars), and the instructions forbid labels not in the facts.
+6. 2 pages: every bullet was kept. Caps: 5 bullets for employment, 2 per internship, 2 projects (resume-v2).

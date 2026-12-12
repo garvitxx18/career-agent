@@ -12,14 +12,37 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from typing import Annotated, Any
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, BeforeValidator
 
 from career_agent.domain.profile import CandidateProfile, Fact, Role
 
-MAX_ROLE_BULLETS = 6
-MAX_PROJECTS = 3
-MAX_SUMMARY = 3
+MAX_ROLE_BULLETS = 6  # schema bound; per-kind caps below keep it to about one page
+CAP_BULLETS = {"employment": 5, "internship": 2}
+MAX_PROJECTS = 2
+MAX_SUMMARY = 2
+MAX_SUMMARY_CHARS = 200
+# Attribution/hedge wording that limits a claim. If the source has it, the rephrase must keep it:
+# live run 2026-12-13 turned "contributing to approximately €200K" into "driving approximately €200K".
+HEDGES = (
+    "contribut",
+    "approximately",
+    "approx",
+    "around",
+    "about",
+    "support",
+    "help",
+    "assist",
+    "with the",
+    "as part of",
+    "part of",
+    "co-",
+    "jointly",
+    "collaborat",
+    "partially",
+    "participat",
+)
 _NUM = re.compile(r"[€$₹]?\d+(?:[.,]\d+)*\s*(?:%|\+|k\b|K\b|x\b|/10)?")
 _WORD = re.compile(r"[A-Za-z][A-Za-z0-9+#./-]*")
 # Lower-case technology words that must not appear unless the source has them.
@@ -35,35 +58,48 @@ TECH_LEXICON = frozenset(
 # ---------- model output (untrusted) ----------
 
 
+def _trim(n: int) -> BeforeValidator:
+    """Trim over-long model output instead of discarding the whole answer."""
+
+    def f(v: Any) -> Any:
+        return v[:n] if isinstance(v, str | list) else v
+
+    return BeforeValidator(f)
+
+
 class Line(BaseModel):
     fact_id: str
-    text: str = Field(max_length=320)
+    text: Annotated[str, _trim(400)]  # length is judged by check_line ("padded")
 
 
 class RoleBullets(BaseModel):
     role_id: str
-    bullets: list[Line] = Field(max_length=MAX_ROLE_BULLETS)
+    bullets: Annotated[list[Line], _trim(MAX_ROLE_BULLETS)]
 
 
 class SkillPick(BaseModel):
     group_id: str  # S.<category>
-    items: list[str] = Field(max_length=12)
+    items: Annotated[list[str], _trim(12)]
 
 
 class ResumeTailoring(BaseModel):
-    summary: list[Line] = Field(max_length=MAX_SUMMARY)
-    roles: list[RoleBullets]
-    projects: list[Line] = Field(max_length=MAX_PROJECTS)
-    skills: list[SkillPick] = Field(max_length=6)
-    award_ids: list[str] = Field(max_length=5)
+    summary: Annotated[list[Line], _trim(MAX_SUMMARY)]
+    roles: Annotated[list[RoleBullets], _trim(8)]
+    projects: Annotated[list[Line], _trim(MAX_PROJECTS)]
+    skills: Annotated[list[SkillPick], _trim(6)]
+    award_ids: Annotated[list[str], _trim(5)]
 
 
 TAILOR_INSTRUCTIONS = (
-    "Tailor a one-page resume for the job using ONLY the candidate facts. For each role id, choose and order the "
-    f"most relevant achievement facts (max {MAX_ROLE_BULLETS}) that belong to that role, citing fact_id. You may "
+    "Tailor a ONE-PAGE resume for the job using ONLY the candidate facts. For each role id, choose and order the "
+    f"most relevant achievement facts that belong to that role (max {CAP_BULLETS['employment']} for employment, "
+    f"{CAP_BULLETS['internship']} per internship), citing fact_id. Keep attribution words exactly "
+    "(contributing to, supported, helped, with the X team, approximately). You may "
     "lightly rephrase for clarity and to mirror the job's vocabulary ONLY where the fact already supports it. Never "
     "add numbers, technologies, employers, clients, titles, scope or outcomes that are not in that exact fact. "
-    f"Write up to {MAX_SUMMARY} summary lines, each citing the single fact it is based on. Pick up to {MAX_PROJECTS} "
+    f"Write up to {MAX_SUMMARY} short summary lines (under {MAX_SUMMARY_CHARS} characters) based on facts NOT used "
+    "as bullets, each citing its fact; never describe the candidate with titles or labels not in the facts. "
+    f"Pick up to {MAX_PROJECTS} "
     "projects, skill items copied exactly from the S.* groups (most relevant first), and relevant award ids. "
     "No keyword stuffing, no invisible text, no first person."
 )
@@ -135,6 +171,9 @@ def check_line(text: str, source: Fact | str, vocabulary: set[str]) -> list[str]
         problems.append(f"new_terms:{sorted(new_terms)}")
     if len(text) > max(len(src) * 1.35, len(src) + 60):
         problems.append("padded")
+    lost = [h for h in HEDGES if h in src.lower() and h not in text.lower()]
+    if lost:
+        problems.append(f"dropped_attribution:{lost}")
     if not text.strip():
         problems.append("empty")
     return problems
@@ -191,6 +230,8 @@ def build_document(profile: CandidateProfile, tailoring: ResumeTailoring | None 
             return None
         problems = check_line(line.text, fact, vocab)
         used.add(line.fact_id)
+        if parent is None and len(line.text) > MAX_SUMMARY_CHARS and allowed_kinds != {"project"}:
+            problems.append("summary_too_long")
         if problems:
             violations.append(f"{line.fact_id}:" + ";".join(problems) + " -> verbatim")
             return (fact.fact_id, fact.text)
@@ -221,14 +262,20 @@ def build_document(profile: CandidateProfile, tailoring: ResumeTailoring | None 
         for r in profile.roles:  # order and identity always from the profile
             chosen = by_role.get(r.fact_id)
             lines = [accept(b, {"achievement"}, parent=r.fact_id) for b in (chosen.bullets if chosen else [])]
-            bullets = [x for x in lines if x]
+            bullets = [x for x in lines if x][: CAP_BULLETS[r.kind]]
             if not bullets:  # never drop a role from the history
                 bullets = [(f.fact_id, f.text) for f in profile.facts if f.parent == r.fact_id][:2]
             roles.append(RoleBlock(r, bullets))
-        summary = [
-            x for x in (accept(s, {"achievement", "project", "education", "award"}) for s in tailoring.summary) if x
-        ]
-        projects = [x for x in (accept(p, {"project"}) for p in tailoring.projects) if x]
+        bullet_ids = {f for rb in roles for f, _ in rb.bullets}
+        summary = []
+        for s_line in tailoring.summary[:MAX_SUMMARY]:
+            if s_line.fact_id in bullet_ids:  # a summary that repeats a bullet adds nothing
+                violations.append(f"summary_repeats_bullet:{s_line.fact_id} -> dropped")
+                continue
+            x = accept(s_line, {"achievement", "project", "education", "award"})
+            if x:
+                summary.append(x)
+        projects = [x for x in (accept(p, {"project"}) for p in tailoring.projects) if x][:MAX_PROJECTS]
         skills = []
         groups = profile.skill_ids()
         for pick in tailoring.skills:
