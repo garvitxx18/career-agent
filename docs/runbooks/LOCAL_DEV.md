@@ -3,7 +3,7 @@
 ## One-time setup
 ```bash
 brew install uv            # or: curl -LsSf https://astral.sh/uv/install.sh | sh
-brew install --cask temurin   # Java, needed only for the Firestore emulator
+brew install --cask temurin   # Java 25+, needed only for the Firestore emulator
 gcloud components install cloud-firestore-emulator beta
 git clone https://github.com/garvitxx18/career-agent && cd career-agent
 make setup

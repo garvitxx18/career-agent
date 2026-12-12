@@ -1,0 +1,12 @@
+# Extend the default gitleaks rules. Allowlist is path-scoped and narrow:
+# only the redaction test, whose synthetic token shapes exist to prove we redact them.
+title = "career-agent gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Synthetic token shapes used by redaction tests (no real credentials)"
+paths = [
+  '''^tests/unit/test_ids_redaction_registry_api\.py$''',
+]

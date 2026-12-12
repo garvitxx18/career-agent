@@ -37,7 +37,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "21"
+          java-version: "25"  # Firestore emulator requires Java 25+
       - uses: google-github-actions/setup-gcloud@v2
         with:
           install_components: "beta,cloud-firestore-emulator"
