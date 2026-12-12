@@ -38,6 +38,8 @@ def main() -> int:
     ap.add_argument("--max-llm", type=int, default=15, help="max jobs sent to the model")
     ap.add_argument("--model", default="gemini-3.5-flash-lite")
     ap.add_argument("--companies", nargs="*", help="limit to these company ids")
+    ap.add_argument("--audit", type=int, default=0, help="print N sample titles per skip/review reason")
+    ap.add_argument("--no-llm", action="store_true", help="discovery + prefilter only (free)")
     args = ap.parse_args()
     project = os.environ.get("CA_GCP_PROJECT") or Settings().gcp_project  # env var, else .env
     if not project:
@@ -72,6 +74,29 @@ def main() -> int:
     print(f"\n== prefilter == {len(jobs)} open jobs -> {dict(counts)}")
     print("primary skip reasons:", skip_reasons.most_common(6))
     print("review reasons:", review_reasons.most_common(6))
+
+    if args.audit:
+        import random
+
+        rng = random.Random(42)  # noqa: S311 - sampling for display, not security
+        buckets: dict[str, list[str]] = {}
+        for j, g in gates:
+            if g.gate is Gate.PASS:
+                key = "PASS"
+            elif g.gate is Gate.SKIP:
+                key = "SKIP " + g.reasons[0].split(":")[0]
+            else:
+                key = "REVIEW " + g.reasons[0].split(":")[0]
+            buckets.setdefault(key, []).append(f"{j.company_id}: {j.title} [{', '.join(j.locations)[:40]}]")
+        for key in sorted(buckets):
+            items = buckets[key]
+            print(f"\n-- {key} ({len(items)}) --")
+            for t in rng.sample(items, min(args.audit, len(items))):
+                print("   ", t[:110])
+
+    if args.no_llm:
+        fetcher.close()
+        return 0
 
     candidates = [j for j, g in gates if g.gate is Gate.PASS] + [j for j, g in gates if g.gate is Gate.REVIEW]
     candidates = candidates[: args.max_llm]
