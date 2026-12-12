@@ -16,5 +16,5 @@
 3. Thinking tokens make the Flash tier about 15× the cost of Flash-Lite per call. Cap thinking for Flash calls; use Flash-Lite for screening (ADR-0006).
 4. Holistic scores diverged (45/70/75) on identical input. **Design consequence:** the model gives per-category ratings with cited fact ids, and the final score is computed deterministically with the charter's weights. It is never a raw model "fit score".
 
-## Pending
-- Vertex AI data caching disable (runbook step E) not yet confirmed.
+## Project settings
+- Vertex AI data caching disabled for `career-agent-dev-gp27` (PATCH cacheConfig, done=true, 2026-12-13).

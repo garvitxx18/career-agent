@@ -180,6 +180,17 @@ def test_repost_detected(env):
     assert new.repost_of is not None and "possible_repost" in new.needs_review
 
 
+def test_identical_open_jobs_flagged_as_duplicates(env):
+    """Live finding: one employer posted the same role twice under different job ids."""
+    svc, adapter, _, _ = env
+    adapter.postings.append(posting(50, title="SRE"))  # same content as posting 3, different job
+    r = svc.run_company("acme")
+    jobs = {j.canonical_key: j for j in svc.jobs("acme")}
+    dup = [j for j in jobs.values() if j.duplicate_of]
+    assert len(dup) == 1 and "possible_duplicate" in dup[0].needs_review
+    assert r.counts[Outcome.NEW] == 3
+
+
 def test_kill_switch_blocks_fetch(env):
     svc, adapter, store, _ = env
     SettingsService(store).pause(Actor.OWNER)

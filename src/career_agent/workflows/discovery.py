@@ -190,7 +190,7 @@ class DiscoveryService:
             )
             for p in group
         ]
-        repost_of = self._find_repost(company.company_id, fingerprint, job_id)
+        repost_of, duplicate_of = self._find_same_content(company.company_id, fingerprint, job_id)
 
         def _tx(tx: Transaction) -> Outcome:
             doc = tx.get(JOBS, job_id)
@@ -222,8 +222,11 @@ class DiscoveryService:
                     last_verified_at=now,
                     feed_misses={feed_key: 0} if feed_key else {},
                     repost_of=repost_of,
+                    duplicate_of=duplicate_of,
                     sources=new_sources,
-                    needs_review=review + (["possible_repost"] if repost_of else []),
+                    needs_review=review
+                    + (["possible_repost"] if repost_of else [])
+                    + (["possible_duplicate"] if duplicate_of else []),
                 )
                 tx.create(JOBS, job_id, job.to_doc())
                 _audit(tx, now, "job_discovered", job_id, f"{feed_key or kind}")
@@ -284,11 +287,17 @@ class DiscoveryService:
 
         return self._store.run_transaction(_tx)
 
-    def _find_repost(self, company_id: str, fingerprint: str, job_id: str) -> str | None:
+    def _find_same_content(self, company_id: str, fingerprint: str, job_id: str) -> tuple[str | None, str | None]:
+        """(repost_of: a CLOSED job with same content, duplicate_of: an OPEN one)."""
+        repost, dup = None, None
         for doc in self._store.list_where(JOBS, "fingerprint", fingerprint, limit=20):
-            if doc.get("company_id") == company_id and doc.get("job_id") != job_id and not doc.get("is_open"):
-                return str(doc["job_id"])
-        return None
+            if doc.get("company_id") != company_id or doc.get("job_id") == job_id:
+                continue
+            if doc.get("is_open"):
+                dup = dup or str(doc["job_id"])
+            else:
+                repost = repost or str(doc["job_id"])
+        return repost, dup
 
     # ----------------------------------------------------------- manual import
 

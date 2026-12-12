@@ -1,0 +1,1573 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8805655002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6523784002,
+   "location": {
+    "name": "Tokyo, Japan"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks Japan K.K.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Field Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8805655002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "CSQ427R266",
+   "title": "デリバリーソリューションアーキテクト",
+   "company_name": "Databricks",
+   "first_published": "2026-09-16T09:11:57-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;Req ID: CSQ427R266&lt;br&gt;Location: Tokyo, Japan&lt;/p&gt;\n&lt;p&gt;Databricksは、お客様がAIプラットフォームを活用して、世界で最も難しいなデータに関する課題を解決できるよう支援することをミッションとしています。デリバリーソリューションアーキテクト（DSA）は、この重要なミッションにおいて、セールスおよびフィールド・エンジニアリングチームと協力し、お客様のDatabricksプラットフォームの導入と利用拡大を加速させる重要な役割を担います。DSAとして、お客様がすでに導入を決定したDatabricksのワークロードについて、お客様がプラットフォームから最大限の価値と投資対効果を得られるよう、技術的な指導とサポートを提供し、お客様の成功を確実にします。特に、複雑な課題を抱えるお客様に対して、より重点的かつ技術的な責任を持って支援を行います。&lt;br&gt;このポジションは、技術とビジネスの両面を兼ね備えたハイブリッドな役割です。担当するお客様とユースケースにおいて、成長を推進します。ビジネス面では、お客様の意思決定者と関係を構築し、他の専門チームと連携しながら、Databricksが実行できる計画や戦略を策定・推進します。技術面ではDatabricksの全製品における、お客様導入後の技術的なリーダーとなります。組織内のあらゆるレベルの人々と、技術的な専門知識を活かしてコミュニケーションをとる能力が求められます。&lt;/p&gt;\n&lt;p&gt;あなたがもたらす影響 :&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;戦略的アカウントにおける複雑なユースケースおよび複数のワークストリーム全体で、技術的な実行戦略を定義し、影響を与える。&lt;/li&gt;\n&lt;li&gt;お客様のテクニカルリードやアーキテクトにとって信頼される技術アドバイザーとなり、アーキテクチャの議論をリードし、技術的な意思決定をガイドする。&lt;/li&gt;\n&lt;li&gt;パフォーマンス、コスト、信頼性、長期的なニーズのバランスを取りながら、安全かつガバナンスの効いたスケーラブルなDatabricksアーキテクチャを設計する。&lt;/li&gt;\n&lt;li&gt;お客様の成果を加速させる実用的なソリューション、プロトタイプ、再利用可能な技術資産を構築・実証する。&lt;/li&gt;\n&lt;li&gt;プラットフォームの成熟度とスケーリングのニーズを予測し、セキュリティ、ガバナンス、運用の卓越性に関するベストプラクティスを確立する。&lt;/li&gt;\n&lt;li&gt;アーキテクチャに影響を与え、デリバリーの障害を取り除き、技術的な実行をビジネス成果に結びつけることで、プラットフォームの採用と利用を促進する。&lt;/li&gt;\n&lt;li&gt;Databricks、お客様、導入チームと連携し、リソースの調整、リスク管理、デリバリーの加速を行う。&lt;/li&gt;\n&lt;li&gt;同僚を指導し、組織全体で活用できる再利用可能な技術ガイダンス、フレームワーク、およびイネーブルメントに貢献する。&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;必要な条件/経験:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;ソリューションアーキテクト、ソリューションエンジニアリング、技術コンサルティング、プロフェッショナルサービス、データエンジニアリング、または関連する技術的役割における5年以上の経験&lt;/li&gt;\n&lt;li&gt;複雑な顧客のユースケースや複数のワークストリーム全体で、技術戦略やアーキテクチャに影響を与えた経験&lt;/li&gt;\n&lt;li&gt;Python、SQL、または類似の言語における高いコーディング能力と、技術的ソリューションの構築、デバッグ、検証を行う能力&lt;/li&gt;\n&lt;li&gt;分散データシステム、データエンジニアリング、分析、データウェアハウジング、AI/ML、および最新のクラウドアーキテクチャに関する深い理解&lt;/li&gt;\n&lt;li&gt;安全でガバナンスが効き、スケーラブルかつ本番環境に対応したデータソリューションを設計した経験&lt;/li&gt;\n&lt;li&gt;不明確な技術的問題を解決し、トレードオフを評価し、構造化された分析や実験を通じてソリューションを検証する能力&lt;/li&gt;\n&lt;li&gt;技術リード、アーキテクト、および顧客のシニアステークホルダーとのアーキテクチャ議論をリードした経験&lt;/li&gt;\n&lt;li&gt;セキュリティ、ガバナンス、パフォーマンス、信頼性、コスト最適化など、プラットフォームの運用上の卓越性に関する深い理解&lt;/li&gt;\n&lt;li&gt;技術的リーダーシップを通じて、顧客の採用、利用、そして測定可能なビジネス成果を促進した実績&lt;/li&gt;\n&lt;li&gt;強力なステークホルダーマネジメントおよび部門横断的なリーダーシップスキル（正式な権限なしでチームを調整する能力を含む）&lt;/li&gt;\n&lt;li&gt;コンピュータサイエンス、工学、または同等の分野における学士号&lt;/li&gt;\n&lt;li&gt;日本語の完全な専門的習熟度が必須&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;望ましい経験/スキル&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Databricksの経験または認定資格&lt;/li&gt;\n&lt;li&gt;AI/ML、データエンジニアリング、ストリーミング、データウェアハウジング、ガバナンス、マイグレーションなどの技術分野における専門知識の構築&lt;/li&gt;\n&lt;li&gt;AWS、Azure、またはGCPおよび本番環境でのクラウドデプロイメントの経験&lt;/li&gt;\n&lt;li&gt;チーム全体で活用できる、再利用可能な技術フレームワーク、デモ、またはイネーブルメント（支援策）を作成した経験&lt;/li&gt;\n&lt;li&gt;ビジネスレベルの英語力があれば尚可&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;選考プロセス:&lt;/strong&gt; Recruiter Screen → Hiring Manager Screen → Design &amp;amp; Architecture → Vibe Coding → Build, Demo &amp;amp; Delivery → Reference Check&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;出張:&lt;/strong&gt; 必要に応じて最大30%程度&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on &lt;a href=&quot;https://www.linkedin.com/company/databricks&quot;&gt;LinkedIn&lt;/a&gt;, &lt;a href=&quot;https://x.com/databricks&quot;&gt;X&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/@Databricks&quot;&gt;YouTube&lt;/a&gt;, and &lt;a href=&quot;https://www.instagram.com/databricksinc/?hl=en&quot;&gt;Instagram",
+   "departments": [
+    {
+     "id": 4001270002,
+     "name": "Delivery Solutions Architects",
+     "child_ids": [],
+     "parent_id": 4069106002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4029277002,
+     "name": "Tokyo, Japan",
+     "location": "Tokyo, Japan",
+     "child_ids": [],
+     "parent_id": 4033856002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6918763002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 5632983002,
+   "location": {
+    "name": "Bengaluru, India; Mumbai, India"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks India Private Limited",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Sales"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 6918763002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "P-985",
+   "title": "Account Executive ",
+   "company_name": "Databricks",
+   "first_published": "2023-12-12T05:19:55-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;As an Account Executive your mission will be to help further build our India business, which is one of our fastest growing markets in APJ. The Databricks Sales Team is driving growth through strategic and innovative partnership with our customers, helping businesses thrive by solving the world&#39;s toughest problems with our solutions. You will be inspiring and guiding customers on their data journey, making organisations more collaborative and productive than ever before. You will play an important role in the business in India, with the opportunity to strategically build your territory in close partnership with the business leaders. Using your passion with technology and drive to build, you will help businesses all across India reach their full potential, through the power of Databricks Data Intelligence Platform.&lt;/p&gt;\n&lt;p&gt;You know how to sell innovation and change and can guide deals forward to compress decision cycles. You love understanding a product in-depth and are passionate about communicating its value to customers and partners. Always prospecting for new opportunities, you will close new accounts while growing our business in existing accounts.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Prospect for new customers&lt;/li&gt;\n&lt;li&gt;Assess your existing customers and develop a strategy to identify and engage all buying centres&lt;/li&gt;\n&lt;li&gt;Use a solution approach to selling and creating value for customers&lt;/li&gt;\n&lt;li&gt;Identify the most viable use cases in each account to maximise Databricks&#39; impact&lt;/li&gt;\n&lt;li&gt;Orchestrate and work with teams to maximise the impact of the Databricks ecosystem on your territory&lt;/li&gt;\n&lt;li&gt;Build value with all engagements to promote successful negotiations and close&lt;/li&gt;\n&lt;li&gt;Promote the Databricks enterprise cloud data platform&lt;/li&gt;\n&lt;li&gt;Be customer-focused by delivering technical and business results using the Databricks&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;Data Intelligence Platform&lt;/li&gt;\n&lt;li&gt;Promote Teamwork&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You have previously worked in an early-stage company and you know how to navigate and be successful in a fast-growing organisation&lt;/li&gt;\n&lt;li&gt;5+ years of sales experience in SaaS/PaaS, or Big Data companies&lt;/li&gt;\n&lt;li&gt;Prior customer relationships with CIOs and important decision-makers&lt;/li&gt;\n&lt;li&gt;Simply articulate intricate cloud technologies and big data&lt;/li&gt;\n&lt;li&gt;3+ years of experience exceeding sales quotas&lt;/li&gt;\n&lt;li&gt;Success closing new accounts while upselling existing accounts&lt;/li&gt;\n&lt;li&gt;Bachelor&#39;s Degree&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on &lt;a href=&quot;https://www.linkedin.com/company/databricks&quot;&gt;LinkedIn&lt;/a&gt;, &lt;a href=&quot;https://x.com/databricks&quot;&gt;X&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/@Databricks&quot;&gt;YouTube&lt;/a&gt;, and &lt;a href=&quot;https://www.instagram.com/databricksinc/?hl=en&quot;&gt;Instagram&lt;/a&gt;.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Benefits&lt;br&gt;&lt;br&gt;&lt;/strong&gt;&lt;/span&gt;At Databricks, we striv",
+   "departments": [
+    {
+     "id": 4003092002,
+     "name": "Enterprise Sales",
+     "child_ids": [],
+     "parent_id": 4001021002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056342002,
+     "name": "Mumbai, India",
+     "location": "Mumbai, India",
+     "child_ids": [],
+     "parent_id": 4033855002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8880398002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6556277002,
+   "location": {
+    "name": "Seoul, South Korea"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks Korea LLC",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Sales"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8880398002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "SLSQ128R18",
+   "title": "Account Executive - Digital Native",
+   "company_name": "Databricks",
+   "first_published": "2026-11-01T10:09:56-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;SLSQ128R18&lt;/p&gt;\n&lt;p data-path-to-node=&quot;7&quot;&gt;As part of our accelerating growth, Databricks is looking for a dynamic Digital Native Account Executive to join our team in Seoul, Korea. In this role, your primary mission will be to identify, acquire, and expand business opportunities within Korea’s most innovative digital native companies, including high-growth startups, scale-ups, and tech unicorns.&lt;/p&gt;\n&lt;p data-path-to-node=&quot;8&quot;&gt;You know how to navigate the fast-paced buying cycles of modern engineering cultures,&lt;span class=&quot;&quot;&gt; understand complex tech stacks in-depth,&lt;/span&gt; and clearly articulate business and architectural value to both technical leaders and executive stakeholders. You will work closely with cross-functional teams and ecosystem partners to deliver tailored solutions that address high-scale data and AI challenges, closing new accounts while expanding usage within existing customers.&lt;/p&gt;\n&lt;p data-path-to-node=&quot;8&quot;&gt;You will report to the Director of Sales, Korea.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;10,0,0&quot;&gt;Evangelize the Databricks Data + AI Platform across the Korean Digital Native ecosystem, establishing Databricks as the foundational standard for modern data and GenAI workloads.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;10,0,0&quot;&gt;Prospect, identify, and qualify new pipeline opportunities independently and in collaboration with the Databricks BDR team.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;10,2,0&quot;&gt;Drive end-to-end sales motions from initial contact to contract closure, compressing decision cycles through value-driven validation.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;10,3,0&quot;&gt;Establish strong relationships with C-level and key technical decision-makers, including CTOs, Heads of AI/ML, and VP-level Engineering and Data Architecture roles.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;10,4,0&quot;&gt;Execute a land-and-expand strategy by driving platform consumption, identifying new high-impact data use cases, and steering renewals/upsells within won accounts.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;10,5,0&quot;&gt;Orchestrate internal technical resources (Solutions Architects, Customer Success) and cloud ecosystem partners (AWS, Microsoft Azure, Google Cloud) to maximize sales velocity and customer value.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;10,6,0&quot;&gt;Exceed individual activity, pipeline generation, and annual revenue targets while building a scalable territory plan.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;12,0,0&quot;&gt;5+ years of software/cloud sales experience selling enterprise software, SaaS, or consumption-based PaaS solutions to the Korean market, with an emphasis on digital native/tech sector accounts.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;12,1,0&quot;&gt;Proven track record of exceeding quota in complex sales cycles, selling data, analytics, cloud infrastructure, or AI/ML platforms.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;12,2,0&quot;&gt;Strong command of structured sales methodologies (e.g., MEDDPICC, Value Selling, Command of the Message).&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;12,3,0&quot;&gt;Deep understanding of the Digital Native buying process, modern engineering mindsets, and developer/architect evaluation criteria.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;12,4,0&quot;&gt;Demonstrated ability to navigate consumption/usage-based business models and partner co-selling strategies.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li",
+   "departments": [
+    {
+     "id": 4003092002,
+     "name": "Enterprise Sales",
+     "child_ids": [],
+     "parent_id": 4001021002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056349002,
+     "name": "Seoul, South Korea",
+     "location": "Seoul, South Korea",
+     "child_ids": [],
+     "parent_id": 4033552002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910838002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6569842002,
+   "location": {
+    "name": "Seoul, South Korea"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks Korea LLC",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Sales"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8910838002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "SLSQ128R130",
+   "title": "Account Executive - Enterprise Core",
+   "company_name": "Databricks",
+   "first_published": "2026-11-13T03:52:31-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;SLSQ128R130&lt;/p&gt;\n&lt;p data-path-to-node=&quot;5&quot;&gt;As an Enterprise Core Account Executive, your mission will be to nurture, retain, and systematically expand relationships across a dedicated portfolio of Databricks’ established mid-to-large enterprise accounts in Korea, spanning Financial Services (FSI), Manufacturing, Retail, and other core industries.&lt;/p&gt;\n&lt;p data-path-to-node=&quot;6&quot;&gt;This role is centered on deep account nurturing and long-term value realization within existing enterprise customers. You will act as a trusted business advisor who guides customers through their data and AI maturity journey—driving platform adoption, accelerating workload consumption, and expanding the Databricks Data + AI Platform across new business units and use cases. Working closely with Solutions Architects, and local ecosystem partners, you will turn initial deployments into mission-critical, enterprise-wide standards. You will report to the Director of Sales, Korea.&lt;/p&gt;\n&lt;p data-path-to-node=&quot;7&quot;&gt;&lt;strong data-path-to-node=&quot;7&quot; data-index-in-node=&quot;0&quot;&gt;The Impact You Will Have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul data-path-to-node=&quot;8&quot;&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;8,0,0&quot;&gt;Nurture, retain, and grow total annual contract value (ACV), consumption revenue, and net revenue retention (NRR) within a portfolio of major Korean mid-to-large enterprise accounts, including leading financial institutions.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;8,1,0&quot;&gt;Develop and execute tailored account growth and nurturing plans that align Databricks capabilities directly with each customer’s business priorities and digital transformation roadmaps.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;8,2,0&quot;&gt;Deepen adoption within existing accounts by uncovering new data, analytics, and generative AI use cases across different departments, divisions, and affiliated entities.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;8,3,0&quot;&gt;Build and maintain multi-threaded relationships from technical champions (Data Engineering, Platform, Architecture, and AI/ML leads) up to senior executive stakeholders (CIO, CDO, CTO, and line-of-business heads).&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;8,4,0&quot;&gt;Partner closely with Partner team, Solutions Architecture, and FDE teams to ensure smooth onboarding, high platform health, and continuous consumption growth (DBUs).&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;8,5,0&quot;&gt;Lead contract renewals, expansion proposals, and multi-year commitment structures while navigating enterprise procurement and governance requirements (including financial regulatory compliance where applicable).&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;8,6,0&quot;&gt;Collaborate closely with domestic System Integrators (SIs) and Cloud Hyperscalers (AWS, Azure, GCP) to co-deliver value and scale platform usage across your accounts.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p data-path-to-node=&quot;9&quot;&gt;&lt;strong data-path-to-node=&quot;9&quot; data-index-in-node=&quot;0&quot;&gt;What We Look For:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul data-path-to-node=&quot;10&quot;&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;10,0,0&quot;&gt;7+ years of experience in enterprise technology sales, managing and growing mid-to-large enterprise accounts in South Korea (experience with Financial Services or regulated enterprise accounts is a strong plus).&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;10,1,0&quot;&gt;Proven track record of customer nurturing, account expansion, upselling, and closing complex multi-year cloud, PaaS, or enterprise software agreements.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;10,2,0&quot;&gt;Strong expertise in consumption-based business m",
+   "departments": [
+    {
+     "id": 4003092002,
+     "name": "Enterprise Sales",
+     "child_ids": [],
+     "parent_id": 4001021002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056349002,
+     "name": "Seoul, South Korea",
+     "location": "Seoul, South Korea",
+     "child_ids": [],
+     "parent_id": 4033552002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874579002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6553709002,
+   "location": {
+    "name": "Singapore"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks Asiapac Unified Analytics PTE.LTD.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Sales"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8874579002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "SLSQ427R873",
+   "title": "Account Executive - Singapore",
+   "company_name": "Databricks",
+   "first_published": "2026-10-28T19:45:10-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-renderer-start-pos=&quot;2729&quot;&gt;SLSQ427R873&lt;br&gt;&lt;br&gt;Databricks Enterprise Sales team is looking for an Account Executive to join us in Singapore.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;As an Account Executive, you will have a strong command of the SaaS sales process. You know how to present innovation and change through customer vision expansion and can guide opportunities forward to compress decision cycles. You love understanding a product in-depth and are passionate about communicating its value to customers and partners, and importantly, the business value that technology can unlock. Always prospecting for new opportunities, you will engage new accounts whilst continuing to increase value within existing accounts.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Assess your accounts and develop a strategy to identify and engage&lt;/li&gt;\n&lt;li&gt;Use a solution approach and create value for customers&lt;/li&gt;\n&lt;li&gt;Identify the most valuable use cases in each account to maximize Databricks&#39; impact&lt;/li&gt;\n&lt;li&gt;Orchestrate and work with teams to maximize the impact on your ecosystem&lt;/li&gt;\n&lt;li&gt;Build value with all engagements to promote successful negotiations to close&lt;/li&gt;\n&lt;li&gt;Promote Databricks&#39; enterprise cloud data platform powered by Apache Spark&lt;/li&gt;\n&lt;li&gt;Be customer-focused by delivering technical and business results using the Databricks Platform&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You have previously worked in an early-stage company, and you know how to navigate and be successful in a fast-growing organization&lt;/li&gt;\n&lt;li&gt;Sales experience within Big Data, Cloud, or SaaS&lt;/li&gt;\n&lt;li&gt;Experience working with C-Level executives&lt;/li&gt;\n&lt;li&gt;Simply articulate intricate cloud technologies and big data&lt;/li&gt;\n&lt;li&gt;Success in breaking into new accounts whilst growing existing accounts&lt;/li&gt;\n&lt;li&gt;Experience exceeding sales targets&lt;/li&gt;\n&lt;li&gt;Bachelor&#39;s Degree and 5+ years of experience selling SaaS solutions is essential&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on &lt;a href=&quot;https://www.linkedin.com/company/databricks&quot;&gt;LinkedIn&lt;/a&gt;, &lt;a href=&quot;https://x.com/databricks&quot;&gt;X&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/@Databricks&quot;&gt;YouTube&lt;/a&gt;, and &lt;a href=&quot;https://www.instagram.com/databricksinc/?hl=en&quot;&gt;Instagram&lt;/a&gt;.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Benefits&lt;br&gt;&lt;br&gt;&lt;/strong&gt;&lt;/span&gt;At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click &lt;a href=&quot;https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing&quot;&gt;here&lt;/a&gt;.&lt;br&gt;&lt;br&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Our Commitment to Diversity and Inclusion&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and mee",
+   "departments": [
+    {
+     "id": 4003092002,
+     "name": "Enterprise Sales",
+     "child_ids": [],
+     "parent_id": 4001021002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4003042002,
+     "name": "Singapore",
+     "location": "Singapore",
+     "child_ids": [],
+     "parent_id": 4003040002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8688861002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6471471002,
+   "location": {
+    "name": "Mountain View, California; San Francisco, California"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Finance"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8688861002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "GAQ327R291",
+   "title": "Accounting Data & Technology Manager",
+   "company_name": "Databricks",
+   "first_published": "2026-10-12T14:46:25-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;GAQ327R291&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;2729&quot;&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;&lt;strong&gt;Accounting Data &amp;amp; Technology Manager&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/span&gt;&lt;/h2&gt;\n&lt;p&gt;We are building a finance function that stays ahead of the curve — leveraging AI, automation, and modern tooling to operate at the pace Databricks demands. We are seeking an Accounting Data &amp;amp; Technology Manager to join our Global Accounting team and serve as the architect of the redesign of our accounting processes by building automation solutions and managing data pipelines that power our global accounting organization. You will serve as the accounting team&#39;s S/4HANA expert — the person who ensures our in-flight SAP implementation reflects best practice rather than a lift-and-shift of how we operate in NetSuite today.&lt;/p&gt;\n&lt;p&gt;You will be responsible for bridging the gap between our team&#39;s subject matter experts, our technology solutions, and the business data needed to support accounting operations. In addition to SAP ownership, this role will build purposeful, reliable solutions on top of the Databricks platform and Finance Datalake to accelerate global accounting operations.&lt;/p&gt;\n&lt;p&gt;During the SAP implementation, you will work alongside our system integrator to challenge design decisions, identify where SAP&#39;s native capabilities can replace manual workarounds, and ensure the accounting team is building on the right foundation from day one.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Post go-live, the role transitions to continuous improvement — owning automation opportunities, streamlining close processes as SAP capabilities evolve, and ensuring Databricks is getting progressively more value out of the platform over time rather than running it as a static system.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;This is a rare opportunity to shape a major ERP platform from day one at one of the world&#39;s fastest-growing technology companies, with the autonomy to define how SAP works for accounting at Databricks — and how it connects to the most advanced data and AI platform in the market.&lt;/p&gt;\n&lt;h2&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;What You&#39;ll Do&lt;/strong&gt;&lt;/span&gt;&lt;/h2&gt;\n&lt;h3&gt;&lt;strong&gt;SAP Implementation Governance (Near-Term)&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Work alongside our system integrator as the accounting team&#39;s internal SAP S/4HANA subject matter expert throughout the implementation program.&lt;/li&gt;\n&lt;li&gt;Challenge design decisions and configuration choices — ensuring they reflect SAP best practice rather than replicating current-state NetSuite processes.&lt;/li&gt;\n&lt;li&gt;Identify where SAP&#39;s native capabilities (standard workflows, automated postings, embedded analytics, Fiori apps) can replace manual workarounds and custom development.&lt;/li&gt;\n&lt;li&gt;Own the accounting team&#39;s requirements, testing, and sign-off for SAP configuration across core FICO areas — general ledger, accounts payable, accounts receivable, fixed assets, and close management.&lt;/li&gt;\n&lt;li&gt;Partner with our system integrator, IT and Finance Transformation to ensure data migration, chart of accounts design, and master data governance meet accounting&#39;s needs.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Continuous Improvement &amp;amp; Optimization (Post Go-Live)&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Own the SAP continuous improvement roadmap for accounting — identifying automation opportunities, process simplifications, and new SAP capabilities as they are released.&lt;/li&gt;\n&lt;li&gt;Streamline close processes within SAP — driving adoption of native automation, reducing cycle time, eliminating manual steps, and improving da",
+   "departments": [
+    {
+     "id": 4001272002,
+     "name": "Finance",
+     "child_ids": [],
+     "parent_id": 4001019002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4000514002,
+     "name": "San Francisco, California",
+     "location": "San Francisco, California",
+     "child_ids": [],
+     "parent_id": 4033534002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8756154002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6502391002,
+   "location": {
+    "name": "California; New York; Remote - Colorado; Remote - Georgia; Remote - Ohio; Remote - Oregon; Remote - Pennsylvania; Remote - Texas; Remote - Washington; Remote - Washington D.C."
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Finance"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8756154002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "GAQ327R240",
+   "title": "Accounting Manager, Accounts Receivable",
+   "company_name": "Databricks",
+   "first_published": "2026-09-22T14:55:41-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;GAQ327R240&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;1648&quot;&gt;While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered.&lt;/p&gt;\n&lt;p&gt;We&#39;re building a finance function that stays ahead of the curve — maximizing self-serve AI capabilities while driving an AI-first automation roadmap to operate at the pace Databricks demands. The Accounting Manager, Accounts Receivable, will serve as a senior individual contributor owning end-to-end technical AR accounting across global AR balances and multiple legal entities, leading multi-entity subledger consolidations as our global footprint expands. Working within a structured preparer/reviewer framework in close partnership with the broader Order-to-Cash (OTC), Revenue, and Finance Transformation teams, this high-ownership role bridges technical accounting rigor with cross-functional operational scale.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Close quality, accurate management reporting, and subledger integrity are non-negotiable. Success in this role requires both strong operational execution and sound technical accounting judgment - applying U.S. GAAP to complex global receivables matters, bad debt modeling, and close accruals to ensure an audit-ready subledger. You will own a high-quality close today while directly shaping how our global receivables accounting operates tomorrow, using an AI-first automation mindset to scale our processes alongside rapid company growth.&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;2006&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;The impact you will have: &lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Own the Global&amp;nbsp; AR Month-End Close:&lt;/strong&gt; Autonomously lead the monthly close cycle for Global AR balances, preparing end-to-end subledger-to-GL reconciliations, roll-forward schedules, unbilled revenue, deferred revenue adjustments, contra-AR, complex close accruals, and AR management reporting with clear analysis of material movements and key drivers.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Technical Accounting &amp;amp; AFDA Modeling:&lt;/strong&gt; Own the Allowance for Doubtful Accounts (AFDA) and Current Expected Credit Loss (CECL) accounting models; assess underlying assumptions and portfolio trends, prepare monthly provision recommendations, process approved write-offs with full audit trails, and ensure technical U.S. GAAP compliance&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Lead AI &amp;amp; Automation Adoption:&lt;/strong&gt; Lead the identification, design, and adoption of AI and automation opportunities across AR accounting workflows, leveraging Databricks, LLMs, and advanced analytics to automate manual reconciliations, improve accrual accuracy, strengthen controls, and accelerate period closes.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Maintain Balance Sheet Integrity:&lt;/strong&gt; Own AR subledger integrity, flux analyses, variance explanations, and period-over-period movement schedules, providing clear management insights into AR trends, material movements, and key balance sheet drivers for senior Finance leadership.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Drive Audit Readiness &amp;amp; SOX Controls:&lt;/strong&gt; Maintain audit-ready workpapers and process documentation; serve as the primary point of contact for internal and external auditors regarding AR schedules, walkthroughs, and audit request responses.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Cross-Functional Process Alignment:&lt;/strong&gt; Partner with Billing Operations, Cash Applications, Revenue Assurance, Revenue Accounting, Corporate Accounting, and FP&amp;amp;A teams to validate subledger accuracy, clear unapplied balances, and reconcile AR balances.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Finance Transformation &amp;amp; SAP Implementation:&lt;/strong&gt; Partner with our Transformation, Engineering, and IT teams to redesign AR accounting workflows",
+   "departments": [
+    {
+     "id": 4001272002,
+     "name": "Finance",
+     "child_ids": [],
+     "parent_id": 4001019002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4000514002,
+     "name": "San Francisco, California",
+     "location": "San Francisco, California",
+     "child_ids": [],
+     "parent_id": 4033534002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829033002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6534134002,
+   "location": {
+    "name": "Costa Rica"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks Costa Rica SRL",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "IT"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8829033002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "GAQ427R224",
+   "title": "AI Automation Engineer",
+   "company_name": "Databricks",
+   "first_published": "2026-10-12T15:17:57-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;GAQ427R224&lt;/p&gt;\n&lt;p&gt;We&#39;re hiring an AI Automation Engineer to build the next generation of IT automations to improve the employee experience at Databricks.&lt;/p&gt;\n&lt;p&gt;You&#39;ll be building production-grade AI agents and automation services that understand employee requests, retrieve enterprise context, reason across systems, invoke tools and APIs, and take action safely. The goal isn&#39;t to automate existing workflows the same way we&#39;ve done it for the past decade. It&#39;s to reimagine how employees interact with IT through intelligent, contextual, and increasingly agentic experiences and to do it on Databricks.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;What you will do&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Build AI agents and automations: Design, deploy, and run AI agents that support all of our employees. The agents interpret natural-language requests, gather context, select tools, execute actions, and communicate outcomes.&lt;/li&gt;\n&lt;li&gt;Maintain MCP servers across our AI tools portfolio.&lt;/li&gt;\n&lt;li&gt;Build agentic workflows that decompose goals into steps, handle failures, pause for human approval as needed, and resume their workflows.&lt;/li&gt;\n&lt;li&gt;Ground agents&lt;strong&gt; &lt;/strong&gt;in trusted internal knowledge (policies, runbooks, system documentation, SOPs, etc).&lt;/li&gt;\n&lt;li&gt;Turn high-volume support CUJs into self-service experiences: Identify repetitive, high-friction IT interactions and convert them into reliable AI automation experiences.&lt;/li&gt;\n&lt;li&gt;Instrument AI automations with logs, metrics, and feedback loops.&lt;/li&gt;\n&lt;li&gt;Design and implement AI automations with identity governance, tools RBAC, human-in-the-loop approvals where applicable, audit trails, and failure handling.&lt;/li&gt;\n&lt;li&gt;Create shared automation infrastructure (credential vaults, event ingestion, scheduling, approval workflows, cache/state stores) that other teams can build on.&lt;/li&gt;\n&lt;li&gt;Work with IT Support, Employee Experience, Security, IAM, Infrastructure, and Engineering to identify automation opportunities and take solutions from prototype to production.&lt;/li&gt;\n&lt;li&gt;Write and maintain high-quality technical/engineering documentation that clearly communicates system designs, operational procedures, and architectural decisions.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;What we are looking for&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Proficiency in Python or Go [3yrs].&lt;/li&gt;\n&lt;li&gt;Experience with Git-based development, automated testing, and CI/CD.&lt;/li&gt;\n&lt;li&gt;Strong experience with REST APIs, OAuth2/authentication frameworks, event-driven integrations, and enterprise system integrations.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li&gt;Shipped production LLM-powered applications or AI agents.&lt;/li&gt;\n&lt;li&gt;Experience with agent patterns: tool/function calling, multi-step workflows, context management, RAG, structured outputs, and plan decomposition.&lt;/li&gt;\n&lt;li&gt;Understanding of LLM failure modes: hallucination, incorrect tool use, ambiguous intent, prompt injection, excessive permissions, and non-deterministic behavior.&lt;/li&gt;\n&lt;li&gt;Experience evaluating and improving AI systems using automated evals, traces, test datasets, human feedback, or similar approaches.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li&gt;Ability to translate ambiguous employee friction problems into simple, reliable technical solutions.&lt;/li&gt;\n&lt;li&gt;Strong judgment around security, privacy, least privilege, and safe automation in an enterprise environment.&lt;/li&gt;\n&lt;li&gt;Strong collaboration and communication skills. You will work cross-functionally to plan, design, and implement automation together.&lt;/li&gt;\n&lt;li&gt;Experience with automation or integration platforms (Tines, MuleSoft, Workato, etc.).&lt;/li&gt;\n&lt;li&gt;Experience with MCP (Model Conte",
+   "departments": [
+    {
+     "id": 4095717002,
+     "name": "Infrastructure",
+     "child_ids": [],
+     "parent_id": 4001022002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056203002,
+     "name": "Costa Rica",
+     "location": "Costa Rica",
+     "child_ids": [
+      4057115002,
+      4057122002
+     ],
+     "parent_id": 4104404002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8574655002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6424906002,
+   "location": {
+    "name": "Seoul, South Korea"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks Korea LLC",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Forward Deployed Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8574655002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "CSQ427R171",
+   "title": "AI Engineer - FDE (Forward Deployed Engineer)",
+   "company_name": "Databricks",
+   "first_published": "2026-06-04T02:43:16-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;CSQ427R171&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Mission&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specializations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop cutting-edge GenAI solutions, incorporating the latest techniques from &lt;a href=&quot;https://www.databricks.com/blog/category/databricks-ai?categories=databricks-ai%2Cai-research%2Cai-engineering&quot;&gt;Databricks AI research&lt;/a&gt; to solve customer problems&lt;/li&gt;\n&lt;li&gt;Own production rollouts of consumer and internally facing GenAI applications&lt;/li&gt;\n&lt;li&gt;Serve as a trusted technical advisor to customers across a variety of domains&lt;/li&gt;\n&lt;li&gt;Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally&lt;/li&gt;\n&lt;li&gt;Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;7+ years of experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy&lt;/li&gt;\n&lt;li&gt;Expertise in deploying production-grade GenAI applications, including evaluation and optimizations&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc.&lt;/li&gt;\n&lt;li&gt;Experience building production-grade machine learning deployments on AWS, Azure, or GCP&lt;/li&gt;\n&lt;li&gt;Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience&lt;/li&gt;\n&lt;li&gt;Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike&lt;/li&gt;\n&lt;li&gt;Passion for collaboration, life-long learning, and driving business value through AI&lt;/li&gt;\n&lt;li&gt;[Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets&lt;/li&gt;\n&lt;li&gt;Willing to travel once every 4-8 weeks to see customers (as needed)&lt;/li&gt;\n&lt;li&gt;Language Proficiency: Native-level fluency in Korean and professional working proficiency in English (both written and verbal).&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on &lt;a href=&quot;https://www.linkedin.com/company/",
+   "departments": [
+    {
+     "id": 4070291002,
+     "name": "Professional Services Operations",
+     "child_ids": [],
+     "parent_id": 4001269002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056349002,
+     "name": "Seoul, South Korea",
+     "location": "Seoul, South Korea",
+     "child_ids": [],
+     "parent_id": 4033552002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "internal_job_id": 6413668002,
+   "location": {
+    "name": "United States"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Forward Deployed Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8546367002,
+   "updated_at": "2026-12-07T13:25:48-05:00",
+   "requisition_id": "CSQ327R177",
+   "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
+   "company_name": "Databricks",
+   "first_published": "2026-05-13T08:21:01-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;AI Engineer – Forward Deployed Engineering (AI FDE) (ALL LEVELS)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;CSQ327R177&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Mission&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specializations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly. Open to remote locations.&lt;/p&gt;\n&lt;p&gt;This role is intended for experienced engineers with demonstrated industry experience designing, building, and deploying production GenAI and LLM applications at scale. It is not intended for internship, new graduate, or entry-level applicants.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop cutting-edge GenAI solutions, incorporating the latest techniques from &lt;a href=&quot;https://www.databricks.com/blog/category/databricks-ai?categories=databricks-ai%2Cai-research%2Cai-engineering&quot;&gt;Databricks AI research&lt;/a&gt; to solve customer problems&lt;/li&gt;\n&lt;li&gt;Own production rollouts of consumer and internally facing GenAI applications&lt;/li&gt;\n&lt;li&gt;Serve as a trusted technical advisor to customers across a variety of domains&lt;/li&gt;\n&lt;li&gt;Present at conferences such as &lt;a href=&quot;https://www.databricks.com/dataaisummit&quot;&gt;Data + AI Summit&lt;/a&gt;, recognized as a thought leader internally and externally&lt;/li&gt;\n&lt;li&gt;Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy&lt;/li&gt;\n&lt;li&gt;Expertise in deploying production-grade GenAI applications, including evaluation and optimizations&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc.&lt;/li&gt;\n&lt;li&gt;Experience building production-grade machine learning deployments on AWS, Azure, or GCP&lt;/li&gt;\n&lt;li&gt;Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience&lt;/li&gt;\n&lt;li&gt;Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike&lt;/li&gt;\n&lt;li&gt;Passion for collaboration, life-long learning, and driving business value through AI&lt;/li&gt;\n&lt;li&gt;[Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets&lt;/li&gt;\n&lt;li&gt;Willing to travel once every 4-8 weeks to see customers (as needed)&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Pay Range Transparency&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400; font-size: 14px;&quot;&gt;Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and re",
+   "departments": [
+    {
+     "id": 4070291002,
+     "name": "Professional Services Operations",
+     "child_ids": [],
+     "parent_id": 4001269002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056363002,
+     "name": "Remote - California",
+     "location": "Remote - California",
+     "child_ids": [],
+     "parent_id": 4033534002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6578760002,
+   "location": {
+    "name": "Maryland; Virginia; Washington, D.C."
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks Federal, LLC",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Forward Deployed Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8931449002,
+   "updated_at": "2026-12-08T17:07:35-05:00",
+   "requisition_id": "CSQ128R151",
+   "title": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+   "company_name": "Databricks",
+   "first_published": "2026-12-08T13:40:47-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;strong&gt;PLEASE NOTE&lt;/strong&gt;&lt;/span&gt;&lt;strong&gt;: &lt;br&gt;&lt;/strong&gt;Due to federal contract requirements and client site access obligations, &lt;strong&gt;U.S. citizenship and eligibility for a U.S. government secret clearance are required&lt;/strong&gt; to access classified information. The position is based in the Washington, D.C., Maryland, or Virginia metropolitan area and includes periodic on‑site work and client collaboration. Candidates with an active Secret or higher clearance are strongly encouraged to apply.&lt;br&gt;&lt;br&gt;&lt;/p&gt;\n&lt;p&gt;The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specializations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly. This role can be remote.&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;2006&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop cutting-edge GenAI solutions, incorporating the latest techniques from &lt;a href=&quot;https://www.databricks.com/blog/category/databricks-ai?categories=databricks-ai%2Cai-research%2Cai-engineering&quot;&gt;Databricks AI research&lt;/a&gt; to solve customer problems&lt;/li&gt;\n&lt;li&gt;Own production rollouts of consumer and internally facing GenAI applications&lt;/li&gt;\n&lt;li&gt;Serve as a trusted technical advisor to customers across a variety of domains&lt;/li&gt;\n&lt;li&gt;Present at conferences such as &lt;a href=&quot;https://www.databricks.com/dataaisummit&quot;&gt;Data + AI Summit&lt;/a&gt;, recognized as a thought leader internally and externally&lt;/li&gt;\n&lt;li&gt;Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p data-renderer-start-pos=&quot;2367&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy&lt;/li&gt;\n&lt;li&gt;Expertise in deploying production-grade GenAI applications, including evaluation and optimizations&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc.&lt;/li&gt;\n&lt;li&gt;Experience building production-grade machine learning deployments on AWS, Azure, or GCP&lt;/li&gt;\n&lt;li&gt;Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience&lt;/li&gt;\n&lt;li&gt;Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike&lt;/li&gt;\n&lt;li&gt;Passion for collaboration, life-long learning, and driving business value through AI&lt;/li&gt;\n&lt;li&gt;[Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets&lt;/li&gt;\n&lt;li&gt;Willing to travel once every 4-8 weeks to see customers (as needed)&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description",
+   "departments": [
+    {
+     "id": 4070291002,
+     "name": "Professional Services Operations",
+     "child_ids": [],
+     "parent_id": 4001269002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056375002,
+     "name": "Remote - Washington D.C.",
+     "location": "Remote - Washington D.C.",
+     "child_ids": [],
+     "parent_id": 4033536002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6577172002,
+   "location": {
+    "name": "London, United Kingdom"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks U.K. Limited",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Forward Deployed Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8927179002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "CSQ427R335",
+   "title": "AI Forward Deployed Engineer",
+   "company_name": "Databricks",
+   "first_published": "2026-11-04T08:03:08-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;AI Engineer - FDE (Forward Deployed Engineer) - All Levels&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Req ID: CSQ427R335&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: London, United Kingdom&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Mission&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specializations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly.&lt;/p&gt;\n&lt;p&gt;Reporting to: Senior Manager - AI FDE, EMEA&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop cutting-edge GenAI solutions, incorporating the latest techniques from &lt;a href=&quot;https://www.databricks.com/blog/category/databricks-ai?categories=databricks-ai%2Cai-research%2Cai-engineering&quot;&gt;Databricks AI research&lt;/a&gt; to solve customer problems&lt;/li&gt;\n&lt;li&gt;Own production rollouts of consumer and internally facing GenAI applications&lt;/li&gt;\n&lt;li&gt;Serve as a trusted technical advisor to customers across a variety of domains&lt;/li&gt;\n&lt;li&gt;Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally&lt;/li&gt;\n&lt;li&gt;Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Min 4 years experience in DS, ML, AI&lt;/li&gt;\n&lt;li&gt;Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy&lt;/li&gt;\n&lt;li&gt;Expertise in deploying production-grade GenAI applications, including evaluation and optimizations&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc.&lt;/li&gt;\n&lt;li&gt;Experience building production-grade machine learning deployments on AWS, Azure, or GCP&lt;/li&gt;\n&lt;li&gt;Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience&lt;/li&gt;\n&lt;li&gt;Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike&lt;/li&gt;\n&lt;li&gt;Passion for collaboration, life-long learning, and driving business value through AI&lt;/li&gt;\n&lt;li&gt;[Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets&lt;/li&gt;\n&lt;li&gt;Willing to travel once every 4-8 weeks to see customers (as needed)&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that incl",
+   "departments": [
+    {
+     "id": 4070291002,
+     "name": "Professional Services Operations",
+     "child_ids": [],
+     "parent_id": 4001269002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056392002,
+     "name": "Remote - United Kingdom",
+     "location": "Remote - United Kingdom",
+     "child_ids": [],
+     "parent_id": 4033858002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929894002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6578218002,
+   "location": {
+    "name": "Paris, France"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks SARL",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Forward Deployed Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8929894002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "CSQ427R334",
+   "title": "AI Forward Deployed Engineer - France",
+   "company_name": "Databricks",
+   "first_published": "2026-11-04T12:00:52-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;AI Engineer - FDE (Forward Deployed Engineer)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Req ID: CSQ427R334&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;We welcome remote applicants located near our offices. Preferred locations: Paris, France. Remote location for candidates to be based in the France region only (not remote from any other country)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Mission&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The AI Forward Deployed Engineering (AI FDE) team is a highly specialised customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specialisations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly.&lt;/p&gt;\n&lt;p&gt;Reporting to: Senior Manager - AI FDE, EMEA&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop cutting-edge GenAI solutions, incorporating the latest techniques from &lt;a href=&quot;https://www.databricks.com/blog/category/databricks-ai?categories=databricks-ai%2Cai-research%2Cai-engineering&quot;&gt;Databricks AI research&lt;/a&gt; to solve customer problems&lt;/li&gt;\n&lt;li&gt;Own production rollouts of consumer and internally facing GenAI applications&lt;/li&gt;\n&lt;li&gt;Serve as a trusted technical advisor to customers across a variety of domains&lt;/li&gt;\n&lt;li&gt;Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally&lt;/li&gt;\n&lt;li&gt;Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Min 4 years&#39; experience&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy&lt;/li&gt;\n&lt;li&gt;Expertise in deploying production-grade GenAI applications, including evaluation and optimisations&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc.&lt;/li&gt;\n&lt;li&gt;Experience building production-grade machine learning deployments on AWS, Azure, or GCP&lt;/li&gt;\n&lt;li&gt;Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience&lt;/li&gt;\n&lt;li&gt;Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike&lt;/li&gt;\n&lt;li&gt;Passion for collaboration, life-long learning, and driving business value through AI&lt;/li&gt;\n&lt;li&gt;[Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets&lt;/li&gt;\n&lt;li&gt;Willing to travel once every 4-8 weeks to see customers (as needed)&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI",
+   "departments": [
+    {
+     "id": 4070291002,
+     "name": "Professional Services Operations",
+     "child_ids": [],
+     "parent_id": 4001269002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056387002,
+     "name": "Remote - France",
+     "location": "Remote - France",
+     "child_ids": [],
+     "parent_id": 4033857002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930374002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6578218002,
+   "location": {
+    "name": "Munich, Germany"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks SARL",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Forward Deployed Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8930374002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "CSQ427R334",
+   "title": " AI Forward Deployed Engineer - Germany",
+   "company_name": "Databricks",
+   "first_published": "2026-11-04T12:00:50-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;AI Engineer - FDE (Forward Deployed Engineer)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Req ID: CSQ427R334&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;We welcome remote applicants located near our offices. Preferred locations: Munich, Berlin, Frankfurt, Germany. Remote location for candidates to be based in the Germany region only (not remote from any other country)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Mission&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The AI Forward Deployed Engineering (AI FDE) team is a highly specialised customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specialisations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly.&lt;/p&gt;\n&lt;p&gt;Reporting to: Senior Manager - AI FDE, EMEA&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop cutting-edge GenAI solutions, incorporating the latest techniques from &lt;a href=&quot;https://www.databricks.com/blog/category/databricks-ai?categories=databricks-ai%2Cai-research%2Cai-engineering&quot;&gt;Databricks AI research&lt;/a&gt; to solve customer problems&lt;/li&gt;\n&lt;li&gt;Own production rollouts of consumer and internally facing GenAI applications&lt;/li&gt;\n&lt;li&gt;Serve as a trusted technical advisor to customers across a variety of domains&lt;/li&gt;\n&lt;li&gt;Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally&lt;/li&gt;\n&lt;li&gt;Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Min 4 years&#39; experience&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy&lt;/li&gt;\n&lt;li&gt;Expertise in deploying production-grade GenAI applications, including evaluation and optimisations&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc.&lt;/li&gt;\n&lt;li&gt;Experience building production-grade machine learning deployments on AWS, Azure, or GCP&lt;/li&gt;\n&lt;li&gt;Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience&lt;/li&gt;\n&lt;li&gt;Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike&lt;/li&gt;\n&lt;li&gt;Passion for collaboration, life-long learning, and driving business value through AI&lt;/li&gt;\n&lt;li&gt;[Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets&lt;/li&gt;\n&lt;li&gt;Willing to travel once every 4-8 weeks to see customers (as needed)&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build",
+   "departments": [
+    {
+     "id": 4070291002,
+     "name": "Professional Services Operations",
+     "child_ids": [],
+     "parent_id": 4001269002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056387002,
+     "name": "Remote - France",
+     "location": "Remote - France",
+     "child_ids": [],
+     "parent_id": 4033857002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930378002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6578218002,
+   "location": {
+    "name": "Amsterdam, Netherlands"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks SARL",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Forward Deployed Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8930378002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "CSQ427R334",
+   "title": "AI Forward Deployed Engineer - Netherlands",
+   "company_name": "Databricks",
+   "first_published": "2026-11-04T12:00:48-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;AI Engineer - FDE (Forward Deployed Engineer)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Req ID: CSQ427R334&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: Location: Amsterdam, Netherlands - Candidates to be based in the Netherlands region only (no remote working available from any other country)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Mission&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The AI Forward Deployed Engineering (AI FDE) team is a highly specialised customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specialisations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly.&lt;/p&gt;\n&lt;p&gt;Reporting to: Senior Manager - AI FDE, EMEA&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop cutting-edge GenAI solutions, incorporating the latest techniques from &lt;a href=&quot;https://www.databricks.com/blog/category/databricks-ai?categories=databricks-ai%2Cai-research%2Cai-engineering&quot;&gt;Databricks AI research&lt;/a&gt; to solve customer problems&lt;/li&gt;\n&lt;li&gt;Own production rollouts of consumer and internally facing GenAI applications&lt;/li&gt;\n&lt;li&gt;Serve as a trusted technical advisor to customers across a variety of domains&lt;/li&gt;\n&lt;li&gt;Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally&lt;/li&gt;\n&lt;li&gt;Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Min 4 years&#39; experience&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy&lt;/li&gt;\n&lt;li&gt;Expertise in deploying production-grade GenAI applications, including evaluation and optimisations&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc.&lt;/li&gt;\n&lt;li&gt;Experience building production-grade machine learning deployments on AWS, Azure, or GCP&lt;/li&gt;\n&lt;li&gt;Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience&lt;/li&gt;\n&lt;li&gt;Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike&lt;/li&gt;\n&lt;li&gt;Passion for collaboration, life-long learning, and driving business value through AI&lt;/li&gt;\n&lt;li&gt;[Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets&lt;/li&gt;\n&lt;li&gt;Willing to travel once every 4-8 weeks to see customers (as needed)&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered i",
+   "departments": [
+    {
+     "id": 4070291002,
+     "name": "Professional Services Operations",
+     "child_ids": [],
+     "parent_id": 4001269002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056387002,
+     "name": "Remote - France",
+     "location": "Remote - France",
+     "child_ids": [],
+     "parent_id": 4033857002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930381002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6578218002,
+   "location": {
+    "name": "Stockholm, Sweden"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks SARL",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Forward Deployed Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8930381002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "CSQ427R334",
+   "title": "AI Forward Deployed Engineer - Sweden",
+   "company_name": "Databricks",
+   "first_published": "2026-11-04T12:00:46-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;AI Engineer - FDE (Forward Deployed Engineer)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Req ID: CSQ427R334&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;We welcome remote applicants located near our offices. Preferred locations: Stockholm, Sweden. Remote location for candidates to be based in the Sweden region only (not remote from any other country)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Mission&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The AI Forward Deployed Engineering (AI FDE) team is a highly specialised customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specialisations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly.&lt;/p&gt;\n&lt;p&gt;Reporting to: Senior Manager - AI FDE, EMEA&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop cutting-edge GenAI solutions, incorporating the latest techniques from &lt;a href=&quot;https://www.databricks.com/blog/category/databricks-ai?categories=databricks-ai%2Cai-research%2Cai-engineering&quot;&gt;Databricks AI research&lt;/a&gt; to solve customer problems&lt;/li&gt;\n&lt;li&gt;Own production rollouts of consumer and internally facing GenAI applications&lt;/li&gt;\n&lt;li&gt;Serve as a trusted technical advisor to customers across a variety of domains&lt;/li&gt;\n&lt;li&gt;Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally&lt;/li&gt;\n&lt;li&gt;Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Min 4 years&#39; experience&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy&lt;/li&gt;\n&lt;li&gt;Expertise in deploying production-grade GenAI applications, including evaluation and optimisations&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc.&lt;/li&gt;\n&lt;li&gt;Experience building production-grade machine learning deployments on AWS, Azure, or GCP&lt;/li&gt;\n&lt;li&gt;Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience&lt;/li&gt;\n&lt;li&gt;Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike&lt;/li&gt;\n&lt;li&gt;Passion for collaboration, life-long learning, and driving business value through AI&lt;/li&gt;\n&lt;li&gt;[Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets&lt;/li&gt;\n&lt;li&gt;Willing to travel once every 4-8 weeks to see customers (as needed)&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data an",
+   "departments": [
+    {
+     "id": 4070291002,
+     "name": "Professional Services Operations",
+     "child_ids": [],
+     "parent_id": 4001269002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056387002,
+     "name": "Remote - France",
+     "location": "Remote - France",
+     "child_ids": [],
+     "parent_id": 4033857002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8824171002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6531811002,
+   "location": {
+    "name": "San Francisco, California; United States; West Coast - United States"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Sales"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8824171002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "SLSQ427R457",
+   "title": "AI Sales Director",
+   "company_name": "Databricks",
+   "first_published": "2026-10-30T13:57:31-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;SLSQ427R457&lt;/p&gt;\n&lt;p&gt;We are looking for a &lt;strong&gt;Director, AI Sales (IC)&lt;/strong&gt; to grow Databricks’ enterprise AI business and shape how we take AI to market. You will work directly with executives and technical teams to win strategic opportunities, get AI applications into production, and expand customer usage. You will also turn what works with customers into sales plays the broader field can execute, with direct influence on our AI product priorities and go-to-market strategy.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;The impact you will have&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Deliver assigned AI consumption, bookings, and activation goals by prioritizing high-potential strategic accounts and converting underserved or unactivated demand into production usage.&lt;/li&gt;\n&lt;li&gt;Increase the number of enterprise AI opportunities that achieve executive-backed technical validation and progress from experimentation to repeatable production workloads.&lt;/li&gt;\n&lt;li&gt;Build and scale field plays around priority AI platform capabilities including AI Gateway, AI/ML training and serving infrastructure, Agent Bricks for custom agent development, etc. Creating measurable pipeline and consumption growth.&lt;/li&gt;\n&lt;li&gt;Improve field execution by equipping and enabling account teams and specialists with repeatable guidance on AI use-case discovery, qualification, value articulation, pricing, sizing, and opportunity progression.&lt;/li&gt;\n&lt;li&gt;Establish a scalable engagement model across sales, solutions architecture, business-unit enablement, and partners that increases specialist-influenced pipeline and accelerates customer decisions.&lt;/li&gt;\n&lt;li&gt;Turn customer, field, and competitive feedback into clear product and go-to-market recommendations that strengthen Databricks’ position in the enterprise AI market.&lt;/li&gt;\n&lt;li&gt;Build internal and external executive credibility for Databricks AI, increasing strategic sponsorship and expanding adoption across priority accounts.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What we look for&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Highly motivated enterprise sales or consulting experience in AI platforms, AI infrastructure, machine learning, developer platforms, or related technical software, with a track record of delivering growth against measurable goals.&lt;/li&gt;\n&lt;li&gt;Experience creating go-to-market strategy in an emerging or ambiguous technical market, including the ability to prioritize across a broad, changing account and opportunity landscape.&lt;/li&gt;\n&lt;li&gt;Deep working knowledge of enterprise AI architecture and the platform capabilities required to build, deploy, govern, and scale models, agents, and AI applications.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to earn technical approval and executive sponsorship through workshops, onsite engagements, business cases, and clearly defined validation paths.&lt;/li&gt;\n&lt;li&gt;Experience creating field enablement and repeatable GTM plays that improve how sellers qualify, position, price, size, and advance complex technical opportunities.&lt;/li&gt;\n&lt;li&gt;Ability to influence internally as well as externally, aligning sales, solutions architecture, business-unit leaders, enablement teams, and partners around a common AI growth strategy.&lt;/li&gt;\n&lt;li&gt;Self-directed, credible, and comfortable operating without a predefined account list or fully formed playbook while maintaining disciplined prioritization and execution.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p data-renderer-start-pos=&quot;2729&quot;&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Pay Range Transparency&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400; font-size: 14px;&q",
+   "departments": [
+    {
+     "id": 4054180002,
+     "name": "HQ Management",
+     "child_ids": [],
+     "parent_id": 4001021002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056363002,
+     "name": "Remote - California",
+     "location": "Remote - California",
+     "child_ids": [],
+     "parent_id": 4033534002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7803651002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6076363002,
+   "location": {
+    "name": "United States"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Sales"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 7803651002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "P-1370",
+   "title": "AI Transformation Leader",
+   "company_name": "Databricks",
+   "first_published": "2026-08-25T19:06:31-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-renderer-start-pos=&quot;1648&quot;&gt;With the most complete data &amp;amp; AI stack on the market, Databricks is well suited to be the strategic partner for our customers’ AI transformations. This will require a structured motion and credible representation to engage CEOs and their boards on their AI transformation strategy and to play a pivotal role in helping them realize scaled value from AI. This role will lead in expanding Databrick’s mindshare in the non-technical C-suite and overall share of wallet, leading to owning both the platform conversation and transformation mandate.&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;2006&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;Objective of the role:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Position Databricks as a strategic AI transformation thought partner to the C-suite, in addition to our established status as a tech partner to their organizations&lt;/li&gt;\n&lt;li&gt;Establish trusted advisor status with LoB/functional leaders (e.g., CFO, CMO, etc.), advising on connecting LoB’s key outcomes and capabilities to specific technical use cases and solutions&lt;/li&gt;\n&lt;li&gt;Operationalize seamless execution of the identified transformation objectives with customer teams, partners, and Databricks&lt;/li&gt;\n&lt;li&gt;Lead the creation and activation of a select group of external AI Transformation leaders to serve as an Expert Advisory Council / C-suite user group&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;Responsibilities:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;For a limited group of the highest priority customers:&lt;/li&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop deep C-suite/SVP+ relationships at the customer &amp;amp; their main SIs and other strategic partners, execute on co-sell&lt;/li&gt;\n&lt;li&gt;Co-create the AI Transformation Roadmap&lt;/li&gt;\n&lt;li&gt;Ensure the successful translation of the roadmap from concept to deployment, and value realization by partnering with the FDE team and SIs&lt;/li&gt;\n&lt;/ul&gt;\n&lt;li&gt;For the broader customer set:&lt;/li&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop the engagement model with C-suite leaders, including programs/materials based on the above customer successes for wider enablement and repeatable execution&lt;/li&gt;\n&lt;li&gt;Develop co-sell motions with strategic SIs and MBB/B4 consulting partners&lt;/li&gt;\n&lt;li&gt;Develop scaled operating models with the FDE team and SIs to execute on transformations&lt;/li&gt;\n&lt;li&gt;Cultivate broad Databricks and personal credibility within the target industry segment or LoB function in Databrick’s status as a trusted thought partner in AI transformation / scaled adoption and develop Databrick’s C-suite transformation narrative&lt;/li&gt;\n&lt;li&gt;Develop and lead C-suite workshops to engage customer leadership on their AI transformations&lt;/li&gt;\n&lt;/ul&gt;\n&lt;li&gt;For Databricks:&lt;/li&gt;\n&lt;ul&gt;\n&lt;li&gt;Identify, recruit, and engage recognized external C-suite leaders and visionaries in AI Transformation to form an Expert Advisory Council&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Lead the activities of the Council to provide strategic guidance and operational insights into leading-edge AI Transformation capabilities&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;At least 15 years of experience in digital/AI transformation in enterprises, either as an operator or consultant, with demonstrated successes in creating, architecting, leading, and scaling large-scale transformation mandates&lt;/li&gt;\n&lt;li&gt;At least 5 years experience in working directly with enterprise C-suite to lead and execute against such transformations; built trusted relationships with these senior stakeholders&lt;/li&gt;\n&lt;li&gt;Deep, practical experience in the opportunities, challenges, and solutions for AI transformations in at lea",
+   "departments": [
+    {
+     "id": 4019773002,
+     "name": "Go To Market ",
+     "child_ids": [],
+     "parent_id": 4001021002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056377002,
+     "name": "Remote - New York",
+     "location": "Remote - New York",
+     "child_ids": [],
+     "parent_id": 4033547002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860646002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6547202002,
+   "location": {
+    "name": "United States"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Marketing"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8860646002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "MKTQ327R47",
+   "title": "Analyst Relations Manager",
+   "company_name": "Databricks",
+   "first_published": "2026-10-30T13:53:07-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;MKTQ327R47&lt;/p&gt;\n&lt;p&gt;Databricks is hiring an Analyst Relations Manager to strengthen its position as the category leader in AI, data management, security, business intelligence and emerging markets. You will lead priority analyst evaluations, create the evidence and narratives that differentiate Databricks, and scale the team’s impact through AI-assisted workflows. Working across product, product marketing, sales and executive teams, you will turn analyst insight into better product decisions, positioning and field execution.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;The impact you will have&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Improve Databricks’ placement &lt;/strong&gt;and movement in priority Gartner Magic Quadrants, Forrester Waves, IDC MarketScapes and similar evaluations through complete, differentiated submissions, compelling demonstrations and credible customer evidence.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Increase the team’s evaluation capacity&lt;/strong&gt; without sacrificing quality by delivering priority questionnaires, RFIs, briefings, demonstrations, references and fact checks on time and in full as evaluation volume grows.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Improve the quality and consistency&lt;/strong&gt; of Databricks’ analyst-facing content by developing clear, scoreable proof points and narratives that product and product marketing experts can reuse across evaluations and briefings.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Increase analyst advocacy and market visibility&lt;/strong&gt;, measured by the frequency with which analysts cite or quote Databricks, reference its experts and customers, and invite the company to participate in relevant industry and analyst-firm events.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Improve executive and technical-expert effectiveness&lt;/strong&gt; in high-stakes analyst conversations by ensuring leaders are aligned on narrative, differentiation and proof points before inquiries, briefings, demonstrations and advisory sessions.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Scale AR with AI.&lt;/strong&gt; Build and run AI-assisted workflows for RFI drafting and review, analyst outreach and follow-up, research summaries, and finding analyst quotes and stats. Enable product marketing, product and field teams to complete repeatable research, drafting and follow-up work with less direct AR support.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Turn analyst research, inquiry feedback and evaluation results into recommendations &lt;/strong&gt;that influence product roadmap decisions, messaging, positioning, field plays, campaigns, deals and executive narratives.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What we look for&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;4–7 years of experience in analyst relations, or in product or technical marketing with direct responsibility for major analyst evaluations, ideally in data, analytics, AI/ML or cloud platforms.&lt;/li&gt;\n&lt;li&gt;A track record of improving analyst evaluation placement, market perception or coverage, with results you can clearly describe.&lt;/li&gt;\n&lt;li&gt;Hands-on experience using AI tools to improve research, writing or program workflows, with the ability to identify and implement practical opportunities for scale.&lt;br&gt;Strong technical writing skills and the ability to turn complex product capabilities into differentiated, evidence-based narratives that analysts and senior executives can evaluate quickly.&lt;/li&gt;\n&lt;li&gt;Strong program management skills, including the ability to run multiple detailed, deadline-driven workstreams while maintaining quality and meeting commitments.&lt;/li&gt;\n&lt;li&gt;Experience preparing executives and technical experts for analyst conversations and aligning them on strategy, messaging and proof points.&lt;/li&gt;\n&lt;li&gt;The ability to influence product, marketing and sales partners, move work forward with limited support and",
+   "departments": [
+    {
+     "id": 4001018002,
+     "name": "Marketing",
+     "child_ids": [
+      4062640002,
+      4056743002,
+      4056744002,
+      4056745002,
+      4056746002,
+      4056747002,
+      4056748002,
+      4056749002,
+      4056750002,
+      4076797002,
+      4049569002
+     ],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4000514002,
+     "name": "San Francisco, California",
+     "location": "San Francisco, California",
+     "child_ids": [],
+     "parent_id": 4033534002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6475558002,
+   "location": {
+    "name": "United States"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Field Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8933544002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "FEQ427R382",
+   "title": "Applied AI Architect",
+   "company_name": "Databricks",
+   "first_published": "2026-11-06T12:57:55-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;FEQ427R382&lt;/p&gt;\n&lt;p&gt;As an Applied AI Architect, you will lead the advanced AI/ML technical strategy for your customers — owning complex architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are further developing a technical specialization and are recognized within the Field Engineering team for depth in the specific domain.&lt;br&gt;&lt;br&gt;This position can be remote.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;The Impact You Will Have&lt;br&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own the end-to-end AI/ML technical strategy for your accounts, from discovery through production deployment and consumption growth&lt;/li&gt;\n&lt;li&gt;Lead complex architecture discussions — designing scalable, production-grade solutions spanning AI/ML, including Retrieval-Augmented Generation (RAG), tool calling, multi-agent orchestration, guardrails, AI evaluation, and observability systems&lt;/li&gt;\n&lt;li&gt;Serve as a trusted technical advisor to customer architects, engineering leads, and Directors&lt;/li&gt;\n&lt;li&gt;Drive technical wins in competitive scenarios by demonstrating Databricks’ differentiation through custom-built solutions&lt;/li&gt;\n&lt;li&gt;Develop and declare an emerging technical specialization (archetype) — becoming a go-to resource for your team in that domain&lt;/li&gt;\n&lt;li&gt;Orchestrate cross-functional resources (DSAs, SAs, Partners) to deliver comprehensive solutions for complex customer needs&lt;/li&gt;\n&lt;li&gt;Influence product direction by providing structured feedback on customer requirements and competitive gaps&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What We Look For&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;6+ years in solutions architecture, technical pre-sales, or a senior hands-on technical role in the following areas:&lt;br&gt;\n&lt;ul&gt;\n&lt;li data-renderer-start-pos=&quot;2367&quot;&gt;ML Engineering: Building and maintaining cloud infrastructure (AWS, Azure, or GCP) supporting production ML applications and drift monitoring&lt;/li&gt;\n&lt;li data-renderer-start-pos=&quot;2367&quot;&gt;AI Engineering: Working with LLMs and agentic systems, including vector databases, fine-tuning, AI guardrails, and frameworks like LangChain, Hugging Face, or OpenAI APIs&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;li&gt;Strong coding proficiency in Python and SQL — you must demonstrate live coding, debugging, and solution-building skills&lt;/li&gt;\n&lt;li&gt;Deep expertise in distributed data systems architecture: designing scalable pipelines, streaming architectures, lakehouse patterns, and cloud-native data platforms&lt;/li&gt;\n&lt;li&gt;Proficient on the Databricks Platform (or demonstrated ability to achieve proficiency rapidly) with a developing technical specialization in one area (e.g., real-time/streaming, ML/AI, data governance, migrations)&lt;/li&gt;\n&lt;li&gt;Proven ability to lead architecture discussions with senior technical stakeholders — whiteboarding, design reviews, and trade-off analysis&lt;/li&gt;\n&lt;li&gt;Experience with production deployments on public cloud (AWS, Azure, or GCP), including infrastructure, security, and governance considerations&lt;/li&gt;\n&lt;li&gt;Track record of driving platform adoption and consumption growth within accounts&lt;/li&gt;\n&lt;li&gt;Excellent communication skills — able to translate complex architectures into business value for both technical and executive audiences&lt;/li&gt;\n&lt;li&gt;Bachelor&#39;s or Master&#39;s degree in Computer Science, Engineering, or a quantitative discipline (or equivalent experience)&lt;/li&gt;\n&lt;li&gt;Willingness to travel up to 30% as needed&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Nice to Have&lt;/",
+   "departments": [
+    {
+     "id": 4105410002,
+     "name": "Field Engineering - FE Direct Regulated",
+     "child_ids": [],
+     "parent_id": 4069106002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056386002,
+     "name": "Remote - Arizona",
+     "location": "Remote - Arizona",
+     "child_ids": [],
+     "parent_id": 4033533002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8091041002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6204776002,
+   "location": {
+    "name": "Belgrade, Serbia"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8091041002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "P-1439",
+   "title": "Applied AI Engineer",
+   "company_name": "Databricks",
+   "first_published": "2025-08-15T04:37:01-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;P-1439&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As Applied ML/AI Engineer at Databricks, you will define and create the Agentic Machine Learning revolution. You will help world’s largest companies build and deploy massive classical machine learning solutions (such as personalized recommendations, fraud detection, dynamic pricing, forecasting) fully using Databricks’ agents and harnesses. After 30 years of painfully slow progress, expensive knowledge acquisition and tedious processes in classical ML, the agentic era has ushered innovation, scale and visibility for all: from the most junior data scientists and machine learning engineers to the world class experts. You will work on Databricks’ Genie Code, an agent and an ML “exoskeleton” that is authoring ML, training and deploying models, monitoring and self-healing production ML, all at the top-expert level. Additionally, you will develop ML solutions that under the hood address the most pressing questions non-technical business people have today: predictive and what-if questions.&lt;/p&gt;\n&lt;p&gt;Your work is a top priority for Databricks and you will report to a Principal Software Engineer (a Director level position).&lt;/p&gt;\n&lt;p&gt;The impact you will have:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Build agentic end-to-end systems in a small, highly international team of experienced engineers in a flat and agile organization.&lt;/li&gt;\n&lt;li&gt;Build solutions for people like you: software engineers, ML engineers, data engineers, data scientists and MLOps engineers.&lt;/li&gt;\n&lt;li&gt;Own our applied ML investment by engaging with engineering and product teams across the company.&lt;/li&gt;\n&lt;li&gt;Drive the development and deployment of state-of-the-art ML/AI models and systems that directly impact the capabilities and performance of Databricks’ products, infrastructure, and services.&lt;/li&gt;\n&lt;li&gt;Architect and implement robust, scalable ML infrastructure, including model training and serving components to support seamless integration of AI/ML models into production environments.&lt;/li&gt;\n&lt;li&gt;Work on novel forecasting techniques.&lt;/li&gt;\n&lt;li&gt;Possibilities to contribute to the broader AI community by presenting at conferences and actively participating in open source projects, enhancing Databricks’ reputation as an industry leader.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;What we look for:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;2-8 years of engineering experience in high-velocity, high-growth companies. Infrastructure and system engineers with no ML background and willingness to excel in personal growth are welcome to apply.&lt;/li&gt;\n&lt;li&gt;Strong software engineering skills, and familiarity with software engineering principles around testing and deployment.&lt;/li&gt;\n&lt;li&gt;Experience developing AI/ML systems at scale in production and a strong track record of ML modeling that goes beyond using standard libraries is a plus.&lt;/li&gt;\n&lt;li&gt;Nice to have: experience deploying, scaling, and monitoring models in production; understanding of the unique infrastructure challenges posed by training and serving predictions in Tier 0 environments.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Why Join Us?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Databricks, we are building state-of-the-art AI solutions that redefine how users interact with data and our products. You’ll have the opportunity to shape the future of AI-driven products at Databricks, work with cutting-edge models, and collaborate with a world-class team of AI and ML experts.&lt;/p&gt;\n&lt;p&gt;If you&#39;re excited about pushing the boundaries of AI in real-world applications, we’d love to hear from you!&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizat",
+   "departments": [
+    {
+     "id": 4115423002,
+     "name": "Engineering - Pipeline",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4059154002,
+     "name": "Belgrade, Serbia",
+     "location": "Belgrade, Serbia",
+     "child_ids": [],
+     "parent_id": 4058553002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910846002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6569846002,
+   "location": {
+    "name": "Mountain View, California"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Forward Deployed Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8910846002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "CSQ427R339",
+   "title": "Associate Forward Deployed Engineer",
+   "company_name": "Databricks",
+   "first_published": "2026-10-23T11:19:31-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;h4&gt;CSQ427R339&lt;/h4&gt;\n&lt;h1&gt;&lt;strong&gt;Associate Forward Deployed Engineer (FDE)&amp;nbsp;&lt;/strong&gt;&lt;/h1&gt;\n&lt;p&gt;&lt;strong&gt;Hub Cities: NYC |&amp;nbsp; Mountain View | up to 20% travel to customer sites + Hybrid office expectation&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As an Associate Forward Deployed Engineer (FDE) at Databricks, you&#39;ll be in a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. You&#39;ll work directly with enterprise customers to build and productionize Data &amp;amp; AI solutions on the Databricks platform. This early-career role is ideal for a strong Software Engineer looking to grow into a Forward Deployed Engineer. You will embed with customer teams, ship production-grade systems, and learn the Databricks platform deeply alongside Senior FDEs and our Engineering organization.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Production Solution Delivery: Deliver production-grade systems and reference architectures, contributing reusable frameworks, tools, and best practices along the way.&lt;/li&gt;\n&lt;li&gt;Transformational Impact: Support strategic customers through transformational data &amp;amp; AI projects, from prototype through production deployment.&lt;/li&gt;\n&lt;li&gt;Own the Architecture: Contribute to architecture and design decisions for secure, scalable, full-stack solutions on the Databricks platform.&lt;/li&gt;\n&lt;li&gt;Embed with customer teams to understand their technical and business challenges and help deliver measurable impact.&lt;/li&gt;\n&lt;li&gt;Collaborate closely with senior FDEs, Databricks engineering, and customer support to unblock customers and feed learnings back into the product.&lt;/li&gt;\n&lt;li&gt;Manage technical scope and timelines for your workstreams, growing toward end-to-end delivery ownership.&lt;/li&gt;\n&lt;li&gt;Work with the Databricks technical team, Project Manager, Architect and Customer team to ensure the technical components of the engagement are delivered to meet customer&#39;s needs.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;2+ years of experience in a Software Engineering, Forward Deployed Engineering, or AI Engineering role&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Bachelor’s degree in Computer Science, Data Science, Information Systems, Engineering&lt;/li&gt;\n&lt;li&gt;Strong full-stack software engineering skills proficiency in Python and JavaScript/TypeScript, and comfort working across back-end services, APIs, and modern front-end frameworks.&lt;/li&gt;\n&lt;li&gt;Solid Computer Science fundamentals: data structures, algorithms, testing, and version control.&lt;/li&gt;\n&lt;li&gt;Experience with at least one major cloud platform (AWS, Azure, or GCP), or a strong desire to develop cloud expertise quickly.&lt;/li&gt;\n&lt;li&gt;Familiarity with CI/CD, and an interest in production data architectures and MLOps, ML/AI models and AI APIs.&lt;/li&gt;\n&lt;li&gt;Excellent communication skills and a genuine interest in customer-facing engineering work.&lt;/li&gt;\n&lt;li&gt;Build skills in technical areas, and demonstrate curiosity, adaptability, and eagerness to explore new technologies which support the deployment and integration of Databricks-based solutions to complete customer projects.&lt;/li&gt;\n&lt;li&gt;Experience with Apache Spark or distributed data processing is a plus.&lt;strong&gt; &lt;/strong&gt;We&#39;ll help you build platform depth on the job.&lt;/li&gt;\n&lt;li&gt;Databricks Certification is a plus, and can be obtained after joining.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Recent graduate?: &lt;/strong&gt;We’d love for you to explore our current internship openings on our careers page and submit your application for our roles designed for new college graduates.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;",
+   "departments": [
+    {
+     "id": 4070291002,
+     "name": "Professional Services Operations",
+     "child_ids": [],
+     "parent_id": 4001269002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056363002,
+     "name": "Remote - California",
+     "location": "Remote - California",
+     "child_ids": [],
+     "parent_id": 4033534002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6470284002,
+   "location": {
+    "name": "Remote - Brazil; Sao Paulo, Brazil"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks Brazil LTDA",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Forward Deployed Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8686204002,
+   "updated_at": "2026-12-04T04:21:30-05:00",
+   "requisition_id": "CSQ427R44",
+   "title": "Associate Forward Deployed Engineer (FDE) ",
+   "company_name": "Databricks",
+   "first_published": "2026-12-03T15:35:21-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;CSQ427R44&lt;/p&gt;\n&lt;p&gt;As an Associate Forward Deployed Engineer (FDE) at Databricks, you&#39;ll be in a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. You&#39;ll work directly with enterprise customers to build and productionize Data &amp;amp; AI solutions on the Databricks platform. This early-career role is ideal for a strong Software Engineer looking to grow into a Forward Deployed Engineer. You will embed with customer teams, ship production-grade systems, and learn the Databricks platform deeply alongside Senior FDEs and our Engineering organization.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;The impact you will have:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Production Solution Delivery: Deliver production-grade systems and reference architectures, contributing reusable frameworks, tools, and best practices along the way.&lt;/li&gt;\n&lt;li&gt;Transformational Impact: Support strategic customers through transformational data &amp;amp; AI projects, from prototype through production deployment.&lt;/li&gt;\n&lt;li&gt;Own the Architecture: Contribute to architecture and design decisions for secure, scalable, full-stack solutions on the Databricks platform.&lt;/li&gt;\n&lt;li&gt;Embed with customer teams to understand their technical and business challenges and help deliver measurable impact.&lt;/li&gt;\n&lt;li&gt;Collaborate closely with senior FDEs, Databricks engineering, and customer support to unblock customers and feed learnings back into the product.&lt;/li&gt;\n&lt;li&gt;Manage technical scope and timelines for your workstreams, growing toward end-to-end delivery ownership.&lt;/li&gt;\n&lt;li&gt;Work with the Databricks technical team, Project Manager, Architect and Customer team to ensure the technical components of the engagement are delivered to meet customer&#39;s needs.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;2+ years of experience in a Software Engineering, Forward Deployed Engineering, or AI Engineering role&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Bachelor’s degree in Computer Science, Data Science, Information Systems, Engineering&lt;/li&gt;\n&lt;li&gt;Strong full-stack software engineering skills proficiency in Python and JavaScript/TypeScript, and comfort working across back-end services, APIs, and modern front-end frameworks.&lt;/li&gt;\n&lt;li&gt;Solid Computer Science fundamentals: data structures, algorithms, testing, and version control.&lt;/li&gt;\n&lt;li&gt;Experience with at least one major cloud platform (AWS, Azure, or GCP), or a strong desire to develop cloud expertise quickly.&lt;/li&gt;\n&lt;li&gt;Familiarity with CI/CD, and an interest in production data architectures and MLOps, ML/AI models and AI APIs.&lt;/li&gt;\n&lt;li&gt;Excellent communication skills and a genuine interest in customer-facing engineering work.&lt;/li&gt;\n&lt;li&gt;Build skills in technical areas, and demonstrate curiosity, adaptability, and eagerness to explore new technologies which support the deployment and integration of Databricks-based solutions to complete customer projects.&lt;/li&gt;\n&lt;li&gt;Experience with Apache Spark or distributed data processing is a plus.&lt;strong&gt; &lt;/strong&gt;We&#39;ll help you build platform depth on the job.&lt;/li&gt;\n&lt;li&gt;Databricks Certification is a plus, and can be obtained after joining.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, sans-serif;&quot;&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ off",
+   "departments": [
+    {
+     "id": 4070291002,
+     "name": "Professional Services Operations",
+     "child_ids": [],
+     "parent_id": 4001269002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4059190002,
+     "name": "Remote - Brazil",
+     "location": "Remote - Brazil",
+     "child_ids": [],
+     "parent_id": 4034119002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6577455002,
+   "location": {
+    "name": "United States"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Field Engineering"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8927855002,
+   "updated_at": "2026-12-08T17:33:42-05:00",
+   "requisition_id": "FEQ428R19",
+   "title": "AVP, Field Engineering",
+   "company_name": "Databricks",
+   "first_published": "2026-12-08T17:33:42-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;&lt;strong&gt;Req&lt;/strong&gt; FEQ428R19&lt;/p&gt;\n&lt;div&gt;&lt;strong&gt;AVP, Field Engineering – CMEG (North America)&lt;/strong&gt;&lt;/div&gt;\n&lt;div&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div id=&quot;message-list_1796242090.442599&quot;&gt;\n&lt;div&gt;&lt;strong&gt;Mission&lt;/strong&gt;:&lt;br&gt;&lt;br&gt;We are seeking an exceptional leader to serve as AVP, Field Engineering for Databricks’ Communications, Media, Entertainment, and Gaming (CMEG) business in North America.&lt;br&gt;In this role, you will lead a team of Field Engineering leaders and technical practitioners supporting customers across the end-to-end Databricks journey—from technical discovery and solution validation through production deployment and sustained platform adoption. You will be accountable for helping customers realize business value from the Databricks Data Intelligence Platform, earning technical wins, accelerating consumption, and moving priority workloads into production.&lt;br&gt;You will lead and develop managers and teams spanning Solution Architects (SAs), Specialist Solution Architects (SSAs), and Delivery Solutions Architects (DSAs). Success requires close partnership with CMEG Sales and cross-functional leaders: aligning technical coverage to account priorities, coordinating the right expertise at the right stage, and balancing near-term execution with durable team growth. You will bring a strong understanding of the varied needs of communications, media, entertainment, and gaming customers—from data-intensive, real-time operations to personalized customer and audience experiences.&lt;br&gt;&lt;br&gt;Outcomes:&lt;/div&gt;\n&lt;ul&gt;\n&lt;li&gt;Build an inclusive, collaborative culture across a fast-growing organization; coach and develop leaders, recruit strong talent, and foster resilience and accountability.&lt;/li&gt;\n&lt;li&gt;Scale the North America CMEG Field Engineering organization while maintaining a high talent bar and delivering against hiring and capacity plans.&lt;/li&gt;\n&lt;li&gt;Establish a consistent operating rhythm with clear measures of technical and business progress, including pipeline health, use-case advancement, proof-of-concept and proof-of-value outcomes, technical wins, time to production, and consumption growth.&lt;/li&gt;\n&lt;li&gt;Improve the effectiveness of SAs, SSAs, and DSAs across the customer lifecycle through clear role alignment, thoughtful coverage and prioritization, and repeatable execution.&lt;/li&gt;\n&lt;li&gt;Partner with CMEG Sales leadership to shape account and territory strategy, align technical resources to the highest-impact opportunities, and strengthen coordination across the field.&lt;/li&gt;\n&lt;li&gt;Serve as a trusted executive and technical partner to strategic customers and ecosystem partners, connecting Databricks’ platform capabilities to business priorities in communications, media, entertainment, and gaming.&lt;/li&gt;\n&lt;li&gt;Help customers advance outcomes such as personalized experiences, audience and customer analytics, content and document intelligence, real-time data use cases, and operational efficiency—grounded in their business context and technical needs.&lt;/li&gt;\n&lt;li&gt;Represent customer and field insights internally, helping inform go-to-market priorities, solution strategy, and the evolution of Field Engineering programs.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div&gt;&lt;br&gt;What We Look For:&lt;/div&gt;\n&lt;ul&gt;\n&lt;li&gt;15+ years of experience building and scaling pre-sales, solutions architecture, and/or customer delivery organizations in enterprise technology.&lt;/li&gt;\n&lt;li&gt;Demonstrated success leading through leaders and mentoring technical field teams across in-person and distributed working models.&lt;/li&gt;\n&lt;li&gt;Experience supporting a range of enterprise accounts, from growth and net-new customers to large, complex organizations with significant technical and commercial scope.&lt;/li&gt;\n&lt;li&gt;",
+   "departments": [
+    {
+     "id": 4105462002,
+     "name": "Exec Field Engineering - Unassigned and Exec",
+     "child_ids": [],
+     "parent_id": 4069106002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056363002,
+     "name": "Remote - California",
+     "location": "Remote - California",
+     "child_ids": [],
+     "parent_id": 4033534002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8965328002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6593465002,
+   "location": {
+    "name": "United States"
+   },
+   "metadata": [
+    {
+     "id": 9740521002,
+     "name": "Company Assignment",
+     "value": "Databricks, Inc.",
+     "value_type": "single_select"
+    },
+    {
+     "id": 24059030002,
+     "name": "Career Page Posting Category",
+     "value": [
+      "Sales"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8965328002,
+   "updated_at": "2026-12-10T11:31:55-05:00",
+   "requisition_id": "SLSQ427R1006",
+   "title": "AWS Account Director",
+   "company_name": "Databricks",
+   "first_published": "2026-12-10T11:31:55-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;SLSQ427R1006&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the Team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Databricks&#39;s GTM Partnerships team builds a strategic, global partner ecosystem designed to accelerate customer success and drive growth in support of Databricks&#39;s mission. We collaborate closely across sales, technical success, product, marketing, operations, and leadership teams to turn strategic partnerships into durable commercial outcomes.&lt;/p&gt;\n&lt;p&gt;Within that team, the AWS alliance is a top priority. Success requires more than executive alignment. It requires field enablement, disciplined co-sell execution, strong operating rigor, and fast feedback loops back into the business.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The Account Director will serve as a field-facing leader responsible for enabling AWS sellers, shaping joint account and opportunity strategy, and helping qualified opportunities move efficiently through the co-sell motion. This team focuses on the full sales motion (prospecting to closure) to accelerate the success of Databricks and its partners. You are responsible for running a book of business for the Regulated Industries. This is a revenue-oriented partnerships role for a high-output operator who can translate alliance strategy into pipeline, partner-attached revenue, and repeatable execution. The right candidate knows how to earn mindshare with cloud field teams, navigate ambiguity, and build simple operating mechanisms that scale. You will be responsible for owning and aligning executive engagements. &lt;br&gt;&lt;br&gt;Reporting directly to the AWS Databricks Global VP of Sales, the AWS Sales Manager will be responsible for leading the direct sales effort of AWS Databricks alongside AWS, while coordinating revenue-generating activities with the Databricks sales organization for all Regulated Industries. Proven experience leading an enterprise software sales/consumption process in a complex matrix/v-team and collaborating with SI/consulting partners is paramount. You will have deep experience in working with large technology cloud platform providers, be customer-oriented, excel in a “team selling” approach, and have strong discipline in working towards a value-based sales process. Additionally, we are looking for someone with a strong AWS ecosystem background.&amp;nbsp;&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;2006&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;The impact you will have: &lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Build trusted relationships with AWS Account Managers, Solutions Architects, Specialists, and regional segment leaders to create durable seller mindshare.&lt;/li&gt;\n&lt;li&gt;Enable AWS field teams on positioning, use cases, qualification logic, and how to engage Databricks effectively.&lt;/li&gt;\n&lt;li&gt;Own the in-market operating relationship with AWS sellers across account mapping, joint planning, deal coordination, and escalation management.&lt;/li&gt;\n&lt;li&gt;Identify, shape, and support qualified opportunities emerging from AWS accounts, in close partnership with Databricks sales and technical teams.&lt;/li&gt;\n&lt;li&gt;Drive strong co-sell hygiene across ACE, Marketplace, opportunity tracking, follow-up, and next-step discipline.&lt;/li&gt;\n&lt;li&gt;Develop repeatable sales plays, enablement assets, and field communications that help AWS teams operate more independently over time.&lt;/li&gt;\n&lt;li&gt;Aggregate structured feedback from AWS sellers and customers and translate it into clear recommendations for product, GTM, and operations teams.&lt;/li&gt;\n&lt;li&gt;Help define the operating model, engagement thresholds, and regional strategy that make the AWS motion scalable as demand grows.&lt;/li&gt;\n&lt;li&gt;Collaborate cross-functionally with Partner SAs, Cloud Specialist Sellers, Product, Engineering, Partner Marketing, Partner Ops, and GTM le",
+   "departments": [
+    {
+     "id": 4003100002,
+     "name": "Cloud Sales",
+     "child_ids": [],
+     "parent_id": 4001021002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4056379002,
+     "name": "Remote - Virginia",
+     "location": "Remote - Virginia",
+     "child_ids": [],
+     "parent_id": 4039466002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  }
+ ],
+ "meta": {
+  "total": 802
+ }
+}

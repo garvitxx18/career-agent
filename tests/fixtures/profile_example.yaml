@@ -26,7 +26,7 @@ skills:
 preferences:
   target_roles: [Backend Engineer, Software Engineer, AI Engineer]
   role_keywords_include: [backend, software engineer, software development engineer, sde, developer, java, platform engineer, full stack, ai engineer, agent, product engineer, member of technical staff]
-  role_keywords_exclude: [intern, internship, manager, director, vice president, vp, head of, principal, staff engineer, staff software, sales, account executive, android, ios, data scientist, analyst]
+  role_keywords_exclude: [intern, internship, manager, director, vice president, vp, head of, principal, staff, new grad, graduate program, university grad, sales, account executive, android, ios, data scientist, analyst]
   locations_ok: [Pune, Bengaluru, Bangalore, Mumbai, Hyderabad, India]
   remote_ok: true
   relocation_ok: true

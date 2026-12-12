@@ -1,0 +1,2007 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3538143,
+   "location": {
+    "name": "Hybrid - New York, NY"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "People Success",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "211479",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Internships & Emerging Talent Positions",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 8175363,
+   "updated_at": "2026-10-30T10:53:15-04:00",
+   "requisition_id": "P78056",
+   "title": "Acceleration Programs Intern",
+   "company_name": "Coinbase",
+   "first_published": "2026-09-08T18:53:27-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;This is a 12-week internship during summer 2027.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;You&#39;ll join the Acceleration Programs team within the Talent Density pillar of our People Team, which works to cultivate a culture that attracts, recognizes, and accelerates top talent. As an intern, you&#39;ll align with one or more critical projects that support our number one operating priority: top talent in every seat. You&#39;ll flex program design, project management, and analytical skills while contributing to work that unlocks employees&#39; ability to have a major impact at Coinbase.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Support program design by actively contributing to brainstorms, working sessions, and development of project plans, timelines, and deliverables&lt;/li&gt;\n&lt;li&gt;Partner with Talent Density team members and cross-functional People Team partners to execute program logistics end-to-end&lt;/li&gt;\n&lt;li&gt;Gather and analyze feedback from various sources to assess program effectiveness and contribute actionable recommendations for future iterations&lt;/li&gt;\n&lt;li&gt;Build and maintain documentation for new and existing processes to ensure scalability and clear communication across stakeholders&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Demonstrated experience managing a project from initial concept to completion, including setting timelines and tracking deliverables&lt;/li&gt;\n&lt;li&gt;Analytical and problem-solving capability with a data-driven approach to decision-making&lt;/li&gt;\n&lt;li&gt;Organizational skills sufficient to balance multiple priorities and meet deadlines in a remote environment without close oversight&lt;/li&gt;\n&lt;li&gt;Clear written and verbal communication with the ability to collaborate effectively across teams&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Position ID: &lt;span data-sheets-root=&quot;1&quot;&gt;P78056&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-sheets-root=&quot;1&quot;&gt;#LI-Hybrid&lt;/span&gt;&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;div class=&quot;c-message_kit__blocks c-message_kit__blocks--rich_text&quot;&gt;\n&lt;div class=&quot;c-message__message_blocks c-message__message_blocks--rich_text&quot; data-qa=&quot;message-text&quot;&gt;\n&lt;div class=&quot;p-block_kit_renderer&quot; data-qa=&quot;block-kit-renderer&quot;&gt;\n&lt;div class=&quot;p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first&quot;&gt;\n&lt;div class=&quot;p-rich_text_block",
+   "departments": [
+    {
+     "id": 60542,
+     "name": "Internships & Emerging Talent Positions",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3537638,
+   "location": {
+    "name": "Hybrid - New York, NY"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Finance",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "208714",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Internships & Emerging Talent Positions",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 8173991,
+   "updated_at": "2026-11-19T17:32:17-05:00",
+   "requisition_id": "P78074",
+   "title": "Accounting Intern",
+   "company_name": "Coinbase",
+   "first_published": "2026-09-08T18:28:47-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;This is a 12-week internship during summer 2027.&lt;/p&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;As an Accounting Intern, you&#39;ll join the Accounting team within Finance and get hands-on experience across a wide range of accounting operations. You&#39;ll collaborate with teams like Tax, FP&amp;amp;A, Treasury, and Source-to-Pay to support day-to-day processes, month/quarter-end close, and accounting transformation projects. You&#39;ll contribute real work from balance sheet reconciliations to system implementations, gaining exposure across multiple accounting functions and international stakeholders.&lt;/p&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Prepare assigned balance sheet reconciliations, journal entries, and supporting schedules for month-end close cycles with guidance and review from Accounting team members&lt;/li&gt;\n&lt;li&gt;Collaborate across Global GL Operations, Revenue Accounting, Digital Asset Inventory Accounting, and Capital Markets/Prime Financing Accounting, working with US and international stakeholders&lt;/li&gt;\n&lt;li&gt;Contribute to critical accounting projects such as new system logic implementations, process enhancements, or product launches&lt;/li&gt;\n&lt;li&gt;Support internal and external audits by preparing documentation, including non-US subsidiary statutory financial statements&lt;/li&gt;\n&lt;li&gt;Maintain process documentation and ensure adherence to internal controls, policies, and procedures throughout all assigned workstreams&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Currently pursuing a BA/BS degree in Accounting or a related field with foundational knowledge of US GAAP&lt;/li&gt;\n&lt;li&gt;Demonstrated analytical ability applied to accounting or finance contexts, such as reconciliations, variance analysis, or financial modeling through coursework, projects, or prior experience&lt;/li&gt;\n&lt;li&gt;Proven ability to manage multiple concurrent tasks and meet deadlines, including prioritizing across competing workstreams&lt;/li&gt;\n&lt;li&gt;Familiarity with SQL, Snowflake, Looker, or similar analytics tools, or experience with digital assets and the crypto economy&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Position ID: P78074&lt;/p&gt;\n&lt;p&gt;#LI-Hybrid&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;div class=&quot;c-message_kit__blocks c-message_kit__block",
+   "departments": [
+    {
+     "id": 60542,
+     "name": "Internships & Emerging Talent Positions",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3613105,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Finance",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "204269",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Finance & Accounting",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8360494,
+   "updated_at": "2026-12-03T18:01:05-05:00",
+   "requisition_id": "P78729",
+   "title": "Analyst II, Treasury Operations",
+   "company_name": "Coinbase",
+   "first_published": "2026-12-02T20:14:17-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;md-block&quot;&gt;\n&lt;p&gt;As an Analyst II on the Bank Administration team within Treasury Operations, you&#39;ll help manage Coinbase&#39;s global banking architecture across more than 40 legal entities. The team opens, maintains and closes bank accounts, coordinates KYC with partner banks, and controls user access across banking, payment and investment platforms. You&#39;ll run user access requests and removals, manage KYC requests, keep account and access records accurate, and support account openings in many jurisdictions. It&#39;s a hands-on role where your precision helps build scalable, well-controlled banking operations at a fast-growing global company.&lt;/p&gt;\n&lt;p&gt;This role is open to candidates in the US or Ireland.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=&quot;md-block&quot;&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=&quot;md-block&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Own the full lifecycle of bank account administration across global banking partners, from opening new accounts to maintaining existing ones and executing closures.&lt;/li&gt;\n&lt;li&gt;Execute user access provisioning and de-provisioning across banking, payment and investment platforms, maintaining appropriate controls and audit trails.&lt;/li&gt;\n&lt;li&gt;Drive KYC reviews and documentation gathering to meet banking partner requirements and regulatory obligations.&lt;/li&gt;\n&lt;li&gt;Safeguard the accuracy of bank account and user access records.&lt;/li&gt;\n&lt;li&gt;Partner with Compliance, Legal and Finance to ensure all banking activities align with internal policies and external regulations.&lt;/li&gt;\n&lt;li&gt;Strengthen process documentation and support improvement initiatives that scale Treasury Operations workflows as Coinbase grows its banking footprint.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;div class=&quot;md-block&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=&quot;md-block&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;1+ years of experience in treasury operations, banking operations or financial operations, with direct, hands-on exposure to bank account administration.&lt;/li&gt;\n&lt;li&gt;Demonstrated experience running KYC documentation processes and managing banking partner requirements.&lt;/li&gt;\n&lt;li&gt;Proven ability to manage user access controls across financial platforms in line with audit and compliance standards.&lt;/li&gt;\n&lt;li&gt;Working knowledge of banking regulations and anti-money laundering (AML) frameworks relevant to account administration.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;p&gt;&lt;span data-sheets-root=&quot;1&quot;&gt;Position ID: P78729&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span",
+   "departments": [
+    {
+     "id": 967,
+     "name": "Finance & Accounting",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8281622?gh_jid=8281622",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3582184,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Security",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "205172",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Security & Privacy",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8281622,
+   "updated_at": "2026-10-30T11:06:24-04:00",
+   "requisition_id": "P78177",
+   "title": "Analyst, Privacy (Privacy Assessments)",
+   "company_name": "Coinbase",
+   "first_published": "2026-10-22T20:03:47-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;As a Privacy Analyst on the Privacy Operations team within Security, you&#39;ll play a central role in how Coinbase identifies and manages privacy risk across its products and platforms. This team partners with Legal, Product, and Engineering to perform privacy assessments, manage privacy issues through the product lifecycle, and continuously improve the frameworks and tooling that keep customer data safe. You&#39;ll own the execution of complex privacy assessments for new products and features, drive issue remediation, and build scalable processes that embed privacy by design into how Coinbase ships.&lt;/p&gt;\n&lt;p&gt;What you&#39;ll do:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own end-to-end privacy assessments for new products and features, synthesizing findings and driving remediation with cross-functional partners across Legal, Product, and Engineering.&lt;/li&gt;\n&lt;li&gt;Perform regulatory requirement mapping against the privacy common controls framework and identify where control updates are needed to address evolving obligations.&lt;/li&gt;\n&lt;li&gt;Track privacy requirements and issues throughout the product lifecycle, managing escalations and driving timely resolution with business owners.&lt;/li&gt;\n&lt;li&gt;Partner with Product and Engineering teams by embedding into roadmap planning processes and advising on privacy-by-design principles for onchain and web3 products.&lt;/li&gt;\n&lt;li&gt;Identify and implement automation and AI-driven process improvements to streamline privacy assessments and issue management workflows.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Required Skills and Experience:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;3+ years in technology risk management with a focus on privacy or security, including hands-on experience conducting privacy assessments (DPIAs/PIAs, data flow reviews, or equivalent).&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to map regulatory requirements (GDPR, CCPA, PIPEDA, ePrivacy) to operational controls and validate remediation efforts.&lt;/li&gt;\n&lt;li&gt;Proven ability to translate privacy legal guidance and product specs into functional requirements and actionable remediation plans.&lt;/li&gt;\n&lt;li&gt;Experience managing a high volume of concurrent assessments while balancing strategic priorities and stakeholder escalations across technical and non-technical audiences.&lt;/li&gt;\n&lt;li&gt;Familiarity with applying privacy principles to blockchain, onchain, and web3 products or willingness to develop this expertise rapidly.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;#LI-Remote&lt;/em&gt;&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt",
+   "departments": [
+    {
+     "id": 968,
+     "name": "Security & Privacy",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3538170,
+   "location": {
+    "name": "Hybrid - New York, NY"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Platform",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "211681",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Internships & Emerging Talent Positions",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 8175471,
+   "updated_at": "2026-10-30T11:01:52-04:00",
+   "requisition_id": "P78159",
+   "title": "Analytics Engineer Intern",
+   "company_name": "Coinbase",
+   "first_published": "2026-09-08T18:20:56-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;This is a 12-week internship during summer 2027.&lt;/p&gt;\n&lt;p&gt;You&#39;ll join the Analytics Engineering team within Platform, which builds and maintains the trusted data infrastructure that powers decision-making across Coinbase. As an Analytics Engineer Intern, you&#39;ll model complex data, build scalable pipelines, and deliver insights that help teams across the company unlock the full potential of our data. You will gain hands-on experience building production data systems at scale, mentorship from senior analytics engineers, and exposure to how data powers decision-making across a publicly traded crypto-native company.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Build and maintain dimensional data models that transform raw data into clean, reliable datasets used by analysts, data scientists, and product teams across the organization.&lt;/li&gt;\n&lt;li&gt;Develop data pipelines using SQL, ensuring data quality, freshness, and documentation meet production standards.&lt;/li&gt;\n&lt;li&gt;Partner with cross-functional stakeholders to understand their data needs and deliver well-structured datasets or dashboards that enable self-serve analytics.&lt;/li&gt;\n&lt;li&gt;Leverage generative AI tools to streamline data development, modeling, and documentation workflows.&lt;/li&gt;\n&lt;li&gt;Investigate and resolve data quality issues, implementing tests and monitors that catch problems before they reach downstream consumers.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Currently pursuing a degree in computer science, data science, statistics, economics, or a related quantitative field, or equivalent experience&lt;/li&gt;\n&lt;li&gt;Demonstrated proficiency in SQL through coursework, projects, or prior internship experience, with the ability to write complex queries involving joins, window functions, and aggregations.&lt;/li&gt;\n&lt;li&gt;Familiarity with at least one programming language (Python preferred)&lt;/li&gt;\n&lt;li&gt;Ability to communicate technical concepts clearly to both technical and non-technical audiences, demonstrated through project presentations, dashboards, documentation, or collaborative work.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Req ID: P78159&lt;/p&gt;\n&lt;p&gt;#LI-Hybrid&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;div class=&quot;c-message_kit__blocks c-message_kit__blocks--rich_text&quot;&gt;\n&lt;div class=&quot;c-message__message_blocks c-message__message_blocks--rich_text&q",
+   "departments": [
+    {
+     "id": 60542,
+     "name": "Internships & Emerging Talent Positions",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8460670?gh_jid=8460670",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3663908,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Compliance",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "203977",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Compliance & AML Operations",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8460670,
+   "updated_at": "2026-12-09T16:02:42-05:00",
+   "requisition_id": "P79013",
+   "title": "Associate Manager, Broker-dealer Compliance",
+   "company_name": "Coinbase",
+   "first_published": "2026-12-09T16:02:42-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;As a Compliance Associate, Broker-Dealer on the Institutional Compliance team, you&#39;ll provide compliance oversight for Coinbase Capital Markets (CCM), a FINRA member broker-dealer, ensuring CCM meets its regulatory obligations as the Product team develops and scales Coinbase&#39;s equities product offering. The Institutional Compliance team supports the Institutional Product Group in building effective compliance programs across the business. You&#39;ll own day-to-day compliance operations across trading, reporting, marketing review, and regulatory filings, partnering closely with cross-functional teams to maintain a best-in-class control framework.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own compliance oversight across all aspects of CCM, including trading, reporting, marketing communications, policies and procedures, and compliance training.&lt;/li&gt;\n&lt;li&gt;Support the design, implementation, and ongoing enhancement of compliance controls for new and expanding business lines, coordinating with Legal, Operations, Product, Risk, Finance, and Audit.&lt;/li&gt;\n&lt;li&gt;Review and approve marketing communications for retail customers, ensuring materials are fair, balanced, accurate, and appropriately risk-disclosed.&lt;/li&gt;\n&lt;li&gt;Execute regulatory filings including FINRA U4/U5s, Form CRS, and 4530, and coordinate responses to regulatory exams and inquiries.&lt;/li&gt;\n&lt;li&gt;Investigate customer complaints, assess potential regulatory and compliance implications, coordinate escalation and response, and identify trends or control enhancements.&lt;/li&gt;\n&lt;li&gt;Partner with the Market Surveillance team, Clearing Firm, and firm principals to ensure robust monitoring programs and supervisory structures under FINRA Rule 3110.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;4+ years of experience on a broker-dealer compliance team supporting publicly traded markets or security products, with active FINRA Series 7 and 24.&lt;/li&gt;\n&lt;li&gt;Experience supporting one or more of the following: IPOs, options, margin, equities trading, or other complex security activities.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to research and assess customer complaints, regulatory requirements, and filing obligations, documenting clear conclusions and recommendations.&lt;/li&gt;\n&lt;li&gt;Experience drafting compliance policies, administering training, and supporting both institutional and retail customers.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt",
+   "departments": [
+    {
+     "id": 287433,
+     "name": "Compliance & AML Operations",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8394348?gh_jid=8394348",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3623063,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Finance",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "211868",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Finance & Accounting",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8394348,
+   "updated_at": "2026-11-17T12:32:28-05:00",
+   "requisition_id": "P79193",
+   "title": "Associate Manager, SOX and Internal Controls",
+   "company_name": "Coinbase",
+   "first_published": "2026-11-17T12:19:42-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;About the team&lt;br&gt;The Finance Controls team helps management establish and maintain effective internal controls over financial reporting. We partner closely with control owners, Finance and Accounting leaders, Internal Audit, external auditors, Technology and Security teams, Legal, Compliance, and other cross-functional partners to strengthen the control environment and support reliable financial reporting.&lt;br&gt;&lt;br&gt;As an Associate Manager, SOX &amp;amp; Internal Controls, you&#39;ll own a defined set of business processes within Coinbase&#39;s SOX and SOC 1 programs from end to end. Our Internal Controls team keeps Coinbase audit-ready by designing, documenting, and monitoring the controls that safeguard financial reporting across a fast-changing crypto platform. You&#39;ll bring a technology lens to controls work, mapping data flows from source systems to financial statements, evaluating automated control evidence, and driving remediation when gaps arise.&lt;br&gt;&lt;br&gt;What you&#39;ll do:&lt;/div&gt;\n&lt;ul&gt;\n&lt;li&gt;Own assigned SOX business processes end to end, including process narratives, risk-and-control matrices, key systems, automated controls, and business process controls, keeping each area audit-ready through continuous documentation and design updates.&lt;/li&gt;\n&lt;li&gt;Partner with Technology, Engineering, Security Compliance, and Finance Analytics to scope IT general controls and IT application controls, map data flows, and evaluate the reliability of system-generated evidence.&lt;/li&gt;\n&lt;li&gt;Lead day-to-day SOX and SOC 1 execution for your area, including risk assessment, scoping, walkthroughs, testing coordination, deficiency evaluation, and remediation tracking with control owners.&lt;/li&gt;\n&lt;li&gt;Coordinate audit readiness and information requests with Internal Audit and external auditors, ensuring support is timely, complete, and well organized.&lt;/li&gt;\n&lt;li&gt;Advise control owners on control design, evidence quality, and sustainable remediation while helping improve repeatable standards, playbooks, and evidence workflows across the function.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div&gt;&lt;br&gt;Required Skills and Experience:&lt;/div&gt;\n&lt;ul&gt;\n&lt;li&gt;6+ years in SOX, IT audit, internal controls, controllership, or a closely related controls function, with Big Four or public accounting experience preferred.&lt;/li&gt;\n&lt;li&gt;Demonstrated ownership of a business process or controls workstream end to end, from documentation through testing and remediation, in a heavily automated, high-change environment.&lt;/li&gt;\n&lt;li&gt;Working knowledge of ITGCs (access, change management, operations), IT application controls, and system-generated reports, with the ability to trace how a system supports a financial process.&lt;/li&gt;\n&lt;li&gt;Hands-on experience with data validation across systems using SQL, spreadsheets, or analytics tools to test c",
+   "departments": [
+    {
+     "id": 967,
+     "name": "Finance & Accounting",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3534949,
+   "location": {
+    "name": "Hybrid - San Francisco, CA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Emerging Talent",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": null,
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Internships & Emerging Talent Positions",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 8168322,
+   "updated_at": "2026-09-08T18:15:06-04:00",
+   "requisition_id": "GETR-PAPM00US-Q326",
+   "title": "Associate Product Manager Intern",
+   "company_name": "Coinbase",
+   "first_published": "2026-09-08T18:13:14-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;This is a 12-week internship during summer 2027.&lt;/p&gt;\n&lt;p&gt;As an Associate Product Manager (APM) Intern, you&#39;ll spend 12 weeks partnering with engineering, design, and cross-functional teams to build products that bring the world onchain. Coinbase&#39;s product managers play a pivotal role in shaping the future of cryptocurrency and creating an open financial system, and you&#39;ll experience that firsthand. You&#39;ll own a meaningful product area, ship real features used by millions of customers, and develop the strategic thinking that defines great product managers.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Product Group Teams (internship location = San Francisco):&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Consumer - Shape the fastest way to access crypto through the Coinbase retail app, advanced trade, dApps, and staking, paving the way for the future onchain.&lt;/li&gt;\n&lt;li&gt;Developer - Drive the roadmap for simple, secure APIs and SDKs that bring a million builders onchain across payments, trading, wallets, and stablecoins.&lt;/li&gt;\n&lt;li&gt;Institutional - Lead product initiatives enabling thousands of large financial institutions to securely custody digital assets, stake, and participate in the crypto economy.&lt;/li&gt;\n&lt;li&gt;Platform - Own product strategy for the scalable, compliant foundational systems (Identity, FinHub, Payments) that underpin all Coinbase products and leverage machine learning to drive intelligent automation.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Core Teams (internship location = New York City):&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Enterprise Applications and Architecture (EAA) - Drive the roadmap for internal platforms that enhance customer support, HR tools, and compliance through automation and customer-first engineering.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own the definition of product requirements and drive execution of a product launch alongside engineering, design, and data partners.&lt;/li&gt;\n&lt;li&gt;Build a forward-looking product strategy for your assigned area using user research, market data, and competitive analysis.&lt;/li&gt;\n&lt;li&gt;Lead user research and feedback loops to maintain a customer-centric approach and guide product decisions with measurable data.&lt;/li&gt;\n&lt;li&gt;Set success metrics for your launches and analyze results at each stage to inform iteration and future roadmap priorities.&lt;/li&gt;\n&lt;li&gt;Develop deep expertise in Coinbase&#39;s competitive position across the onchain ecosystem, including DeFi, NFTs, Layer 2 blockchains, and trading infrastructure.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Prior internship or project experience in software product management, product design, or a technical cross-functional role where you shipped a product or f",
+   "departments": [
+    {
+     "id": 60542,
+     "name": "Internships & Emerging Talent Positions",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8411576?gh_jid=8411576",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3629932,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Marketing",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "204607",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Marketing & Communications",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8411576,
+   "updated_at": "2026-11-30T10:49:35-05:00",
+   "requisition_id": "P79280",
+   "title": "Brand Partnership Associate - esports, Gaming & Internet Culture",
+   "company_name": "Coinbase",
+   "first_published": "2026-11-24T14:33:37-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;52 million Americans own crypto, and they skew younger, more diverse, and more digitally engaged. Coinbase is building the platform for the onchain economy, from crypto trading to tokenized stocks, prediction markets, and beyond. The Brand Partnerships team meets this audience where they already are, partnering with premium sports, gaming, and lifestyle properties to build cultural relevance and shift brand perception through activations that feel unconventional yet native. As a Brand Partnership Associate - esports, Gaming &amp;amp; Internet Culture, you&#39;ll own the coordination and operational execution across Coinbase’s gaming and crypto portfolio, including partnerships with Riot Games, Polytopia, and gaming and crypto-native creators, managing timelines, partner deliverables, and activation logistics.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop and maintain relationships with key gaming partners and support the Sr. Manager and cross-functional teams on brand initiatives leveraging the gaming and creator portfolio.&lt;/li&gt;\n&lt;li&gt;Own asset inventories, activation trackers, and timeline management for Riot Games, Polytopia, and gaming and crypto-native creator partnerships, and maintain a tracker for emerging pilot opportunities.&lt;/li&gt;\n&lt;li&gt;Lead day-to-day project management for gaming activations, including weekly status updates, meeting notes, creative approvals, partner follow-ups, and coordination with external partners.&lt;/li&gt;\n&lt;li&gt;Support GTM strategy and briefing/ideation for marquee moments like Worlds and Champs, and build mid-season and end-of-season recaps.&lt;/li&gt;\n&lt;li&gt;Surface and track emerging gaming, esports, and internet culture experiments and unofficial partnership opportunities for senior leadership.&lt;/li&gt;\n&lt;li&gt;Drive budget tracker upkeep, purchase order processing, and invoice reconciliation across the sports portfolio.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;2+ years of experience in esports, gaming marketing, and/or creator/influencer marketing partnerships and a strong passion for crypto.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to manage multiple concurrent project timelines, deliverables, and external partner relationships simultaneously.&lt;/li&gt;\n&lt;li&gt;Hands-on experience coordinating with agencies and creators, including managing briefs, content approvals, deliverables, and posting schedules.&lt;/li&gt;\n&lt;li&gt;Proven success working cross-functionally with creative, social, communications, and analytics teams to deliver activations on time.&lt;/li&gt;\n&lt;li&gt;Familiarity with the gaming, esports, or internet culture ecosystem, including publishers, tournament organizers, streaming platforms, and creator networks.&lt;/li&gt;\n&lt;li&gt;A pulse on emergi",
+   "departments": [
+    {
+     "id": 51578,
+     "name": "Marketing & Communications",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3577482,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Marketing",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "204607",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Marketing & Communications",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8268156,
+   "updated_at": "2026-11-30T19:07:05-05:00",
+   "requisition_id": "P78207",
+   "title": "Brand Partnership Associate, Sports",
+   "company_name": "Coinbase",
+   "first_published": "2026-11-24T14:27:23-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;52 million Americans own crypto, and they skew younger, more diverse, and more digitally engaged. Coinbase is building the platform for the onchain economy, from crypto trading to tokenized stocks, prediction markets, and beyond. The Brand Partnerships team meets this audience where they already are, partnering with premium sports, gaming, and lifestyle properties to build cultural relevance and shift brand perception through activations that feel unconventional yet native. As a Brand Partnership Associate - Sports, you&#39;ll own the coordination and operational execution across a multi-sport portfolio that includes Aston Martin F1, Golden State Warriors, Valkyries, New York Liberty, and emerging properties, managing timelines, partner deliverables, and hospitality logistics across some of the most visible partnerships in the industry.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop and maintain relationships with key brand partners and support Sr. Manager and cross-functional teams on brand initiatives leveraging the sports portfolio.&lt;/li&gt;\n&lt;li&gt;Own asset inventories, activation trackers, and timeline management across sports partnerships, and maintain a tracker for emerging sports pilot opportunities.&lt;/li&gt;\n&lt;li&gt;Lead project management for sports activations, including weekly status updates, meeting notes, creative approvals and coordination with external partners.&lt;/li&gt;\n&lt;li&gt;Drive budget tracker upkeep, purchase order processing, and invoice reconciliation across the sports portfolio.&lt;/li&gt;\n&lt;li&gt;Manage hospitality operations for Warriors, Valkyries, and Liberty: ticket inventory, guest lists, internal distribution, and on-site hosting.&lt;/li&gt;\n&lt;li&gt;Support GTM strategy and briefing/ideation strategies, mid and end-of-season recaps, and materials for renewals/decisions.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;2+ years of experience in sports marketing, partnerships or sponsorship management.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to manage multiple concurrent project timelines, deliverables, and external partner relationships simultaneously.&lt;/li&gt;\n&lt;li&gt;Hands-on experience with budget tracking, purchase orders, and invoice reconciliation in a marketing or partnerships context.&lt;/li&gt;\n&lt;li&gt;Proven success working cross-functionally with creative, social, communications, and analytics teams to deliver activations on time.&lt;/li&gt;\n&lt;li&gt;Familiarity with sports partnership ecosystems, including rights holders, agencies, and hospitality logistics, with direct experience in professional basketball, Formula One, tennis, or golf preferred.&lt;/li&gt;\n&lt;li&gt;A pulse on emerging cultural trends, with a track record of identifying moments early and connecting them to brand",
+   "departments": [
+    {
+     "id": 51578,
+     "name": "Marketing & Communications",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8249920?gh_jid=8249920",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3569319,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Institutional",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "205958",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Institutional Sales, Trading, and Prime Services",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8249920,
+   "updated_at": "2026-10-30T11:12:04-04:00",
+   "requisition_id": "P78293",
+   "title": "Broker Dealer Operations, Senior Associate",
+   "company_name": "Coinbase",
+   "first_published": "2026-10-02T15:45:07-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;As a Senior Associate, Broker Dealer Operations, you&#39;ll join the Coinbase Capital Markets (CCM) team and serve as a subject-matter expert within the operational engine supporting Coinbase&#39;s U.S. equities brokerage business. This team keeps customer accounts, trades, cash, positions, transfers, corporate actions, and regulatory reporting accurate, controlled, and scalable. You&#39;ll independently manage complex operational workflows, strengthen controls, and partner with Apex and internal teams to turn recurring manual work into reliable processes and tooling.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Own recurring broker-dealer operations workflows across one or more areas, including reconciliations, corporate actions, securities transfers, account maintenance, error processing, and regulatory reporting support.&lt;/li&gt;\n&lt;li&gt;Perform daily order, trade, position, balance, and cash reconciliations between Coinbase and Apex records, investigating breaks, documenting root causes, and driving resolution to closure.&lt;/li&gt;\n&lt;li&gt;Manage complex exceptions and time-sensitive incidents by coordinating remediation across Apex, Engineering, Product, Trading, CX, Compliance, Finance, Legal, and Risk, prioritizing by customer, financial, and regulatory impact.&lt;/li&gt;\n&lt;li&gt;Build and maintain audit-ready documentation, including SOPs, runbooks, control checklists, and process maps, translating operational lessons into durable controls.&lt;/li&gt;\n&lt;li&gt;Partner with Product and Engineering to define operational requirements, test new functionality, validate launch readiness, and improve tooling, dashboards, and automation.&lt;/li&gt;\n&lt;li&gt;Identify systemic failure modes and lead process-improvement initiatives that reduce manual work, improve detection and recovery speed, and strengthen operational resilience.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Required skills and experience:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years in financial services operations, broker-dealer operations, clearing and settlement, trade support, or a related operational control function, with direct experience in the U.S. equities trade lifecycle (order processing, settlement, positions, cash movements, corporate actions, securities transfers).&lt;/li&gt;\n&lt;li&gt;Proven ability to independently manage complex operational issues across multiple systems, driving investigation, escalation, remediation, and closure without relying on existing runbooks for every scenario.&lt;/li&gt;\n&lt;li&gt;Track record of authoring or materially improving SOPs, runbooks, controls documentation, or audit-support materials in a regulated environment.&lt;/li&gt;\n&lt;li&gt;Hands-on experience with clearing firm or broker-dealer systems (Apex Clearing, Apex Ascend, or equivalent), plus working proficiency in SQL, Jira, and data-quality or workflow-automation ",
+   "departments": [
+    {
+     "id": 75467,
+     "name": "Institutional Sales, Trading, and Prime Services",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3538144,
+   "location": {
+    "name": "Hybrid - New York, NY"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Finance",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "203959",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Internships & Emerging Talent Positions",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 8175366,
+   "updated_at": "2026-11-19T17:47:05-05:00",
+   "requisition_id": "P78081",
+   "title": "Business Controller Intern",
+   "company_name": "Coinbase",
+   "first_published": "2026-09-08T18:37:53-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;This is a 12-week internship during summer 2027.&lt;/p&gt;\n&lt;p&gt;As a Business Controller Intern on the Finance team, you&#39;ll spend 12 weeks embedded with our Business Controller group, helping manage and improve Coinbase&#39;s finance product launch review program. You&#39;ll coordinate work across Finance, Product, Engineering, Compliance, Legal, and Operations to ensure launch reviews are well-scoped, risks are identified, decisions are documented, and commitments stay on track. This role sits at the intersection of finance fundamentals, cross-functional coordination, and process improvement using data, AI, and automation.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Coordinate finance product launch review workstreams across Finance and cross-functional partners, tracking owners, dependencies, risks, decisions, and deadlines through completion&lt;/li&gt;\n&lt;li&gt;Support launch reviews by evaluating requirement documents, determining stakeholder impact, and confirming the validity of test transactions&lt;/li&gt;\n&lt;li&gt;Maintain project plans, action-item trackers, launch dashboards, status updates, and process documentation to ensure clear visibility, consistent execution, and adherence to internal control frameworks&lt;/li&gt;\n&lt;li&gt;Facilitate follow-up with stakeholders to resolve open questions, address blockers, and keep launch deliverables on track&lt;/li&gt;\n&lt;li&gt;Identify opportunities to improve the launch review process through data, AI, automation, and standardized workflows&lt;/li&gt;\n&lt;li&gt;Collaborate cross-functionally with Controllership, Tax, Treasury, Risk, Product, Engineering, Compliance, Legal, and Operations to address the financial implications of product releases&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Currently pursuing a BA/BS degree in Accounting, Finance, or a related field with coursework in US GAAP or financial reporting&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to manage multiple workstreams simultaneously, including prioritizing competing deadlines, coordinating stakeholders, tracking action items, and driving follow-through&lt;/li&gt;\n&lt;li&gt;Proven ability to bring structure to ambiguous processes and communicate progress clearly, including providing status updates, surfacing risks and blockers, and aligning stakeholders on owners and next steps&lt;/li&gt;\n&lt;li&gt;Experience synthesizing data from multiple sources and presenting clear, structured findings to non-technical audiences&lt;/li&gt;\n&lt;li&gt;Hands-on experience using AI tools (e.g., LibreChat, Claude) and working knowledge of SQL or analytics platforms (Databricks, Snowflake, Looker, or similar) for analysis, automation, or workflow improvement&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready output",
+   "departments": [
+    {
+     "id": 60542,
+     "name": "Internships & Emerging Talent Positions",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/7980600?gh_jid=7980600",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3463590,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Business",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "209648",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Business Operations & Strategy",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 7980600,
+   "updated_at": "2026-12-04T16:18:42-05:00",
+   "requisition_id": "P77079",
+   "title": "Business Operations, Senior Associate",
+   "company_name": "Coinbase",
+   "first_published": "2026-07-07T10:02:41-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;message-list_1792523671.847289&quot;&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;\n&lt;div&gt;We&#39;re hiring for opportunities across Consumer, Institutional, Base, and Stablecoins and will work through placement / fit through the interview process. As a Business Operations Senior Associate on the Business Operations &amp;amp; Strategy team, you&#39;ll partner directly with senior leadership on Coinbase&#39;s highest-priority strategic and operational challenges. You&#39;ll work primarily with product and sales leaders, structuring complex problems, building quantitative business cases, and translating data into executive-level recommendations that shape product and segment strategy.&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Structure complex, ambiguous strategic problems for Coinbase&#39;s leadership team and develop actionable recommendations backed by data and quantitative modeling.&lt;/li&gt;\n&lt;li&gt;Build business cases and financial models that identify new opportunities and directly inform Institutional product and go-to-market strategy.&lt;/li&gt;\n&lt;li&gt;Develop and maintain a deep understanding of competitive positioning, peer benchmarks, and the evolving crypto landscape to sharpen strategic recommendations.&lt;/li&gt;\n&lt;li&gt;Design and implement experiments to validate hypotheses, measure impact, and drive measurable changes across Institutional products.&lt;/li&gt;\n&lt;li&gt;Own problems end-to-end, from initial framing through analysis, recommendation, and implementation, not just the slide deck.&lt;/li&gt;\n&lt;li&gt;Strengthen team capabilities by improving existing processes, frameworks, and operational tooling.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience in management consulting, investment banking, corporate strategy, or product strategy, with demonstrated ownership of end-to-end strategic workstreams.&lt;/li&gt;\n&lt;li&gt;Proven ability to build quantitative models and business cases that have directly influenced executive or leadership decisions.&lt;/li&gt;\n&lt;li&gt;Familiarity with institutional finance, capital markets, or crypto/digital assets markets.&lt;/li&gt;\n&lt;li&gt;Track record of delivering clear, concise written and verbal recommendations to senior stakeholders in ambiguous, fast-moving environments.&lt;/li&gt;\n&lt;li&gt;Exposure to SQL and BI tools (e.g., Hex, Superset, Looker) or crypto analytics tools (e.g., Dune Analytics, Etherscan) is a plus but not required.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive",
+   "departments": [
+    {
+     "id": 50902,
+     "name": "Business Operations & Strategy",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8238573?gh_jid=8238573",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3564945,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "202620",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8238573,
+   "updated_at": "2026-10-30T10:28:24-04:00",
+   "requisition_id": "P77106",
+   "title": "Capacity Planning Lead",
+   "company_name": "Coinbase",
+   "first_published": "2026-09-28T18:50:53-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;We are seeking an L4 Capacity Planning Lead to join Coinbase&#39;s Compliance Workforce Management team. This role is central to translating volume trends, staffing assumptions, and business inputs into actionable short- and medium-range capacity plans that help our compliance operation meet regulatory demand efficiently and cost-effectively. The ideal candidate brings deep WFM domain expertise, strong analytical fundamentals, and the ability to operate with ownership and precision in a fast-moving, AI-informed planning environment. You&#39;ll work at the intersection of forecasting, operations, and cross-functional stakeholder collaboration to ensure our Compliance functions are always staffed to meet a continuously evolving demand landscape.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own forecasts and short-range capacity plans across multiple compliance queues and markets, translating volume, AHT, and shrinkage trends into staffing requirements and coverage plans&lt;/li&gt;\n&lt;li&gt;Use hybrid human–AI tooling to build and maintain capacity models that reflect the growing complexity of our support channels and workforce structure&lt;/li&gt;\n&lt;li&gt;Create multi-scenario staffing plans that model trade-offs between Service Levels, Employee Experience, Operational Flexibility, and Cost Effectiveness&lt;/li&gt;\n&lt;li&gt;Partner with vendor management and BPO partners to ensure staffing targets and contractual SLAs are met&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Collaborate with Compliance Operations, Finance, and Recruiting to align capacity plans with headcount budgets, growth targets, and business priorities&lt;/li&gt;\n&lt;li&gt;Analyze drivers of forecast misses and continuously improve forecasting methodology using statistical and data-driven approaches&lt;/li&gt;\n&lt;li&gt;Automate and streamline planning processes to reduce manual effort and increase the accuracy and scalability of outputs&lt;/li&gt;\n&lt;li&gt;Clearly communicate capacity risks, dependencies, and staffing recommendations to operational stakeholders and WFM leadership&lt;/li&gt;\n&lt;li&gt;Utilize generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required skills and experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Minimum 4 years of relevant experience in Workforce Management, with demonstrated expertise in capacity planning and forecasting&lt;/li&gt;\n&lt;li&gt;Proven ability to build and maintain capacity models, with strong proficiency in Excel and/or Google Sheets; experience with WFM platforms (e.g., Assembled or comparable)&lt;/li&gt;\n&lt;li&gt;Experience working across multiple support channels and planning for both FTE and vendor/BPO workforces&lt;/li&gt;\n&lt;li&gt;Ability to work with large datasets to identify tren",
+   "departments": [
+    {
+     "id": 741,
+     "name": "Customer Experience",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8393768?gh_jid=8393768",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3622829,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Platform",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "99251",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Business Operations & Strategy",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 8393768,
+   "updated_at": "2026-12-07T10:02:04-05:00",
+   "requisition_id": "P79195",
+   "title": "Chief of Staff, CTO",
+   "company_name": "Coinbase",
+   "first_published": "2026-11-16T16:51:37-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;md-block&quot;&gt;\n&lt;p&gt;The CTO organization spans 700+ people across Platform, AI, Engineering, Enterprise Engineering and IT. The Chief of Staff to the CTO is a one-person force multiplier. You own the CTO&#39;s time, attention, decisions, and follow-through, and increasingly you build the AI agents that run their operating system.&amp;nbsp;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=&quot;md-block&quot;&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=&quot;md-block&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Own the CTO&#39;s operating system: how their week, preparation, and decisions flow, with a running decision and commitment log so decisions get made once, stick, and each follow-up has a named owner.&lt;/li&gt;\n&lt;li&gt;Be where they cannot be: represent them in forums and cross-functional discussions across Platform, AI, Engineering, Core, and the executive team, bring back the signal, and unblock without escalation.&lt;/li&gt;\n&lt;li&gt;Carry their voice: write and edit town halls, AMAs, all-hands remarks, board materials, and Slack posts so their point of view lands crisply and on time.&lt;/li&gt;\n&lt;li&gt;Build and scale AI agents that absorb more of their operating system, freeing your hours for higher-leverage work.&lt;/li&gt;\n&lt;li&gt;Run the few things they own that have no organizational home, from framing to clean handoff, without adding process.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt;div class=&quot;md-block&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Required skills and experience&lt;/strong&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div class=&quot;md-block&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;6+ years in BizOps, strategy, consulting, or technical program leadership, including support of a senior technical executive.&lt;/li&gt;\n&lt;li&gt;Exceptional written and verbal communication: you can write in an executive&#39;s voice and turn technical trade-offs into business terms.&lt;/li&gt;\n&lt;li&gt;Technical fluency: you follow architecture, infrastructure, and AI discussions with staff-plus engineers and ask the right questions. You do not need to be a practicing engineer.&lt;/li&gt;\n&lt;li&gt;Judgment and discretion with sensitive org, people, and strategy information, and a clear read on what to escalate, decide, or let go.&lt;/li&gt;\n&lt;li&gt;Influence without authority across senior engineering and cross-functional leaders, earned by being prepared and useful.&lt;/li&gt;\n&lt;li&gt;Personal operating rigor: you track commitments and close loops relentlessly, without building process.&lt;/li&gt;\n&lt;li&gt;Hands-on use of AI tools in your own work; experience in a platform, infrastructure, developer tooling, or AI-focused organization is a plus.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;\n&lt",
+   "departments": [
+    {
+     "id": 50902,
+     "name": "Business Operations & Strategy",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8131356?gh_jid=8131356",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3520992,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Finance",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "201996",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Risk & Fraud",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8131356,
+   "updated_at": "2026-12-08T19:26:41-05:00",
+   "requisition_id": "P77678",
+   "title": "Clearing Risk Analyst",
+   "company_name": "Coinbase",
+   "first_published": "2026-08-14T19:57:07-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;We&#39;re hiring a Clearing Risk Analyst to join our Clearing Risk team and help build Coinbase&#39;s clearing business, including prediction markets. This team is responsible for how the clearinghouse identifies, measures, and manages risk across clearing-member positions, margin methodologies, and settlement processes.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;You&#39;ll own defined risk analysis projects from investigation through recommendation, working closely with the DCO risk lead and partnering with Product, Operations, and Finance to turn analysis into practical risk decisions that shape a growing business.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Analyze clearing-member positions, collateral, settlement obligations, and concentrations, investigating meaningful changes and exceptions and recommending follow-up actions.&lt;/li&gt;\n&lt;li&gt;Contribute to margin methodology development and review by analyzing collateral coverage, stress scenarios, and backtesting results, and pressure-testing the assumptions behind them.&lt;/li&gt;\n&lt;li&gt;Assess risks arising from new products, business changes, and market events by identifying potential failure scenarios and developing recommendations for the DCO risk&amp;nbsp;lead.&lt;/li&gt;\n&lt;li&gt;Build and refine risk reporting and recurring monitoring by validating figures against source records, defining clear metrics, distinguishing missing or stale data from genuine absence of exposure, and simplifying workflows to improve efficiency.&lt;/li&gt;\n&lt;li&gt;Partner with Product, Operations, Finance, Legal, and Compliance to evaluate how funding, settlement, and processing failures create financial risk across the trade lifecycle, and help draft and maintain related risk procedures and control documentation.&lt;/li&gt;\n&lt;li&gt;Prepare concise risk analyses, incident reviews, and management materials that clearly separate confirmed facts, assumptions, open questions, and recommendations.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;1 to 3 years of experience in market risk, counterparty risk, derivatives clearing, or trading operations at a major financial institution, exchange, or clearinghouse.&lt;/li&gt;\n&lt;li&gt;Working knowledge of derivatives products and margin models, including how trades create positions, funding needs, and settlement obligations, and how initial and variation margin protect against counterparty exposure.&lt;/li&gt;\n&lt;li&gt;Familiarity with clearing risk concepts such as stress and backtesting, collateral management, or settlement exception analysis.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to take an open-ended risk question, structure a work plan, source the right data, and deliver a considered recommendation with minimal direction.&lt;/li&gt;\n&lt;li&gt;Sound judgment on escalation: You know when an issue requi",
+   "departments": [
+    {
+     "id": 24030,
+     "name": "Risk & Fraud",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8386363?gh_jid=8386363",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3619569,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Communications",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "200259",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Marketing & Communications",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8386363,
+   "updated_at": "2026-11-16T10:39:46-05:00",
+   "requisition_id": "P79175",
+   "title": "Communications Generalist",
+   "company_name": "Coinbase",
+   "first_published": "2026-11-16T10:39:46-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;As a Communications Generalist on the Communications team, you&#39;ll plan and execute proactive and reactive communications across owned and earned channels to protect and grow Coinbase&#39;s reputation. This team drives media relations, crisis response, executive communications, and launch narratives across a fast-moving crypto environment. You&#39;ll own end-to-end communications planning for product launches and company announcements, manage rapid-response cycles for issues and crises, and build relationships with media that shape how the public understands Coinbase and crypto.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own proactive communications plans for company launches and announcements, from messaging development through media outreach and post-launch measurement.&lt;/li&gt;\n&lt;li&gt;Drive media relations by responding to inbound inquiries, pitching stories, staffing interviews, and managing reporter relationships across crypto and mainstream press.&lt;/li&gt;\n&lt;li&gt;Develop content across channels, including messaging frameworks, blog posts, social copy, and web materials that align with Coinbase&#39;s brand voice and communications strategy.&lt;/li&gt;\n&lt;li&gt;Prepare spokespeople for media appearances by crafting briefing documents with key messages, anticipated questions, and strategic guidance.&lt;/li&gt;\n&lt;li&gt;Lead rapid-response communications for crisis and issues management, partnering with Legal, Policy, and executive leadership to deliver clear, timely narratives under pressure.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;7+ years of communications experience at a PR agency or in-house communications team, with at least 2 years working within the crypto or fintech ecosystem.&lt;/li&gt;\n&lt;li&gt;Proven media relations track record, including established relationships with crypto press and demonstrated success in placing proactive stories and managing reactive cycles.&lt;/li&gt;\n&lt;li&gt;Exceptional writing and editing skills with a portfolio of clear, concise prose that translates complex crypto and technology topics for mainstream audiences.&lt;/li&gt;\n&lt;li&gt;Direct experience supporting executive communications programs, including spokesperson preparation, media briefings, and message development for senior leaders.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;Pay Transparency Notice:&lt;/strong&gt;&lt;strong&gt;&lt;em&gt; &lt;/em&gt;&lt;/st",
+   "departments": [
+    {
+     "id": 51578,
+     "name": "Marketing & Communications",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/7746572?gh_jid=7746572",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3397102,
+   "location": {
+    "name": "Remote - USA"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Communications",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "201575",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Marketing & Communications",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 7746572,
+   "updated_at": "2026-12-04T17:16:53-05:00",
+   "requisition_id": "P76576",
+   "title": "Communications Manager, Policy & Public Affairs",
+   "company_name": "Coinbase",
+   "first_published": "2026-04-24T15:18:58-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;We&#39;re hiring a Communications Manager, Policy &amp;amp; Public Affairs to join our Communications team and lead the narratives that shape how the public, press, and policymakers understand crypto. This team sits at the center of Coinbase&#39;s highest-stakes regulatory and legislative moments, translating complex policy positions into clear, compelling stories that win public support. You&#39;ll own our policy communications strategy end to end, serving as the primary architect of narratives that connect crypto to financial freedom and consumer choice across the US political landscape.&lt;/p&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own the communications strategy for high-stakes legislative and regulatory initiatives, ensuring Coinbase has a clear, consistent voice across every policy moment.&lt;/li&gt;\n&lt;li&gt;Partner with legal and policy teams to translate complex litigation, regulatory filings, and policy positions into winning public narratives.&lt;/li&gt;\n&lt;li&gt;Lead earned media execution by leveraging deep relationships with national political, financial, and technology journalists to drive proactive coverage and manage rapid-response cycles.&lt;/li&gt;\n&lt;li&gt;Drive digital communications across X and other social platforms to speak directly to policymakers, thought leaders, and the crypto community.&lt;/li&gt;\n&lt;li&gt;Shape advocacy communications that elevate consumer voices and demonstrate the real-world impact of pro-innovation policy to legislators and regulators.&lt;/li&gt;\n&lt;li&gt;Build long-term brand authority by maintaining Coinbase&#39;s position as the most trusted leader in the crypto space through multiple election and regulatory cycles.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;7+ years in high-stakes political communications, including direct experience in Congressional offices, political campaigns, or agency rapid-response environments.&lt;/li&gt;\n&lt;li&gt;Proven track record as an on-the-record spokesperson managing high-pressure national media inquiries with consistent, disciplined messaging.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to drive news cycles and move public opinion through X and other digital platforms, with a portfolio of measurable results.&lt;/li&gt;\n&lt;li&gt;Deep fluency in the US regulatory and legislative landscape, with experience translating policy complexity into accessible public narratives.&lt;/li&gt;\n&lt;li&gt;Track record of building and maintaining relationships with Tier 1 political and financial journalists that consistently result in earned coverage.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurab",
+   "departments": [
+    {
+     "id": 51578,
+     "name": "Marketing & Communications",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76481,
+     "name": "US - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8439396?gh_jid=8439396",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3644195,
+   "location": {
+    "name": "Remote - Singapore"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "208231",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 8439396,
+   "updated_at": "2026-12-03T22:43:01-05:00",
+   "requisition_id": "P79391",
+   "title": "Complaints Analyst III",
+   "company_name": "Coinbase",
+   "first_published": "2026-12-03T22:43:01-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;br&gt;The Global Complaints team is divided into three units, namely&amp;nbsp; Consumer Complaints, Regulatory Complaints and Litigation Support. Each unit is made up of L3+ complaints analysts responsible for production work - they are expected to accurately review and respond to complaints within service levels.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll be doing (ie. job duties):&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Investigate and resolve assigned consumer, regulatory, or litigation support complaints by gathering relevant account data, transaction history, and customer communications within defined SLA timelines.&lt;/li&gt;\n&lt;li&gt;Follow documented procedures and workflows to respond to complaints accurately and empathetically, using available tools including Salesforce and Athena.&lt;/li&gt;\n&lt;li&gt;Escalate complex or unclear cases to your Supervisor or Complaints Lead with clear documentation of the issue and your initial assessment - escalation paths exist and you are expected to use them.&lt;/li&gt;\n&lt;li&gt;Maintain accurate and complete case records, including investigation notes, resolution rationale, and customer communications.&lt;/li&gt;\n&lt;li&gt;Submit cases for QC review before closure and apply feedback to continuously improve quality scores.&lt;/li&gt;\n&lt;li&gt;Communicate with customers and internal team members in a clear, accurate, and empathetic manner.&lt;/li&gt;\n&lt;li&gt;Participate in team meetings, calibration sessions, and training to stay aligned on process updates and quality expectations.&lt;/li&gt;\n&lt;li&gt;Flag recurring complaint patterns or potential process gaps to your Supervisor or Lead - you are not expected to redesign processes, but your observations are valued.&lt;/li&gt;\n&lt;li&gt;Complete all mandatory training and nesting requirements within defined timelines.&lt;/li&gt;\n&lt;li&gt;Work within defined shift patterns as required by the business.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for in you (ie. job requirements):&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Motivated by Coinbase&#39;s mission and committed to delivering a fair resolution for every customer.&lt;/li&gt;\n&lt;li&gt;1–2 years of relevant experience in customer service, complaints handling, financial services, or a related field.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Strong written communication skills - you will draft complaint responses that are clear, accurate, and empathetic.&lt;/li&gt;\n&lt;li&gt;Attention to detail and the ability to follow documented procedures accurately, while knowing when to escalate.&lt;/li&gt;\n&lt;li&gt;Good understanding of your domain with the ability to apply company policies and procedures to resolve routine issues.&lt;/li&gt;\n&lt;li&gt;Comfortable working in a structured, high-volume environment with defined SLAs and quality targets.&lt;/li&gt;\n&lt;li&gt;Willingness to learn - you will receive structured training, nesting suppo",
+   "departments": [
+    {
+     "id": 741,
+     "name": "Customer Experience",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 81758,
+     "name": "Remote - Singapore",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8289787?gh_jid=8289787",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3585132,
+   "location": {
+    "name": "London, UK"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "1370839",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 8289787,
+   "updated_at": "2026-12-10T10:33:13-05:00",
+   "requisition_id": "P77176",
+   "title": "Complaints Analyst III",
+   "company_name": "Coinbase",
+   "first_published": "2026-10-20T18:18:09-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;As a Complaints Analyst on the Global Complaints team within Customer Experience, you&#39;ll investigate and resolve consumer, regulatory, and litigation support complaints to deliver fair outcomes for Coinbase customers. The Global Complaints team is responsible for handling complaints end-to-end across three units, and you&#39;ll own assigned cases from intake through resolution, ensuring every customer receives a thorough, accurate, and timely response. This role is fully onsite at Coinbase&#39;s London office and requires working in the office five days per week.&lt;/p&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Investigate and resolve assigned complaints by gathering account data, transaction history, and customer communications, delivering accurate responses within defined SLA timelines&lt;/li&gt;\n&lt;li&gt;Maintain complete case records in Salesforce, including investigation notes, resolution rationale, and customer correspondence, and submit cases for QC review before closure&lt;/li&gt;\n&lt;li&gt;Escalate complex or ambiguous cases to your Supervisor or Complaints Lead with clear documentation of the issue and your initial assessment&lt;/li&gt;\n&lt;li&gt;Flag recurring complaint patterns or potential process gaps to leadership to support continuous improvement across the team&lt;/li&gt;\n&lt;li&gt;Participate in calibration sessions, training, and nesting requirements to stay aligned on evolving quality standards and process updates&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;1-2 years of experience in complaints handling, customer service, or dispute resolution within financial services, fintech, or a regulated industry&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to draft clear, accurate written responses to customer complaints, with experience applying documented procedures and escalation paths in a structured environment&lt;/li&gt;\n&lt;li&gt;Track record of meeting SLA and quality targets in a high-volume, QC-reviewed production environment&lt;/li&gt;\n&lt;li&gt;Proficiency in English (reading, writing, and speaking) with the ability to work defined shift patterns as required by the business&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;PID: P77176&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;#LI-Onsite&lt;/em&gt;&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;Pay Transparency Notice:&lt;/strong&gt; The target",
+   "departments": [
+    {
+     "id": 741,
+     "name": "Customer Experience",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76485,
+     "name": "UK - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8439452?gh_jid=8439452",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3644170,
+   "location": {
+    "name": "Remote - Singapore"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "1370839",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 8439452,
+   "updated_at": "2026-12-03T22:55:06-05:00",
+   "requisition_id": "P79390",
+   "title": "Complaints Analyst III",
+   "company_name": "Coinbase",
+   "first_published": "2026-12-03T22:55:06-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;br&gt;The Global Complaints team is divided into three units, namely&amp;nbsp; Consumer Complaints, Regulatory Complaints and Litigation Support. Each unit is made up of L3+ complaints analysts responsible for production work - they are expected to accurately review and respond to complaints within service levels.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll be doing (ie. job duties):&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Investigate and resolve assigned consumer, regulatory, or litigation support complaints by gathering relevant account data, transaction history, and customer communications within defined SLA timelines.&lt;/li&gt;\n&lt;li&gt;Follow documented procedures and workflows to respond to complaints accurately and empathetically, using available tools including Salesforce and Athena.&lt;/li&gt;\n&lt;li&gt;Escalate complex or unclear cases to your Supervisor or Complaints Lead with clear documentation of the issue and your initial assessment - escalation paths exist and you are expected to use them.&lt;/li&gt;\n&lt;li&gt;Maintain accurate and complete case records, including investigation notes, resolution rationale, and customer communications.&lt;/li&gt;\n&lt;li&gt;Submit cases for QC review before closure and apply feedback to continuously improve quality scores.&lt;/li&gt;\n&lt;li&gt;Communicate with customers and internal team members in a clear, accurate, and empathetic manner.&lt;/li&gt;\n&lt;li&gt;Participate in team meetings, calibration sessions, and training to stay aligned on process updates and quality expectations.&lt;/li&gt;\n&lt;li&gt;Flag recurring complaint patterns or potential process gaps to your Supervisor or Lead - you are not expected to redesign processes, but your observations are valued.&lt;/li&gt;\n&lt;li&gt;Complete all mandatory training and nesting requirements within defined timelines.&lt;/li&gt;\n&lt;li&gt;Work within defined shift patterns as required by the business.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for in you (ie. job requirements):&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Motivated by Coinbase&#39;s mission and committed to delivering a fair resolution for every customer.&lt;/li&gt;\n&lt;li&gt;1–2 years of relevant experience in customer service, complaints handling, financial services, or a related field.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Strong written communication skills - you will draft complaint responses that are clear, accurate, and empathetic.&lt;/li&gt;\n&lt;li&gt;Attention to detail and the ability to follow documented procedures accurately, while knowing when to escalate.&lt;/li&gt;\n&lt;li&gt;Good understanding of your domain with the ability to apply company policies and procedures to resolve routine issues.&lt;/li&gt;\n&lt;li&gt;Comfortable working in a structured, high-volume environment with defined SLAs and quality targets.&lt;/li&gt;\n&lt;li&gt;Willingness to learn - you will receive structured training, nesting suppo",
+   "departments": [
+    {
+     "id": 741,
+     "name": "Customer Experience",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 69072,
+     "name": "Singapore",
+     "location": "Singapore, Central Singapore, Singapore",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/7254275?gh_jid=7254275",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3247959,
+   "location": {
+    "name": "Remote - Australia"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "203835",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 7254275,
+   "updated_at": "2026-12-10T10:32:53-05:00",
+   "requisition_id": "P72874",
+   "title": "Complaints Analyst III",
+   "company_name": "Coinbase",
+   "first_published": "2026-03-18T08:16:15-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;As a Complaints Analyst on the Global Complaints team within Customer Experience, you&#39;ll investigate and resolve consumer, regulatory, and litigation support complaints to deliver fair outcomes for Coinbase customers. The Global Complaints team is responsible for handling complaints end-to-end across three units, and you&#39;ll own assigned cases from intake through resolution, ensuring every customer receives a thorough, accurate, and timely response.&lt;/p&gt;\n&lt;p&gt;What you&#39;ll do:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Investigate and resolve assigned complaints by gathering account data, transaction history, and customer communications, delivering accurate responses within defined SLA timelines&lt;/li&gt;\n&lt;li&gt;Maintain complete case records in Salesforce, including investigation notes, resolution rationale, and customer correspondence, and submit cases for QC review before closure&lt;/li&gt;\n&lt;li&gt;Escalate complex or ambiguous cases to your Supervisor or Complaints Lead with clear documentation of the issue and your initial assessment&lt;/li&gt;\n&lt;li&gt;Flag recurring complaint patterns or potential process gaps to leadership to support continuous improvement across the team&lt;/li&gt;\n&lt;li&gt;Participate in calibration sessions, training, and nesting requirements to stay aligned on evolving quality standards and process updates&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Required Skills and Experience:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;1-2 years of experience in complaints handling, customer service, or dispute resolution within financial services, fintech, or a regulated industry&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to draft clear, accurate written responses to customer complaints, with experience applying documented procedures and escalation paths in a structured environment&lt;/li&gt;\n&lt;li&gt;Track record of meeting SLA and quality targets in a high-volume, QC-reviewed production environment&lt;/li&gt;\n&lt;li&gt;Proficiency in English (reading, writing, and speaking) with the ability to work defined shift patterns as required by the business&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;PID: P72874&lt;/p&gt;\n&lt;p&gt;#LI-Remote&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;Pay Transparency Notice:&lt;/strong&gt; The target annual &lt;strong&gt;base&lt;/strong&gt; salary for this position can range as detailed below. Total compensation may&lt;strong&gt; &lt;/strong&gt;also include equity and bonus eligibility and benefits (including medical, dental, and vision).&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;title&",
+   "departments": [
+    {
+     "id": 741,
+     "name": "Customer Experience",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 65162,
+     "name": "Remote - Australia",
+     "location": "Australian Capital Territory, Australia",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8434564?gh_jid=8434564",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3644184,
+   "location": {
+    "name": "Manila, Philippines"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "203835",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Customer Experience",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": "0.0",
+     "value_type": "number"
+    }
+   ],
+   "id": 8434564,
+   "updated_at": "2026-12-01T16:51:50-05:00",
+   "requisition_id": "P79382",
+   "title": "Complaints Analyst III",
+   "company_name": "Coinbase",
+   "first_published": "2026-12-01T16:51:50-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;The Global Complaints team is divided into three units, namely&amp;nbsp; Consumer Complaints, Regulatory Complaints and Litigation Support. Each unit is made up of L3+ complaints analysts responsible for production work - they are expected to accurately review and respond to complaints within service levels.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll be doing (ie. job duties):&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Investigate and resolve assigned consumer, regulatory, or litigation support complaints by gathering relevant account data, transaction history, and customer communications within defined SLA timelines.&lt;/li&gt;\n&lt;li&gt;Follow documented procedures and workflows to respond to complaints accurately and empathetically, using available tools including Salesforce and Athena.&lt;/li&gt;\n&lt;li&gt;Escalate complex or unclear cases to your Supervisor or Complaints Lead with clear documentation of the issue and your initial assessment - escalation paths exist and you are expected to use them.&lt;/li&gt;\n&lt;li&gt;Maintain accurate and complete case records, including investigation notes, resolution rationale, and customer communications.&lt;/li&gt;\n&lt;li&gt;Submit cases for QC review before closure and apply feedback to continuously improve quality scores.&lt;/li&gt;\n&lt;li&gt;Communicate with customers and internal team members in a clear, accurate, and empathetic manner.&lt;/li&gt;\n&lt;li&gt;Participate in team meetings, calibration sessions, and training to stay aligned on process updates and quality expectations.&lt;/li&gt;\n&lt;li&gt;Flag recurring complaint patterns or potential process gaps to your Supervisor or Lead - you are not expected to redesign processes, but your observations are valued.&lt;/li&gt;\n&lt;li&gt;Complete all mandatory training and nesting requirements within defined timelines.&lt;/li&gt;\n&lt;li&gt;Work within defined shift patterns as required by the business.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What we look for in you (ie. job requirements):&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Motivated by Coinbase&#39;s mission and committed to delivering a fair resolution for every customer.&lt;/li&gt;\n&lt;li&gt;1–2 years of relevant experience in customer service, complaints handling, financial services, or a related field.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Strong written communication skills - you will draft complaint responses that are clear, accurate, and empathetic.&lt;/li&gt;\n&lt;li&gt;Attention to detail and the ability to follow documented procedures accurately, while knowing when to escalate.&lt;/li&gt;\n&lt;li&gt;Good understanding of your domain with the ability to apply company policies and procedures to resolve routine issues.&lt;/li&gt;\n&lt;li&gt;Comfortable working in a structured, high-volume environment with defined SLAs and quality targets.&lt;/li&gt;\n&lt;li&gt;Willingness to learn - you will receive structured tra",
+   "departments": [
+    {
+     "id": 741,
+     "name": "Customer Experience",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 62972,
+     "name": "Office-Manila, Philippines",
+     "location": "Manila, Manila, Philippines",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8382718?gh_jid=8382718",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3559529,
+   "location": {
+    "name": "Remote - Ireland"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Compliance",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "208963",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Compliance & AML Operations",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8382718,
+   "updated_at": "2026-11-12T07:20:10-05:00",
+   "requisition_id": "P78210",
+   "title": "Compliance, International Investigations Associate",
+   "company_name": "Coinbase",
+   "first_published": "2026-11-12T07:20:10-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;As a Senior Investigator in Coinbase’s Financial Intelligence Unit within Compliance (2LoD), you’ll help drive Coinbase’s financial crime investigations capability across multiple jurisdictions. This team leads complex reactive and proactive investigations, develops intelligence on emerging typologies and risk patterns, and translates investigative insights into high-quality SAR/STR decisions, escalations and programme improvements. You’ll work on high-impact matters across Coinbase’s global platform, partnering closely with MLROs, local compliance teams, operations teams and cross functional stakeholders to protect Coinbase and its customers from financial crime.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own end-to-end investigations into complex AML/CFT matters, from alert review or referral, through case development, disposition and SAR/STR submission to relevant FIUs.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Conduct delegated MLRO reviews of Suspicious Transaction Reports and Suspicious Activity Reports prior to filing, ensuring accuracy, quality and regulatory defensibility.&lt;/li&gt;\n&lt;li&gt;Lead proactive investigations, using transaction data, on-chain activity, trading behaviour and cross functional intelligence and OSINT to identify emerging typologies, threat patterns and high-risk activity.&lt;/li&gt;\n&lt;li&gt;Develop actionable intelligence from casework and analytics to inform escalations, regulatory reporting, control enhancements and improvements to detection and investigation workflows.&lt;/li&gt;\n&lt;li&gt;Partner internally with Country MLROs, local compliance teams, operations teams and other stakeholders on high-risk matters, information sharing and investigation strategy.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Partner with law enforcement agencies and external stakeholders on suspicious activity reporting, information requests, and intelligence sharing.&lt;/li&gt;\n&lt;li&gt;Support investigation quality through case review, structured feedback and contributions to policies, procedures, training and programme maturity.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;4+ years conducting and reviewing complex crypto financial crime investigations including experience across a range of products such as retail and institutional transfers, spot trading and derivatives.&lt;/li&gt;\n&lt;li&gt;Experience preparing, reviewing and filing SARs/STRs with strong understanding of multi-jurisdiction AML/CTF regulatory obligations and reporting expectations.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to perform data-driven investigations using SQL, blockchain analytics tools and other research techniques to extract investigative insights, identify suspicious behaviour and develop defensible conclusions.&lt;/li&gt;\n&lt;li&gt;Strong investigative judgement and the ability t",
+   "departments": [
+    {
+     "id": 287433,
+     "name": "Compliance & AML Operations",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76485,
+     "name": "UK - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://www.coinbase.com/careers/positions/8224726?gh_jid=8224726",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "employment": "employment_required",
+   "internal_job_id": 3559529,
+   "location": {
+    "name": "Remote - UK"
+   },
+   "metadata": [
+    {
+     "id": 166433,
+     "name": "Team",
+     "value": "Compliance",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11090754,
+     "name": "HM Employee ID (WD)",
+     "value": "208963",
+     "value_type": "short_text"
+    },
+    {
+     "id": 3174030,
+     "name": "Careersite Department (for job postings)",
+     "value": "Compliance & AML Operations",
+     "value_type": "single_select"
+    },
+    {
+     "id": 13234829,
+     "name": "mule_sourcers_counter_custom",
+     "value": null,
+     "value_type": "number"
+    },
+    {
+     "id": 13234830,
+     "name": "mule_recruiters_counter_custom",
+     "value": null,
+     "value_type": "number"
+    }
+   ],
+   "id": 8224726,
+   "updated_at": "2026-10-30T11:09:24-04:00",
+   "requisition_id": "P78210",
+   "title": "Compliance, International Investigations Associate",
+   "company_name": "Coinbase",
+   "first_published": "2026-09-24T14:55:42-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;As a Senior Investigator in Coinbase’s Financial Intelligence Unit within Compliance (2LoD), you’ll help drive Coinbase’s financial crime investigations capability across multiple jurisdictions. This team leads complex reactive and proactive investigations, develops intelligence on emerging typologies and risk patterns, and translates investigative insights into high-quality SAR/STR decisions, escalations and programme improvements. You’ll work on high-impact matters across Coinbase’s global platform, partnering closely with MLROs, local compliance teams, operations teams and cross functional stakeholders to protect Coinbase and its customers from financial crime.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own end-to-end investigations into complex AML/CFT matters, from alert review or referral, through case development, disposition and SAR/STR submission to relevant FIUs.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Conduct delegated MLRO reviews of Suspicious Transaction Reports and Suspicious Activity Reports prior to filing, ensuring accuracy, quality and regulatory defensibility.&lt;/li&gt;\n&lt;li&gt;Lead proactive investigations, using transaction data, on-chain activity, trading behaviour and cross functional intelligence and OSINT to identify emerging typologies, threat patterns and high-risk activity.&lt;/li&gt;\n&lt;li&gt;Develop actionable intelligence from casework and analytics to inform escalations, regulatory reporting, control enhancements and improvements to detection and investigation workflows.&lt;/li&gt;\n&lt;li&gt;Partner internally with Country MLROs, local compliance teams, operations teams and other stakeholders on high-risk matters, information sharing and investigation strategy.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Partner with law enforcement agencies and external stakeholders on suspicious activity reporting, information requests, and intelligence sharing.&lt;/li&gt;\n&lt;li&gt;Support investigation quality through case review, structured feedback and contributions to policies, procedures, training and programme maturity.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;4+ years conducting and reviewing complex crypto financial crime investigations including experience across a range of products such as retail and institutional transfers, spot trading and derivatives.&lt;/li&gt;\n&lt;li&gt;Experience preparing, reviewing and filing SARs/STRs with strong understanding of multi-jurisdiction AML/CTF regulatory obligations and reporting expectations.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to perform data-driven investigations using SQL, blockchain analytics tools and other research techniques to extract investigative insights, identify suspicious behaviour and develop defensible conclusions.&lt;/li&gt;\n&lt;li&gt;Strong investigative judgement and the ability t",
+   "departments": [
+    {
+     "id": 287433,
+     "name": "Compliance & AML Operations",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 76485,
+     "name": "UK - Remote Zone 1 (Job Requisitions Only)",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  }
+ ],
+ "meta": {
+  "total": 245
+ }
+}

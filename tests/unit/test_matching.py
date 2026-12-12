@@ -136,7 +136,33 @@ def test_location_and_authorization_reviews():
     assert gate(job(locs=("Remote",), workplace="REMOTE")).gate is Gate.PASS
     r = gate(job(locs=("Remote",), workplace="REMOTE", desc="Remote - US only. 2 years of experience"))
     assert "remote_region_restricted" in r.reasons
-    r = gate(job(desc="Must be authorized to work in the United States. 2 years of experience"))
+    r = gate(job(locs=(), desc="Must be authorized to work in the United States. 2 years of experience"))
+    assert "work_authorization_mentioned" in r.reasons
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "We are an equal opportunity employer and do not discriminate on the basis of race, citizenship or age.",
+        "Visa and Mastercard payments experience is a plus.",
+        "Benefits include relocation and visa support for successful candidates.",
+    ],
+)
+def test_eeo_boilerplate_is_not_a_work_authorization_requirement(text):
+    assert "work_authorization_mentioned" not in gate(job(desc=f"Java. 2 years of experience. {text}")).reasons
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Candidates must be legally authorized to work in Canada.",
+        "We are unable to sponsor visas for this role.",
+        "This role does not offer visa sponsorship.",
+        "Applicants must have the right to work in the UK.",
+    ],
+)
+def test_real_work_authorization_requirements_are_flagged(text):
+    r = gate(job(locs=(), desc=f"Java. 2 years of experience. {text}"))
     assert "work_authorization_mentioned" in r.reasons
 
 
@@ -261,3 +287,153 @@ def test_prompt_contains_facts_and_fenced_job_but_no_contact_details():
     prompt = backend.calls[0]["prompt"]
     assert "E1.1:" in prompt and "<untrusted_data" in prompt
     assert "candidate@example.com" not in prompt and "hiring@acme.example" not in prompt
+
+
+# ---------------- regressions from the live audit (2026-12-13) ----------------
+
+
+@pytest.mark.parametrize(
+    "locs",
+    [("Remote - USA",), ("Remote, United Kingdom",), ("Remote, Poland",), ("Remote, Canada", "Remote, United States")],
+)
+def test_remote_in_foreign_country_needs_review(locs):
+    r = gate(job(locs=locs, workplace="REMOTE"))
+    assert r.gate is Gate.REVIEW and "remote_region_restricted" in r.reasons
+
+
+@pytest.mark.parametrize("locs", [("Remote, India",), ("Remote",), ("Remote - Worldwide",), ("Bangalore, India",)])
+def test_india_or_global_remote_passes(locs):
+    assert gate(job(locs=locs, workplace="REMOTE" if "Remote" in locs[0] else "ONSITE")).gate is Gate.PASS
+
+
+@pytest.mark.parametrize(
+    "title",
+    [
+        "Staff Backend Engineer, Database Automation (Go)",
+        "Sr. Staff Security Software Engineer",
+        "Software Engineer, New Grad",
+        "Software Engineer - New Grad (2027 Start) - Aarhus",
+    ],
+)
+def test_staff_and_new_grad_titles_skipped(title):
+    assert gate(job(title=title)).gate is Gate.SKIP
+
+
+def test_placeholder_location_is_unknown_not_outside():
+    r = gate(job(locs=("N/A",)))
+    assert r.gate is Gate.PASS and r.location_ok is None
+
+
+def test_years_evidence_is_recorded():
+    r = gate(job(desc="About us.\nYou have 8+ years of experience building payment systems. Nice to have: Go."))
+    assert r.gate is Gate.SKIP and r.years_evidence == "You have 8+ years of experience building payment systems"
+
+
+def test_skill_groups_are_citable_ids():
+    """Live finding: the model cited skill lines, which had no ids and were flagged as fabricated."""
+    assert "S.backend" in PROFILE.fact_ids()
+    assert "S.backend: [skills]" in PROFILE.facts_for_model()
+    _, cats, flags = score_assessment(assessment(ids=("S.backend", "S.languages")), PASS_GATE, PROFILE, TODAY)
+    assert flags == [] and cats["technical"] == 90
+
+
+def test_usage_today_uses_the_recording_date_basis():
+    """Live finding: the eval script read local date while usage is recorded per UTC day."""
+    svc, _, store = service([good()])
+    svc.evaluate(job(), company())
+    late_utc = datetime(2026, 12, 12, 21, 30, tzinfo=UTC)  # 03:00 IST on the 13th
+    gw = LLMGateway(FakeBackend([good()]), store, clock=lambda: late_utc)
+    call_day = LLMGateway(FakeBackend([]), store, clock=lambda: NOW).usage_today()
+    assert call_day["calls"] == 1 and gw.usage_today() == {}
+
+
+def test_worth_matching_spends_tokens_only_where_model_helps():
+    from career_agent.matching.prefilter import worth_matching
+
+    assert worth_matching(gate(job()), PROFILE)
+    assert worth_matching(gate(job(title="Senior Backend Engineer", desc="Java")), PROFILE)
+    assert not worth_matching(gate(job(locs=("Remote - USA",), workplace="REMOTE")), PROFILE)
+    assert not worth_matching(gate(job(title="Engineering Manager")), PROFILE)
+    with_auth = PROFILE.model_copy(
+        update={
+            "work_authorization": PROFILE.work_authorization.model_copy(
+                update={"by_country": {"IN": "yes", "US": "no"}}
+            )
+        }
+    )
+    assert worth_matching(gate(job(locs=("Remote - USA",), workplace="REMOTE")), with_auth)
+
+
+# ---------------- owner-stated work authorization: India yes, elsewhere no ----------------
+
+INDIA_ONLY = PROFILE.model_copy(
+    update={
+        "work_authorization": PROFILE.work_authorization.model_copy(
+            update={"by_country": {"IN": "yes"}, "other_countries": "no"}
+        )
+    }
+)
+
+
+def gate_in(j):
+    return prefilter(j, company(), INDIA_ONLY, TODAY)
+
+
+def test_foreign_only_remote_is_skipped_without_authorization():
+    r = gate_in(job(locs=("Remote - USA",), workplace="REMOTE"))
+    assert r.gate is Gate.SKIP and r.reasons[0] == "remote_requires_local_work_authorization"
+
+
+def test_foreign_onsite_with_no_sponsorship_is_skipped():
+    r = gate_in(job(locs=("Dublin",), desc="Java. 2 years of experience. We are unable to sponsor visas."))
+    assert r.gate is Gate.SKIP and "no_sponsorship_offered" in r.reasons
+
+
+def test_foreign_onsite_without_sponsorship_statement_is_review_and_scored():
+    from career_agent.matching.prefilter import worth_matching
+
+    r = gate_in(job(locs=("London",)))
+    assert r.gate is Gate.REVIEW and r.reasons == ("visa_sponsorship_needed",)
+    assert worth_matching(r, INDIA_ONLY)
+
+
+def test_india_jobs_unaffected_by_authorization_wording():
+    r = gate_in(
+        job(locs=("Bengaluru, India",), desc="Java. 2 years of experience. Must be authorized to work in India.")
+    )
+    assert r.gate is Gate.PASS
+    assert gate_in(job(locs=("Remote, India",), workplace="REMOTE")).gate is Gate.PASS
+
+
+def test_overlong_model_fields_are_trimmed_not_rejected():
+    """Live: 2 of 20 answers were discarded for exceeding length limits."""
+    raw = assessment().model_dump()
+    raw["technical"]["rationale"] = "x" * 2000
+    raw["requirements"] = [
+        {"requirement": "r" * 500, "must_have": False, "status": "met", "evidence_fact_ids": []}
+    ] * 30
+    a = MatchAssessment.model_validate(raw)
+    assert len(a.technical.rationale) == 400 and len(a.requirements) == 15 and len(a.requirements[0].requirement) == 200
+
+
+def test_double_strike_reviews_are_not_sent_to_the_model():
+    from career_agent.matching.prefilter import worth_matching
+
+    r = gate_in(job(title="Senior Backend Engineer", locs=("London",), desc="Java"))
+    assert r.gate is Gate.REVIEW and not worth_matching(r, INDIA_ONLY)
+    assert worth_matching(gate_in(job(locs=("London",))), INDIA_ONLY)
+
+
+def test_model_is_told_candidate_location_and_authorization():
+    svc, backend, _ = service([good()])
+    svc.evaluate(job(), company())
+    assert "Work authorization:" in backend.calls[0]["prompt"] and "Based in Pune, India" in backend.calls[0]["prompt"]
+
+
+def test_context_ids_are_citable():
+    """Live: the model cited the experience/location context as evidence; it is legitimate."""
+    _, cats, flags = score_assessment(assessment(ids=("CTX.experience", "CTX.location")), PASS_GATE, PROFILE, TODAY)
+    assert flags == [] and cats["technical"] == 90
+    svc, backend, _ = service([good()])
+    svc.evaluate(job(), company())
+    assert "CTX.experience: 2.5 years" in backend.calls[0]["prompt"]

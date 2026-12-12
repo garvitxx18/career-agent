@@ -15,6 +15,7 @@ import sys
 from pydantic import BaseModel, Field
 
 from career_agent.agents.llm import LLMError, LLMGateway, VertexGeminiBackend
+from career_agent.config import Settings
 from career_agent.persistence.memory import InMemoryStore
 
 CANDIDATES = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.7-flash"]
@@ -33,9 +34,9 @@ class SmokeScore(BaseModel):
 
 
 def main() -> int:
-    project = os.environ.get("CA_GCP_PROJECT")
+    project = os.environ.get("CA_GCP_PROJECT") or Settings().gcp_project  # env var, else .env
     if not project:
-        print("Set CA_GCP_PROJECT to your dev project id", file=sys.stderr)
+        print("Set CA_GCP_PROJECT in .env (e.g. CA_GCP_PROJECT=career-agent-dev-gp27)", file=sys.stderr)
         return 2
     gw = LLMGateway(
         VertexGeminiBackend(project=project, location=os.environ.get("CA_VERTEX_LOCATION", "global")), InMemoryStore()

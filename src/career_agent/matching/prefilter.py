@@ -32,6 +32,7 @@ class PrefilterResult:
     required_years_min: float | None = None
     location_ok: bool | None = None
     notes: tuple[str, ...] = field(default_factory=tuple)
+    years_evidence: str | None = None  # the sentence the requirement came from (audit)
 
 
 _YEARS = re.compile(
@@ -39,8 +40,14 @@ _YEARS = re.compile(
     re.I,
 )
 _YEARS_CONTEXT = re.compile(r"experience|exp\b|background|track record|working|building|developing|industry", re.I)
+# Real work-authorization requirements only. EEO boilerplate ("without regard to ... citizenship")
+# must not match (it appeared in ~40% of live postings on 2026-12-13).
 _AUTH = re.compile(
-    r"(authori[sz]ed to work|right to work|work permit|visa sponsorship|sponsorship|citizenship|security clearance)",
+    r"(authori[sz]ed to work in|legally (?:authori[sz]ed|eligible) to work|right to work in|"
+    r"(?:not|unable to|cannot|won't|will not|do not|does not) (?:provide |offer )?(?:visa )?sponsor|"
+    r"(?:require|need)s? (?:visa )?sponsorship|without (?:the need for )?(?:visa )?sponsorship|"
+    r"work permit (?:is )?required|must (?:hold|have) (?:a )?(?:valid )?(?:work permit|work visa)|"
+    r"security clearance)",
     re.I,
 )
 _REMOTE_RESTRICT = re.compile(
@@ -60,20 +67,33 @@ def _terms(words: list[str]) -> list[tuple[str, re.Pattern[str]]]:
 
 def required_years(text: str) -> float | None:
     """Smallest experience lower-bound stated near experience wording, if any."""
-    found: list[float] = []
+    found = _years_with_evidence(text)
+    return found[0] if found else None
+
+
+def _years_with_evidence(text: str) -> tuple[float, str] | None:
+    best: tuple[float, str] | None = None
     for m in _YEARS.finditer(text):
         window = text[max(0, m.start() - 80) : m.end() + 80]
         if not _YEARS_CONTEXT.search(window):
             continue
         low = float(m.group(1))
-        if low <= 20:  # ignore "30 years in business"-style company facts
-            found.append(low)
-    return min(found) if found else None
+        if low > 20:  # ignore "30 years in business"-style company facts
+            continue
+        if best is None or low < best[0]:
+            start = max(text.rfind(".", 0, m.start()), text.rfind("\n", 0, m.start())) + 1
+            end_dot = text.find(".", m.end())
+            end_nl = text.find("\n", m.end())
+            ends = [e for e in (end_dot, end_nl) if e != -1]
+            end = min(ends) if ends else len(text)
+            best = (low, " ".join(text[start:end].split())[:200])
+    return best
 
 
 def prefilter(job: Job, company: Company, profile: CandidateProfile, today: date) -> PrefilterResult:
     prefs = profile.preferences
     title = job.title.lower()
+    title_for_exclusion = title.replace("member of technical staff", "mts")
     text = f"{job.title}\n{job.description_text}"
     skip: list[str] = []
     review: list[str] = []
@@ -83,13 +103,14 @@ def prefilter(job: Job, company: Company, profile: CandidateProfile, today: date
     if not job.is_open:
         skip.append("job_closed")
 
-    excluded = [w for w, p in _terms(prefs.role_keywords_exclude) if p.search(title)]
+    excluded = [w for w, p in _terms(prefs.role_keywords_exclude) if p.search(title_for_exclusion)]
     if excluded:
         skip.append("title_excluded:" + ",".join(excluded))
     elif not any(p.search(title) for _, p in _terms(prefs.role_keywords_include)):
         skip.append("title_not_target_role")
 
-    req = required_years(text)
+    found = _years_with_evidence(text)
+    req, years_evidence = found if found else (None, None)
     have_years = profile.full_time_months(today) / 12
     if req is not None:
         if req > prefs.max_required_years:
@@ -99,12 +120,24 @@ def prefilter(job: Job, company: Company, profile: CandidateProfile, today: date
     elif _SENIOR.search(title):
         review.append("senior_title_no_stated_years")
 
-    location_ok = _location_ok(job, profile)
-    if location_ok is False:
-        review.append("location_outside_preferences")
-    if job.workplace == "REMOTE" and _REMOTE_RESTRICT.search(text):
-        review.append("remote_region_restricted")
-    if _AUTH.search(text):
+    location_ok, remote_restricted = _location_check(job, profile)
+    remote_restricted = remote_restricted or (job.workplace == "REMOTE" and bool(_REMOTE_RESTRICT.search(text)))
+    auth_required = bool(_AUTH.search(text))
+    foreign_no = profile.work_authorization.other_countries == "no"
+    if remote_restricted:
+        if foreign_no:
+            skip.append("remote_requires_local_work_authorization")
+        else:
+            review.append("remote_region_restricted")
+    elif location_ok is False:
+        if foreign_no and auth_required:
+            skip.append("no_sponsorship_offered")
+        elif foreign_no:
+            review.append("visa_sponsorship_needed")
+        else:
+            review.append("location_outside_preferences")
+    elif auth_required and location_ok is not True:
+        # unknown location + an authorization requirement: owner must check which country
         review.append("work_authorization_mentioned")
 
     if prefs.min_compensation_inr_lpa is not None:
@@ -116,24 +149,36 @@ def prefilter(job: Job, company: Company, profile: CandidateProfile, today: date
         review.append("official_url_unverified")
 
     if skip:
-        return PrefilterResult(Gate.SKIP, tuple(skip + review), req, location_ok)
+        return PrefilterResult(Gate.SKIP, tuple(skip + review), req, location_ok, years_evidence=years_evidence)
     if review:
-        return PrefilterResult(Gate.REVIEW, tuple(review), req, location_ok)
-    return PrefilterResult(Gate.PASS, (), req, location_ok)
+        return PrefilterResult(Gate.REVIEW, tuple(review), req, location_ok, years_evidence=years_evidence)
+    return PrefilterResult(Gate.PASS, (), req, location_ok, years_evidence=years_evidence)
 
 
-def _location_ok(job: Job, profile: CandidateProfile) -> bool | None:
+_LOC_PLACEHOLDER = re.compile(r"^\s*(n/?a|na|tbd|tba|none|-+|\?+)?\s*$", re.I)
+_GLOBAL_REMOTE = re.compile(r"^(remote|anywhere|worldwide|global|remote[\s,-]*(worldwide|global|anywhere))$", re.I)
+
+
+def _location_check(job: Job, profile: CandidateProfile) -> tuple[bool | None, bool]:
+    """Returns (location_ok, remote_region_restricted)."""
     prefs = profile.preferences
-    if job.workplace == "REMOTE" and prefs.remote_ok:
-        return True
-    if not job.locations:
-        return None
-    blob = " ".join(job.locations).lower()
-    if "remote" in blob and prefs.remote_ok:
-        return True
-    if any(city.lower() in blob for city in prefs.locations_ok):
-        return True
-    return False
+    locations = [loc for loc in job.locations if not _LOC_PLACEHOLDER.match(loc)]
+    india_terms = [c.lower() for c in prefs.locations_ok] + ["india"]
+    blob = " ".join(locations).lower()
+    in_india = any(t in blob for t in india_terms)
+    is_remote = job.workplace == "REMOTE" or "remote" in blob
+
+    if is_remote and prefs.remote_ok:
+        parts = [p.strip() for loc in locations for p in re.split(r"[;,|/]| - ", loc) if p.strip()]
+        foreign_only = parts and not in_india and not all(_GLOBAL_REMOTE.match(p) for p in parts)
+        if foreign_only:
+            return False, True  # e.g. "Remote - USA", "Remote, Poland": hires only where authorized
+        return True, False
+    if not locations:
+        return None, False
+    if in_india:
+        return True, False
+    return False, False
 
 
 def _max_inr_lpa(text: str) -> float | None:
@@ -141,3 +186,35 @@ def _max_inr_lpa(text: str) -> float | None:
     for m in _INR.finditer(text):
         values.append(float(m.group(2) or m.group(1)))
     return max(values) if values else None
+
+
+# Review reasons the model can help with (fit judgement), vs. ones only the owner can resolve.
+MODEL_RESOLVABLE_REVIEW = (
+    "senior_title_no_stated_years",
+    "requires_",
+    "official_url_unverified",
+    "visa_sponsorship_needed",  # owner is open to relocation with sponsorship; fit is still worth knowing
+)
+STRIKES = ("requires_", "senior_title_no_stated_years", "visa_sponsorship_needed")
+OWNER_ONLY_REVIEW = ("remote_region_restricted", "location_outside_preferences", "work_authorization_mentioned")
+
+
+def worth_matching(result: PrefilterResult, profile: CandidateProfile) -> bool:
+    """Spend model tokens only where the answer can change a decision.
+
+    PASS -> yes. REVIEW -> only if every reason is a fit question; location / work-authorization
+    reviews wait for the owner (or for profile.work_authorization to be filled in).
+    """
+    if result.gate is Gate.PASS:
+        return True
+    if result.gate is Gate.SKIP:
+        return False
+    owner_only = [r for r in result.reasons if r.startswith(OWNER_ONLY_REVIEW)]
+    if owner_only and not profile.work_authorization.known():
+        return False
+    # Two independent strikes (e.g. needs a visa AND 5+ years / senior) cannot reach a good tier:
+    # live run 2026-12-13 spent 15/20 calls on such jobs, all ending SKIP.
+    strikes = sum(1 for r in result.reasons if r.startswith(STRIKES))
+    if strikes >= 2:
+        return False
+    return all(r.startswith(MODEL_RESOLVABLE_REVIEW + OWNER_ONLY_REVIEW) for r in result.reasons)

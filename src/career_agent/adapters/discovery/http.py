@@ -89,7 +89,7 @@ class SafeFetcher:
         transport: httpx.BaseTransport | None = None,
         resolver: Resolver = default_resolver,
         timeout_s: float = 20.0,
-        max_bytes: int = 8 * 1024 * 1024,
+        max_bytes: int = 32 * 1024 * 1024,  # large boards (e.g. Databricks with content) exceed 8 MiB
         min_interval_s: float = 1.0,
         sleep: Callable[[float], None] = time.sleep,
         monotonic: Callable[[], float] = time.monotonic,

@@ -14,9 +14,9 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date
 from enum import StrEnum
-from typing import Literal
+from typing import Annotated, Any, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, BeforeValidator, Field
 
 from career_agent.agents.llm import LLMGateway
 from career_agent.domain.models import Company, Job, utcnow
@@ -25,9 +25,11 @@ from career_agent.matching.prefilter import Gate, PrefilterResult, prefilter
 from career_agent.persistence.base import DocumentStore
 
 MATCHES = "match_results"
-PROMPT_VERSION = "match-v1"
+PROMPT_VERSION = "match-v3"
 WEIGHTS = {"technical": 40, "experience": 25, "role_relevance": 20, "location": 10, "domain": 5}
 UNCITED_CAP = 50
+# Context the model may cite alongside profile facts (live: it cited these keys as fact ids).
+CONTEXT_IDS = frozenset({"CTX.experience", "CTX.location"})
 
 
 class Tier(StrEnum):
@@ -40,17 +42,26 @@ class Tier(StrEnum):
 # ---------- model output schema (untrusted until validated) ----------
 
 
+def _trim(n: int) -> BeforeValidator:
+    """Models don't reliably honour length limits; trim instead of discarding a whole answer."""
+
+    def f(v: Any) -> Any:
+        return v[:n] if isinstance(v, str | list) else v
+
+    return BeforeValidator(f)
+
+
 class CategoryRating(BaseModel):
     rating: int = Field(ge=0, le=100)
-    evidence_fact_ids: list[str] = Field(max_length=12)
-    rationale: str = Field(max_length=400)
+    evidence_fact_ids: Annotated[list[str], _trim(12)]
+    rationale: Annotated[str, _trim(400)]
 
 
 class Requirement(BaseModel):
-    requirement: str = Field(max_length=200)
+    requirement: Annotated[str, _trim(200)]
     must_have: bool
     status: Literal["met", "partially_met", "not_met", "unknown"]
-    evidence_fact_ids: list[str] = Field(max_length=8)
+    evidence_fact_ids: Annotated[list[str], _trim(8)]
 
 
 class MatchAssessment(BaseModel):
@@ -58,7 +69,7 @@ class MatchAssessment(BaseModel):
     experience: CategoryRating
     role_relevance: CategoryRating
     domain: CategoryRating
-    requirements: list[Requirement] = Field(max_length=15)
+    requirements: Annotated[list[Requirement], _trim(15)]
     uncertainty: Literal["low", "medium", "high"]
 
 
@@ -66,7 +77,9 @@ INSTRUCTIONS = (
     "Assess how well the candidate fits the job using ONLY the candidate facts provided (cite their ids). "
     "Rate 0-100 for: technical (required skills/stack), experience (depth and level vs what is asked), "
     "role_relevance (kind of work), domain (industry/problem domain). "
-    "List the job's key requirements (max 15), mark must_have when the posting says required/must, and set "
+    "List the job's key verifiable requirements (max 15): technologies, years, domain knowledge, degrees, "
+    "location or work-authorization constraints. Do NOT list soft skills (communication, teamwork, ownership, "
+    "curiosity): they cannot be verified from facts. Mark must_have when the posting says required/must, and set "
     "status met/partially_met/not_met/unknown with supporting fact ids. Never invent facts, years, or skills; "
     "if the facts do not show something, the status is not_met or unknown. Be calibrated, not generous."
 )
@@ -110,7 +123,7 @@ def score_assessment(
     a: MatchAssessment, gate: PrefilterResult, profile: CandidateProfile, today: date
 ) -> tuple[float, dict[str, int], list[str]]:
     """Deterministic scoring + validation of model output. Returns (score, categories, flags)."""
-    valid_ids = profile.fact_ids()
+    valid_ids = profile.fact_ids() | CONTEXT_IDS
     flags: list[str] = []
     cats: dict[str, int] = {}
 
@@ -164,6 +177,16 @@ class MatchService:
         self._model = model
         self._today = today
 
+    def _location_context(self) -> str:
+        p, wa = self._profile, self._profile.work_authorization
+        auth = ", ".join(f"{c}: {v}" for c, v in wa.by_country.items()) or "unknown"
+        other = {"yes": "authorized", "no": "needs visa sponsorship", None: "unknown"}[wa.other_countries]
+        return (
+            f"Based in {p.identity.city}, {p.identity.country}. Work authorization: {auth}; other countries: {other}. "
+            f"Open to remote: {p.preferences.remote_ok}; relocation: {p.preferences.relocation_ok}. "
+            "Use this for location/work-authorization requirements (status met/not_met, not unknown)."
+        )
+
     def cache_key(self, job: Job) -> str:
         raw = f"{job.job_id}|{job.content_hash}|{self._profile.digest()}|{PROMPT_VERSION}|{self._model}"
         return "match_" + hashlib.sha256(raw.encode()).hexdigest()[:40]
@@ -188,7 +211,11 @@ class MatchService:
             instructions=INSTRUCTIONS,
             trusted={
                 "candidate_facts": self._profile.facts_for_model(),
-                "candidate_full_time_experience": f"{self._profile.full_time_months(today) / 12:.1f} years",
+                "candidate_context": (
+                    f"CTX.experience: {self._profile.full_time_months(today) / 12:.1f} years full-time "
+                    "(computed from employment dates; internships excluded)\n"
+                    f"CTX.location: {self._location_context()}"
+                ),
             },
             untrusted={
                 "job_posting": f"Title: {job.title}\nLocations: {', '.join(job.locations)}\n\n{job.description_text}"
