@@ -96,6 +96,7 @@ companies:
   - {company_id: deel, name: Deel, official_domain: deel.com, careers_url: null, ats_vendor: UNKNOWN, discovery_permission: UNKNOWN, support_stage: S0_UNVERIFIED, last_verified: 2026-12-12, blockers: [ashby_token_deel_returned_0_jobs]}
   - {company_id: confluent, name: Confluent, official_domain: confluent.io, careers_url: null, ats_vendor: UNKNOWN, discovery_permission: UNKNOWN, support_stage: S0_UNVERIFIED, last_verified: 2026-12-12, blockers: [ashby_token_confluent_returned_0_jobs]}
 
-excluded_pending_owner_decision:
-  - {company_id: deutsche-bank, reason: "current employer group (DWS/Deutsche Bank); visibility risk"}
-  - {company_id: dws, reason: "current employer"}
+# Owner decision 2026-12-13: never monitor or apply to the current employer group.
+excluded:
+  - {company_id: deutsche-bank, reason: "current employer group (DWS / Deutsche Bank)", decided: 2026-12-13}
+  - {company_id: dws, reason: "current employer", decided: 2026-12-13}

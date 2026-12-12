@@ -1,6 +1,6 @@
 # ADR-0003: Authentication broker isolation and Gmail access
 
-- **Status:** Proposed (M00), 2026-12-13
+- **Status:** Accepted by owner, 2026-12-13
 
 ## Context
 Portal accounts, passwords, session state and email verification are credential-equivalent. The model must never see them (charter §7, §12).

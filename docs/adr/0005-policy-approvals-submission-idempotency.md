@@ -1,6 +1,6 @@
 # ADR-0005: Policy engine, approvals and submission idempotency
 
-- **Status:** Proposed (M00), 2026-12-13
+- **Status:** Accepted by owner, 2026-12-13
 
 ## Decision
 

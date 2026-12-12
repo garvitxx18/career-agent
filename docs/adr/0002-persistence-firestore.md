@@ -1,6 +1,6 @@
 # ADR-0002: Firestore (Native mode) as the single canonical database
 
-- **Status:** Proposed (M00), 2026-12-13. Needs owner approval (decision D5).
+- **Status:** Accepted by owner, 2026-12-13
 
 ## Context
 Charter §3 asks for one canonical production DB and a decision before persistence is implemented. The cost model (`docs/research/M00_GCP_COST_AND_INFRA.md` §4–5) shows Cloud SQL f1-micro at about ₹825/month always-on with no SLA. That is most of the ₹500–₹1,000 target. Firestore is ₹0 inside its daily free quota at every modeled volume.

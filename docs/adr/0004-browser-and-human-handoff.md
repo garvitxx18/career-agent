@@ -1,6 +1,6 @@
 # ADR-0004: Browser execution and human handoff
 
-- **Status:** Proposed (M00), 2026-12-13
+- **Status:** Accepted by owner, 2026-12-13
 
 ## Context
 The M00 audit shows that the best-fit employers (GS, JPMC, MS, Microsoft, Atlassian) use Workday, ORC, Eightfold, iCIMS or custom portals. Their automation permission is `UNKNOWN`, and GS disallows robots on its careers host. Greenhouse and Lever document candidate-side **listing** APIs only. Application APIs require employer keys.

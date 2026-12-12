@@ -1,6 +1,6 @@
 # ADR-0001: Modular monolith with isolated browser and credential boundaries
 
-- **Status:** Proposed (M00), 2026-12-13
+- **Status:** Accepted by owner, 2026-12-13
 - **Deciders:** Owner (Garvit Prasad); Claude as principal engineer
 
 ## Context

@@ -1,6 +1,6 @@
 # ADR-0006: LLM usage, model tiers and cost guardrails
 
-- **Status:** Proposed (M00), 2026-12-13
+- **Status:** Accepted by owner, 2026-12-13
 
 ## Context
 The cost model shows the LLM is the dominant variable cost. Gemini 3.8 Flash's introductory price ends on 2026-12-31 and doubles from 2027-01-01. Gemini 3.5 Flash-Lite costs $0.30 / $2.50 per 1M tokens.
