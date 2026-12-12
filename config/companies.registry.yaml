@@ -1,0 +1,101 @@
+# Company registry: M00 investigated set (18).
+# Schema follows CLAUDE.md §5. UNKNOWN/DENIED are NOT application-automation permission.
+# Evidence dates refer to the fetched or cached page date; see docs/research/M00_PORTAL_FEASIBILITY.md.
+schema_version: 1
+defaults:
+  application_automation_permission: UNKNOWN
+  support_stage: S0_UNVERIFIED
+  adapter_version: null
+
+companies:
+  - company_id: goldman-sachs
+    name: Goldman Sachs
+    official_domain: goldmansachs.com
+    careers_url: https://higher.gs.com
+    allowed_destinations: [higher.gs.com]
+    ats_vendor: UNKNOWN
+    discovery_method: manual_import_or_alerts
+    discovery_permission: ROBOTS_DISALLOWED
+    discovery_permission_evidence: "web-fetch tool refused higher.gs.com/robots.txt as robots_disallowed (2026-12-13)"
+    application_automation_permission: UNKNOWN
+    auth_types_observed: []
+    support_stage: S1_DISCOVERY_CANDIDATE
+    last_verified: 2026-12-13
+    blockers: [robots_disallowed_for_fetcher, vendor_unidentified]
+
+  - company_id: jpmorgan-chase
+    name: JPMorgan Chase
+    official_domain: jpmorganchase.com
+    careers_url: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001
+    allowed_destinations: [jpmc.fa.oraclecloud.com]
+    ats_vendor: ORACLE_RECRUITING_CLOUD
+    ats_evidence: SECONDARY (shared job URLs on teamblind.com)
+    discovery_method: manual_import_or_alerts
+    discovery_permission: UNKNOWN
+    application_automation_permission: UNKNOWN
+    auth_types_observed: []
+    support_stage: S0_UNVERIFIED
+    last_verified: 2026-12-13
+    blockers: [confirm_cx_site_from_official_page, tos_review]
+
+  - company_id: morgan-stanley
+    name: Morgan Stanley
+    official_domain: morganstanley.com
+    careers_url: https://morganstanley.eightfold.ai/careers
+    allowed_destinations: [morganstanley.eightfold.ai, ms.wd5.myworkdayjobs.com]
+    ats_vendor: WORKDAY
+    ats_tenant: ms.wd5/External
+    ats_evidence: PRIMARY (Workday tenant pages with requisition ids e.g. JR046401); Eightfold->Workday handoff SECONDARY
+    discovery_method: manual_import_or_alerts
+    discovery_permission: UNKNOWN
+    application_automation_permission: UNKNOWN
+    support_stage: S0_UNVERIFIED
+    last_verified: 2026-12-13
+    blockers: [tos_review]
+
+  - company_id: microsoft
+    name: Microsoft
+    official_domain: microsoft.com
+    careers_url: https://apply.careers.microsoft.com/careers
+    allowed_destinations: [apply.careers.microsoft.com, jobs.careers.microsoft.com]
+    ats_vendor: EIGHTFOLD
+    ats_evidence: PRIMARY (page config references app.eightfold.ai)
+    discovery_method: manual_import_or_alerts
+    discovery_permission: UNKNOWN
+    application_automation_permission: UNKNOWN
+    auth_types_observed: [google_sso, email_password]
+    support_stage: S0_UNVERIFIED
+    last_verified: 2026-12-13
+    blockers: [tos_review, reported_signin_loops]
+
+  - company_id: atlassian
+    name: Atlassian
+    official_domain: atlassian.com
+    careers_url: https://www.atlassian.com/company/careers
+    allowed_destinations: [www.atlassian.com, careers-apac-atlassian.icims.com]
+    ats_vendor: ICIMS
+    ats_evidence: PRIMARY (careers-apac-atlassian.icims.com)
+    discovery_method: public_pages
+    discovery_permission: PUBLIC_PAGES_ONLY
+    application_automation_permission: UNKNOWN
+    support_stage: S0_UNVERIFIED
+    last_verified: 2026-12-13
+    blockers: [tos_and_robots_review]
+
+  - {company_id: stripe, name: Stripe, official_domain: stripe.com, careers_url: "https://stripe.com/jobs", allowed_destinations: [stripe.com, job-boards.greenhouse.io], ats_vendor: GREENHOUSE, ats_tenant: stripe, ats_evidence: PRIMARY, discovery_method: greenhouse_job_board_api, discovery_permission: DOCUMENTED_PUBLIC_API, support_stage: S1_DISCOVERY_CANDIDATE, last_verified: 2026-11-27}
+  - {company_id: coinbase, name: Coinbase, official_domain: coinbase.com, careers_url: "https://www.coinbase.com/careers", allowed_destinations: [www.coinbase.com, job-boards.greenhouse.io], ats_vendor: GREENHOUSE, ats_tenant: coinbase, ats_evidence: PRIMARY, discovery_method: greenhouse_job_board_api, discovery_permission: DOCUMENTED_PUBLIC_API, support_stage: S1_DISCOVERY_CANDIDATE, last_verified: 2026-11-28, blockers: [filter_do_not_post_metadata]}
+  - {company_id: databricks, name: Databricks, official_domain: databricks.com, careers_url: "https://www.databricks.com/company/careers", allowed_destinations: [databricks.com, www.databricks.com, job-boards.greenhouse.io], ats_vendor: GREENHOUSE, ats_tenant: databricks, ats_evidence: PRIMARY, discovery_method: greenhouse_job_board_api, discovery_permission: DOCUMENTED_PUBLIC_API, support_stage: S1_DISCOVERY_CANDIDATE, last_verified: 2026-11-27}
+  - {company_id: gitlab, name: GitLab, official_domain: gitlab.com, careers_url: "https://about.gitlab.com/jobs/", allowed_destinations: [job-boards.greenhouse.io], ats_vendor: GREENHOUSE, ats_tenant: gitlab, ats_evidence: PRIMARY, discovery_method: greenhouse_job_board_api, discovery_permission: DOCUMENTED_PUBLIC_API, support_stage: S1_DISCOVERY_CANDIDATE, last_verified: 2026-11-11}
+  - {company_id: razorpay, name: Razorpay, official_domain: razorpay.com, careers_url: "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited", allowed_destinations: [job-boards.greenhouse.io], ats_vendor: GREENHOUSE, ats_tenant: razorpaysoftwareprivatelimited, ats_evidence: PRIMARY (job pages), discovery_method: greenhouse_job_board_api, discovery_permission: UNKNOWN, support_stage: S0_UNVERIFIED, last_verified: 2026-12-13, blockers: [api_fetch_client_error_verify_token]}
+  - {company_id: phonepe, name: PhonePe, official_domain: phonepe.com, careers_url: "https://job-boards.greenhouse.io/phonepe", allowed_destinations: [job-boards.greenhouse.io], ats_vendor: GREENHOUSE, ats_tenant: phonepe, ats_evidence: PRIMARY (job pages), discovery_method: greenhouse_job_board_api, discovery_permission: UNKNOWN, support_stage: S0_UNVERIFIED, last_verified: 2026-12-13, blockers: [api_fetch_client_error_verify_token, self_id_fields_manual]}
+  - {company_id: postman, name: Postman, official_domain: postman.com, careers_url: "https://job-boards.greenhouse.io/postman", allowed_destinations: [job-boards.greenhouse.io], ats_vendor: GREENHOUSE, ats_tenant: postman, ats_evidence: PRIMARY (job pages), discovery_method: greenhouse_job_board_api, discovery_permission: UNKNOWN, support_stage: S0_UNVERIFIED, last_verified: 2026-12-13, blockers: [api_fetch_client_error_verify_token]}
+  - {company_id: groww, name: Groww, official_domain: groww.in, careers_url: "https://job-boards.eu.greenhouse.io/growwreferrals", allowed_destinations: [job-boards.eu.greenhouse.io], ats_vendor: GREENHOUSE_EU, ats_tenant: growwreferrals, ats_evidence: PRIMARY (job pages), discovery_method: greenhouse_job_board_api, discovery_permission: UNKNOWN, support_stage: S0_UNVERIFIED, last_verified: 2026-12-13, blockers: [confirm_canonical_board, eu_api_host_unverified]}
+  - {company_id: cred, name: CRED, official_domain: cred.club, careers_url: "https://jobs.lever.co/cred", allowed_destinations: [jobs.lever.co], ats_vendor: LEVER, ats_tenant: cred, ats_evidence: PRIMARY, discovery_method: lever_postings_api, discovery_permission: DOCUMENTED_PUBLIC_API, support_stage: S1_DISCOVERY_CANDIDATE, last_verified: 2026-12-12, blockers: [no_swe_postings_at_evidence_date]}
+  - {company_id: remote-com, name: Remote, official_domain: remote.com, careers_url: "https://remote.com/careers", allowed_destinations: [remote.com], ats_vendor: GREENHOUSE, ats_evidence: SECONDARY (gh_jid-style ids), discovery_method: TBD, discovery_permission: UNKNOWN, support_stage: S0_UNVERIFIED, last_verified: 2026-12-13, blockers: [board_token_unknown]}
+  - {company_id: rippling, name: Rippling, official_domain: rippling.com, careers_url: null, ats_vendor: UNKNOWN, discovery_permission: UNKNOWN, support_stage: S0_UNVERIFIED, last_verified: 2026-12-13, blockers: [official_board_not_identified]}
+  - {company_id: deel, name: Deel, official_domain: deel.com, careers_url: null, ats_vendor: UNKNOWN, discovery_permission: UNKNOWN, support_stage: S0_UNVERIFIED, last_verified: 2026-12-12, blockers: [ashby_token_deel_returned_0_jobs]}
+  - {company_id: confluent, name: Confluent, official_domain: confluent.io, careers_url: null, ats_vendor: UNKNOWN, discovery_permission: UNKNOWN, support_stage: S0_UNVERIFIED, last_verified: 2026-12-12, blockers: [ashby_token_confluent_returned_0_jobs]}
+
+excluded_pending_owner_decision:
+  - {company_id: deutsche-bank, reason: "current employer group (DWS/Deutsche Bank); visibility risk"}
+  - {company_id: dws, reason: "current employer"}

@@ -1,0 +1,45 @@
+# Secrets and private data: never commit
+.env
+.env.*
+!.env.example
+config/private/
+*.pem
+*.key
+credentials*.json
+client_secret*.json
+token*.json
+storage_state*.json
+*.har
+*.trace.zip
+playwright-report/
+test-results/
+
+# Personal documents
+*.pdf
+*.docx
+!tests/fixtures/**/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Node
+node_modules/
+
+# Terraform
+infra/**/.terraform/
+infra/**/*.tfstate*
+infra/**/*.tfvars
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json

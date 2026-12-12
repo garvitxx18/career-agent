@@ -1,0 +1,112 @@
+company,segment,fit_rationale,status
+Goldman Sachs,capital_markets,Java/event processing Associate roles; PCF domain overlap,INVESTIGATED_M00
+JPMorgan Chase,capital_markets,SE II Java/Kafka/AWS roles in Bengaluru,INVESTIGATED_M00
+Morgan Stanley,capital_markets,Java/Spring backend Associate roles Bengaluru/Mumbai,INVESTIGATED_M00
+Barclays,capital_markets,Pune tech centre; Java backend,UNVERIFIED
+Citi,capital_markets,Pune tech centre; Java/Kafka,UNVERIFIED
+UBS,capital_markets,Pune/Mumbai engineering; Java,UNVERIFIED
+BNY,capital_markets,Pune/Chennai; asset servicing platforms,UNVERIFIED
+State Street,capital_markets,ETF/fund servicing domain overlap,UNVERIFIED
+Nomura,capital_markets,Mumbai/Powai tech; trading systems,UNVERIFIED
+HSBC,capital_markets,Pune/Hyderabad tech,UNVERIFIED
+BlackRock,asset_management,Aladdin engineering in Gurugram/Mumbai; ETF domain,UNVERIFIED
+Fidelity International,asset_management,Gurugram/Bengaluru engineering,UNVERIFIED
+Northern Trust,asset_management,Pune/Bengaluru; fund services,UNVERIFIED
+LSEG,market_data,Bengaluru/Hyderabad; data platforms,UNVERIFIED
+MSCI,market_data,Mumbai/Pune; index & ETF data,UNVERIFIED
+S&P Global,market_data,Hyderabad/Gurugram; data engineering,UNVERIFIED
+Bloomberg,market_data,Mumbai/remote? verify; backend,UNVERIFIED
+Arcesium,fintech_platform,Hyderabad/Bengaluru; post-trade Java,UNVERIFIED
+D. E. Shaw India,quant,Hyderabad/Bengaluru; high bar backend,UNVERIFIED
+Tower Research Capital,quant,Gurugram; low-latency,UNVERIFIED
+Graviton Research Capital,quant,Gurugram; systems,UNVERIFIED
+Addepar,fintech_platform,Pune office; wealth platform,UNVERIFIED
+American Express,payments,Gurugram/Bengaluru Java backend,UNVERIFIED
+Visa,payments,Bengaluru; payments infra,UNVERIFIED
+Mastercard,payments,Pune/Gurugram; Java,UNVERIFIED
+PayPal,payments,Chennai/Bengaluru; Java,UNVERIFIED
+Stripe,payments,Greenhouse confirmed; payments infra,INVESTIGATED_M00
+Razorpay,indian_fintech,Payments; AI platform roles,INVESTIGATED_M00
+PhonePe,indian_fintech,Java/concurrency backend,INVESTIGATED_M00
+CRED,indian_fintech,Lever confirmed,INVESTIGATED_M00
+Groww,indian_fintech,Java microservices; GCP,INVESTIGATED_M00
+Zerodha,indian_fintech,Bengaluru; Go/Python backend,UNVERIFIED
+Paytm,indian_fintech,Noida/Bengaluru; Java,UNVERIFIED
+Juspay,indian_fintech,FORMER EMPLOYER - owner to confirm,UNVERIFIED
+Cashfree Payments,indian_fintech,Bengaluru; payouts domain overlap,UNVERIFIED
+Pine Labs,indian_fintech,Noida/Bengaluru; payments,UNVERIFIED
+Upstox,indian_fintech,Mumbai; trading platform,UNVERIFIED
+Dhan,indian_fintech,Mumbai; trading platform,UNVERIFIED
+INDmoney,indian_fintech,Gurugram/Bengaluru,UNVERIFIED
+smallcase,indian_fintech,Bengaluru; investment platform,UNVERIFIED
+Navi,indian_fintech,Bengaluru,UNVERIFIED
+PayU,indian_fintech,Gurugram/Bengaluru; payments,UNVERIFIED
+Zeta,indian_fintech,Bengaluru; banking tech,UNVERIFIED
+Slice,indian_fintech,Bengaluru,UNVERIFIED
+Jupiter,indian_fintech,Mumbai/Bengaluru,UNVERIFIED
+Coinbase,global_fintech,Greenhouse confirmed; Remote-India roles seen,INVESTIGATED_M00
+Kraken,global_fintech,remote-first; verify India eligibility,UNVERIFIED
+Wise,global_fintech,Hyderabad; payments infra,UNVERIFIED
+Revolut,global_fintech,Bengaluru/remote; verify,UNVERIFIED
+Microsoft,big_tech,Eightfold; India hubs; AI platform,INVESTIGATED_M00
+Google,big_tech,Bengaluru/Hyderabad/Pune,UNVERIFIED
+Amazon,big_tech,SDE II; Java,UNVERIFIED
+Uber,big_tech,Bengaluru/Hyderabad; Java/Go backend,UNVERIFIED
+Atlassian,product_saas,iCIMS; Remote-India roles,INVESTIGATED_M00
+Postman,product_saas,Greenhouse; AI agent product,INVESTIGATED_M00
+Rippling,product_saas,Bengaluru SE I/II,INVESTIGATED_M00
+Salesforce,product_saas,Hyderabad/Bengaluru; Java,UNVERIFIED
+Adobe,product_saas,Noida/Bengaluru; Java,UNVERIFIED
+Intuit,product_saas,Bengaluru; Java microservices,UNVERIFIED
+ServiceNow,product_saas,Hyderabad; Java platform,UNVERIFIED
+Workday,product_saas,Pune office; Java/Scala,UNVERIFIED
+Oracle (OCI),product_saas,Bengaluru/Hyderabad; cloud backend,UNVERIFIED
+SAP Labs,product_saas,Bengaluru; Java,UNVERIFIED
+Nutanix,product_saas,Bengaluru/Pune; distributed systems,UNVERIFIED
+Confluent,data_infra,Kafka core skill,INVESTIGATED_M00
+Databricks,data_infra,Greenhouse confirmed,INVESTIGATED_M00
+Snowflake,data_infra,Pune office; backend,UNVERIFIED
+MongoDB,data_infra,Gurugram; backend,UNVERIFIED
+Elastic,data_infra,distributed/remote; Java,UNVERIFIED
+Cloudflare,infra,Bengaluru? verify; Go/Rust,UNVERIFIED
+Twilio,infra,Bengaluru; Java,UNVERIFIED
+Okta,infra,Bengaluru; Java,UNVERIFIED
+Grafana Labs,infra,remote-first; Go,UNVERIFIED
+BrowserStack,product_saas,Mumbai/Bengaluru,UNVERIFIED
+Atlan,product_saas,remote-India; data catalog,UNVERIFIED
+Freshworks,product_saas,Chennai/Bengaluru,UNVERIFIED
+Sprinklr,product_saas,Gurugram/Bengaluru; Java,UNVERIFIED
+Flipkart,consumer_tech,Bengaluru; Java,UNVERIFIED
+Swiggy,consumer_tech,Bengaluru; Java/Go,UNVERIFIED
+Zomato (Eternal),consumer_tech,Gurugram,UNVERIFIED
+Meesho,consumer_tech,Bengaluru; Java,UNVERIFIED
+Walmart Global Tech,consumer_tech,Bengaluru; Java/Kafka,UNVERIFIED
+Myntra,consumer_tech,Bengaluru; Java,UNVERIFIED
+Anthropic,ai_native,AI agents/MCP; verify India/remote eligibility,UNVERIFIED
+OpenAI,ai_native,verify India eligibility,UNVERIFIED
+Google DeepMind,ai_native,Bengaluru,UNVERIFIED
+Sarvam AI,ai_native,Bengaluru; Indian LLMs,UNVERIFIED
+Glean,ai_native,Bengaluru office; enterprise search/agents,UNVERIFIED
+Harvey,ai_native,verify locations,UNVERIFIED
+Perplexity,ai_native,verify locations,UNVERIFIED
+Cohere,ai_native,remote; verify India,UNVERIFIED
+ElevenLabs,ai_native,remote-first; verify,UNVERIFIED
+Observe.AI,ai_native,Bengaluru,UNVERIFIED
+Uniphore,ai_native,Chennai/Bengaluru,UNVERIFIED
+Yellow.ai,ai_native,Bengaluru; agents,UNVERIFIED
+Gupshup,ai_native,Bengaluru/Gurugram,UNVERIFIED
+Hugging Face,ai_native,remote-first,UNVERIFIED
+Replit,ai_native,verify remote,UNVERIFIED
+LangChain,ai_native,agent frameworks; verify remote,UNVERIFIED
+GitLab,remote_global,all-remote; Greenhouse confirmed,INVESTIGATED_M00
+Remote,remote_global,global remote backend,INVESTIGATED_M00
+Deel,remote_global,global remote,INVESTIGATED_M00
+Automattic,remote_global,all-remote,UNVERIFIED
+Zapier,remote_global,all-remote; verify India,UNVERIFIED
+Canonical,remote_global,all-remote; Python/Go,UNVERIFIED
+PostHog,remote_global,all-remote,UNVERIFIED
+Supabase,remote_global,all-remote; Postgres,UNVERIFIED
+Vercel,remote_global,remote; TS/infra,UNVERIFIED
+Sourcegraph,remote_global,all-remote; AI coding,UNVERIFIED
+Doist,remote_global,all-remote,UNVERIFIED
+Toggl,remote_global,all-remote,UNVERIFIED
