@@ -7,6 +7,8 @@ real project: the constructor refuses to run tests without FIRESTORE_EMULATOR_HO
 
 from __future__ import annotations
 
+import random
+import time
 from collections.abc import Callable
 from typing import Any, TypeVar
 
@@ -47,26 +49,51 @@ class _FirestoreTx:
 
 
 class FirestoreStore:
-    def __init__(self, client: firestore.Client, max_attempts: int = 5) -> None:
+    """Firestore store with bounded, jittered retries on contention.
+
+    The client library retries an aborted transaction immediately (no backoff) and,
+    when it gives up, raises a bare ValueError. Both are handled here so callers only
+    ever see AlreadyExists or TransactionContention.
+    """
+
+    def __init__(
+        self,
+        client: firestore.Client,
+        max_attempts: int = 5,
+        outer_attempts: int = 4,
+        base_backoff_s: float = 0.05,
+    ) -> None:
         self._client = client
         self._max_attempts = max_attempts
+        self._outer_attempts = outer_attempts
+        self._base_backoff_s = base_backoff_s
 
     def run_transaction(self, fn: Callable[[_FirestoreTx], T]) -> T:
         @firestore.transactional
         def _run(tx: firestore.Transaction) -> T:
             return fn(_FirestoreTx(self._client, tx))
 
-        try:
-            return _run(self._client.transaction(max_attempts=self._max_attempts))  # type: ignore[no-any-return]
-        except gexc.AlreadyExists as e:
-            raise AlreadyExists(str(e)) from e
-        except gexc.Conflict as e:
-            # Firestore reports create() on an existing doc as Conflict/AlreadyExists depending on path.
-            if "already exists" in str(e).lower():
+        last: Exception | None = None
+        for attempt in range(self._outer_attempts):
+            try:
+                return _run(self._client.transaction(max_attempts=self._max_attempts))  # type: ignore[no-any-return]
+            except gexc.AlreadyExists as e:
                 raise AlreadyExists(str(e)) from e
-            raise TransactionContention(str(e)) from e
-        except gexc.Aborted as e:
-            raise TransactionContention(str(e)) from e
+            except gexc.Conflict as e:
+                if "already exists" in str(e).lower():
+                    raise AlreadyExists(str(e)) from e
+                last = e
+            except gexc.Aborted as e:
+                last = e
+            except ValueError as e:
+                # google-cloud-firestore: "Failed to commit transaction in N attempts."
+                if "failed to commit transaction" not in str(e).lower():
+                    raise
+                last = e
+            # jittered exponential backoff before the next outer attempt
+            delay = self._base_backoff_s * (2**attempt)
+            time.sleep(delay + random.uniform(0, delay))  # noqa: S311 - jitter, not crypto
+        raise TransactionContention(f"transaction aborted after retries: {last}") from last
 
     def get(self, collection: str, doc_id: str) -> Doc | None:
         snap = self._client.collection(collection).document(doc_id).get()

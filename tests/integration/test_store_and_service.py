@@ -13,7 +13,7 @@ import pytest
 
 from career_agent.domain.enums import Actor
 from career_agent.domain.enums import ApplicationState as S
-from career_agent.persistence.base import AlreadyExists, NotFound, ReadAfterWrite
+from career_agent.persistence.base import AlreadyExists, NotFound, ReadAfterWrite, TransactionContention
 from career_agent.persistence.memory import InMemoryStore
 from career_agent.workflows.service import (
     AUDIT,
@@ -115,22 +115,39 @@ def test_create_is_idempotent(store):
 
 
 def test_concurrent_creates_produce_exactly_one(store):
-    if isinstance(store, InMemoryStore):
+    """Invariant: exactly one application document and exactly one creation audit record.
+
+    Under lock-based contention (Firestore) a caller may get TransactionContention and
+    can't know who won, so the strong check is on persisted state, not on return flags.
+    """
+    memory = isinstance(store, InMemoryStore)
+    if memory:
         store = InMemoryStore(max_attempts=50, commit_delay=0.02)
     svc = ApplicationService(store)
-    results, barrier = [], threading.Barrier(16)
+    results, failures, barrier = [], [], threading.Barrier(16)
 
     def worker():
         barrier.wait()
-        results.append(svc.create_application("me", "stripe", "REQ-9", "job_9"))
+        try:
+            results.append(svc.create_application("me", "stripe", "REQ-9", "job_9"))
+        except TransactionContention as e:
+            failures.append(e)
 
     threads = [threading.Thread(target=worker) for _ in range(16)]
     for t in threads:
         t.start()
     for t in threads:
         t.join()
-    assert sum(r.created for r in results) == 1
-    assert len({r.application.application_id for r in results}) == 1
+
+    assert results, "at least one caller must succeed"
+    app_ids = {r.application.application_id for r in results}
+    assert len(app_ids) == 1
+    (app_id,) = app_ids
+    creations = [a for a in store.list_where(AUDIT, "subject_id", app_id) if a["kind"] == "application_created"]
+    assert len(creations) == 1, "exactly one creation must be persisted"
+    assert sum(r.created for r in results) <= 1
+    if memory:  # optimistic store with generous retries: everyone succeeds, one creator
+        assert not failures and sum(r.created for r in results) == 1
 
 
 def test_transition_writes_audit_and_outbox_atomically(store):
@@ -209,7 +226,7 @@ def test_concurrent_submit_only_one_wins(store):
         try:
             svc.transition(app_id, S.SUBMITTING, actor=Actor.SYSTEM, idempotency_key=f"submit-{i}")
             ok.append(i)
-        except TransitionError as e:
+        except (TransitionError, TransactionContention) as e:
             errors.append(e)
 
     threads = [threading.Thread(target=worker, args=(i,)) for i in range(8)]
@@ -218,6 +235,7 @@ def test_concurrent_submit_only_one_wins(store):
     for t in threads:
         t.join()
     assert len(ok) == 1 and len(errors) == 7
+    assert svc.get(app_id).state is S.SUBMITTING
 
 
 def test_transition_unknown_application(store):
