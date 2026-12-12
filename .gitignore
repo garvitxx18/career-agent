@@ -43,3 +43,6 @@ infra/**/*.tfvars
 .idea/
 .vscode/
 .claude/settings.local.json
+
+# Generated resumes (contain personal data)
+out/
