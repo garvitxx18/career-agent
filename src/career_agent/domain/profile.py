@@ -81,9 +81,16 @@ class Preferences(Strict):
 
 
 class WorkAuthorization(Strict):
-    """Per jurisdiction: 'yes' | 'no' | None (unknown -> manual). Never inferred."""
+    """Per jurisdiction: 'yes' | 'no' | None (unknown -> manual). Never inferred.
+
+    other_countries applies to every country not listed in by_country; None means unknown.
+    """
 
     by_country: dict[str, Literal["yes", "no"] | None] = Field(default_factory=dict)
+    other_countries: Literal["yes", "no"] | None = None
+
+    def known(self) -> bool:
+        return bool(self.by_country) or self.other_countries is not None
 
 
 class CandidateProfile(Strict):

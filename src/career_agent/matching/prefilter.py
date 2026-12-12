@@ -121,11 +121,23 @@ def prefilter(job: Job, company: Company, profile: CandidateProfile, today: date
         review.append("senior_title_no_stated_years")
 
     location_ok, remote_restricted = _location_check(job, profile)
-    if remote_restricted or (job.workplace == "REMOTE" and _REMOTE_RESTRICT.search(text)):
-        review.append("remote_region_restricted")
+    remote_restricted = remote_restricted or (job.workplace == "REMOTE" and bool(_REMOTE_RESTRICT.search(text)))
+    auth_required = bool(_AUTH.search(text))
+    foreign_no = profile.work_authorization.other_countries == "no"
+    if remote_restricted:
+        if foreign_no:
+            skip.append("remote_requires_local_work_authorization")
+        else:
+            review.append("remote_region_restricted")
     elif location_ok is False:
-        review.append("location_outside_preferences")
-    if _AUTH.search(text):
+        if foreign_no and auth_required:
+            skip.append("no_sponsorship_offered")
+        elif foreign_no:
+            review.append("visa_sponsorship_needed")
+        else:
+            review.append("location_outside_preferences")
+    elif auth_required and location_ok is not True:
+        # unknown location + an authorization requirement: owner must check which country
         review.append("work_authorization_mentioned")
 
     if prefs.min_compensation_inr_lpa is not None:
@@ -177,7 +189,12 @@ def _max_inr_lpa(text: str) -> float | None:
 
 
 # Review reasons the model can help with (fit judgement), vs. ones only the owner can resolve.
-MODEL_RESOLVABLE_REVIEW = ("senior_title_no_stated_years", "requires_", "official_url_unverified")
+MODEL_RESOLVABLE_REVIEW = (
+    "senior_title_no_stated_years",
+    "requires_",
+    "official_url_unverified",
+    "visa_sponsorship_needed",  # owner is open to relocation with sponsorship; fit is still worth knowing
+)
 OWNER_ONLY_REVIEW = ("remote_region_restricted", "location_outside_preferences", "work_authorization_mentioned")
 
 
@@ -192,6 +209,6 @@ def worth_matching(result: PrefilterResult, profile: CandidateProfile) -> bool:
     if result.gate is Gate.SKIP:
         return False
     owner_only = [r for r in result.reasons if r.startswith(OWNER_ONLY_REVIEW)]
-    if owner_only and not profile.work_authorization.by_country:
+    if owner_only and not profile.work_authorization.known():
         return False
     return all(r.startswith(MODEL_RESOLVABLE_REVIEW + OWNER_ONLY_REVIEW) for r in result.reasons)

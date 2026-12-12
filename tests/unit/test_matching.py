@@ -136,7 +136,7 @@ def test_location_and_authorization_reviews():
     assert gate(job(locs=("Remote",), workplace="REMOTE")).gate is Gate.PASS
     r = gate(job(locs=("Remote",), workplace="REMOTE", desc="Remote - US only. 2 years of experience"))
     assert "remote_region_restricted" in r.reasons
-    r = gate(job(desc="Must be authorized to work in the United States. 2 years of experience"))
+    r = gate(job(locs=(), desc="Must be authorized to work in the United States. 2 years of experience"))
     assert "work_authorization_mentioned" in r.reasons
 
 
@@ -162,7 +162,8 @@ def test_eeo_boilerplate_is_not_a_work_authorization_requirement(text):
     ],
 )
 def test_real_work_authorization_requirements_are_flagged(text):
-    assert "work_authorization_mentioned" in gate(job(desc=f"Java. 2 years of experience. {text}")).reasons
+    r = gate(job(locs=(), desc=f"Java. 2 years of experience. {text}"))
+    assert "work_authorization_mentioned" in r.reasons
 
 
 def test_compensation_and_exclusions():
@@ -361,3 +362,44 @@ def test_worth_matching_spends_tokens_only_where_model_helps():
         }
     )
     assert worth_matching(gate(job(locs=("Remote - USA",), workplace="REMOTE")), with_auth)
+
+
+# ---------------- owner-stated work authorization: India yes, elsewhere no ----------------
+
+INDIA_ONLY = PROFILE.model_copy(
+    update={
+        "work_authorization": PROFILE.work_authorization.model_copy(
+            update={"by_country": {"IN": "yes"}, "other_countries": "no"}
+        )
+    }
+)
+
+
+def gate_in(j):
+    return prefilter(j, company(), INDIA_ONLY, TODAY)
+
+
+def test_foreign_only_remote_is_skipped_without_authorization():
+    r = gate_in(job(locs=("Remote - USA",), workplace="REMOTE"))
+    assert r.gate is Gate.SKIP and r.reasons[0] == "remote_requires_local_work_authorization"
+
+
+def test_foreign_onsite_with_no_sponsorship_is_skipped():
+    r = gate_in(job(locs=("Dublin",), desc="Java. 2 years of experience. We are unable to sponsor visas."))
+    assert r.gate is Gate.SKIP and "no_sponsorship_offered" in r.reasons
+
+
+def test_foreign_onsite_without_sponsorship_statement_is_review_and_scored():
+    from career_agent.matching.prefilter import worth_matching
+
+    r = gate_in(job(locs=("London",)))
+    assert r.gate is Gate.REVIEW and r.reasons == ("visa_sponsorship_needed",)
+    assert worth_matching(r, INDIA_ONLY)
+
+
+def test_india_jobs_unaffected_by_authorization_wording():
+    r = gate_in(
+        job(locs=("Bengaluru, India",), desc="Java. 2 years of experience. Must be authorized to work in India.")
+    )
+    assert r.gate is Gate.PASS
+    assert gate_in(job(locs=("Remote, India",), workplace="REMOTE")).gate is Gate.PASS
