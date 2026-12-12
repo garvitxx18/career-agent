@@ -286,3 +286,43 @@ def test_prompt_contains_facts_and_fenced_job_but_no_contact_details():
     prompt = backend.calls[0]["prompt"]
     assert "E1.1:" in prompt and "<untrusted_data" in prompt
     assert "candidate@example.com" not in prompt and "hiring@acme.example" not in prompt
+
+
+# ---------------- regressions from the live audit (2026-12-13) ----------------
+
+
+@pytest.mark.parametrize(
+    "locs",
+    [("Remote - USA",), ("Remote, United Kingdom",), ("Remote, Poland",), ("Remote, Canada", "Remote, United States")],
+)
+def test_remote_in_foreign_country_needs_review(locs):
+    r = gate(job(locs=locs, workplace="REMOTE"))
+    assert r.gate is Gate.REVIEW and "remote_region_restricted" in r.reasons
+
+
+@pytest.mark.parametrize("locs", [("Remote, India",), ("Remote",), ("Remote - Worldwide",), ("Bangalore, India",)])
+def test_india_or_global_remote_passes(locs):
+    assert gate(job(locs=locs, workplace="REMOTE" if "Remote" in locs[0] else "ONSITE")).gate is Gate.PASS
+
+
+@pytest.mark.parametrize(
+    "title",
+    [
+        "Staff Backend Engineer, Database Automation (Go)",
+        "Sr. Staff Security Software Engineer",
+        "Software Engineer, New Grad",
+        "Software Engineer - New Grad (2027 Start) - Aarhus",
+    ],
+)
+def test_staff_and_new_grad_titles_skipped(title):
+    assert gate(job(title=title)).gate is Gate.SKIP
+
+
+def test_placeholder_location_is_unknown_not_outside():
+    r = gate(job(locs=("N/A",)))
+    assert r.gate is Gate.PASS and r.location_ok is None
+
+
+def test_years_evidence_is_recorded():
+    r = gate(job(desc="About us.\nYou have 8+ years of experience building payment systems. Nice to have: Go."))
+    assert r.gate is Gate.SKIP and r.years_evidence == "You have 8+ years of experience building payment systems"

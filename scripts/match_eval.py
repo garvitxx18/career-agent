@@ -87,12 +87,15 @@ def main() -> int:
                 key = "SKIP " + g.reasons[0].split(":")[0]
             else:
                 key = "REVIEW " + g.reasons[0].split(":")[0]
-            buckets.setdefault(key, []).append(f"{j.company_id}: {j.title} [{', '.join(j.locations)[:40]}]")
+            line = f"{j.company_id}: {j.title} [{', '.join(j.locations)[:40]}]"
+            if g.years_evidence and "years" in key:
+                line += f'\n        evidence: "{g.years_evidence[:150]}"'
+            buckets.setdefault(key, []).append(line)
         for key in sorted(buckets):
             items = buckets[key]
             print(f"\n-- {key} ({len(items)}) --")
             for t in rng.sample(items, min(args.audit, len(items))):
-                print("   ", t[:110])
+                print("   ", t[:300])
 
     if args.no_llm:
         fetcher.close()
