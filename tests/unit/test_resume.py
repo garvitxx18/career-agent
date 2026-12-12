@@ -225,3 +225,9 @@ def test_one_page_caps_per_role_kind_and_projects():
     )
     doc = build_document(PROFILE, t)
     assert len(doc.projects) <= 2 and all(len(rb.bullets) <= 5 for rb in doc.roles)
+
+
+def test_resume_call_bounds_thinking_and_allows_room():
+    backend = FakeBackend([tailoring().model_dump()])
+    ResumeService(LLMGateway(backend, InMemoryStore(), clock=lambda: NOW), PROFILE).tailor(job())
+    assert backend.calls[0]["thinking"] == "low" and backend.calls[0]["max_output_tokens"] == 8192

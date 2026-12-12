@@ -127,3 +127,25 @@ def test_unknown_model_cost_is_none_but_tokens_counted():
 def test_usage_cost_includes_thinking_tokens():
     u = Usage("gemini-3.8-flash", 1_000_000, 0, 1_000_000)
     assert u.cost_usd() == pytest.approx(1.50 + 7.50)
+
+
+def test_truncated_output_is_retried_once_with_double_budget():
+    """Live 2026-12-13: thinking consumed the budget and the resume JSON was cut mid-string."""
+    gw, backend, store = gateway([{"__truncated__": True}, {"score": 70, "fact_ids": ["F1"]}])
+    r = call(gw, max_output_tokens=500)
+    assert r.value.score == 70
+    assert [c["max_output_tokens"] for c in backend.calls] == [500, 1000]
+    assert store.get(USAGE, "2026-12-13")["calls"] == 2, "both attempts are billed and recorded"
+
+
+def test_truncated_twice_raises_truncated():
+    gw, backend, _ = gateway([{"__truncated__": True}, {"__truncated__": True}])
+    with pytest.raises(LLMError) as e:
+        call(gw)
+    assert e.value.kind is LLMErrorKind.TRUNCATED and len(backend.calls) == 2
+
+
+def test_thinking_level_is_passed_through():
+    gw, backend, _ = gateway([{"score": 1, "fact_ids": []}])
+    call(gw, thinking="low")
+    assert backend.calls[0]["thinking"] == "low"

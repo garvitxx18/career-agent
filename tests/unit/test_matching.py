@@ -428,3 +428,12 @@ def test_model_is_told_candidate_location_and_authorization():
     svc, backend, _ = service([good()])
     svc.evaluate(job(), company())
     assert "Work authorization:" in backend.calls[0]["prompt"] and "Based in Pune, India" in backend.calls[0]["prompt"]
+
+
+def test_context_ids_are_citable():
+    """Live: the model cited the experience/location context as evidence; it is legitimate."""
+    _, cats, flags = score_assessment(assessment(ids=("CTX.experience", "CTX.location")), PASS_GATE, PROFILE, TODAY)
+    assert flags == [] and cats["technical"] == 90
+    svc, backend, _ = service([good()])
+    svc.evaluate(job(), company())
+    assert "CTX.experience: 2.5 years" in backend.calls[0]["prompt"]

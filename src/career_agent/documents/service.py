@@ -46,7 +46,8 @@ class ResumeService:
             trusted={"candidate_facts": self._profile.facts_for_model(), "role_ids": roles},
             untrusted={"job_posting": f"Title: {job.title}\n\n{job.description_text}"},
             schema=ResumeTailoring,
-            max_output_tokens=4096,
+            max_output_tokens=8192,
+            thinking="low",
         )
         doc = build_document(self._profile, res.value)
         return self._finish(job.job_id, doc, res.usage)

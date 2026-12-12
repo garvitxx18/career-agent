@@ -28,6 +28,8 @@ MATCHES = "match_results"
 PROMPT_VERSION = "match-v3"
 WEIGHTS = {"technical": 40, "experience": 25, "role_relevance": 20, "location": 10, "domain": 5}
 UNCITED_CAP = 50
+# Context the model may cite alongside profile facts (live: it cited these keys as fact ids).
+CONTEXT_IDS = frozenset({"CTX.experience", "CTX.location"})
 
 
 class Tier(StrEnum):
@@ -121,7 +123,7 @@ def score_assessment(
     a: MatchAssessment, gate: PrefilterResult, profile: CandidateProfile, today: date
 ) -> tuple[float, dict[str, int], list[str]]:
     """Deterministic scoring + validation of model output. Returns (score, categories, flags)."""
-    valid_ids = profile.fact_ids()
+    valid_ids = profile.fact_ids() | CONTEXT_IDS
     flags: list[str] = []
     cats: dict[str, int] = {}
 
@@ -209,8 +211,11 @@ class MatchService:
             instructions=INSTRUCTIONS,
             trusted={
                 "candidate_facts": self._profile.facts_for_model(),
-                "candidate_full_time_experience": f"{self._profile.full_time_months(today) / 12:.1f} years",
-                "candidate_location_and_authorization": self._location_context(),
+                "candidate_context": (
+                    f"CTX.experience: {self._profile.full_time_months(today) / 12:.1f} years full-time "
+                    "(computed from employment dates; internships excluded)\n"
+                    f"CTX.location: {self._location_context()}"
+                ),
             },
             untrusted={
                 "job_posting": f"Title: {job.title}\nLocations: {', '.join(job.locations)}\n\n{job.description_text}"

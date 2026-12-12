@@ -90,7 +90,11 @@ def main() -> int:
     job = matches[0]
     print(f"Job: {job.title} [{', '.join(job.locations)}] {job.official_url}")
     svc = ResumeService(LLMGateway(VertexGeminiBackend(project), store), profile, model=args.model)
-    t = svc.tailor(job)
+    try:
+        t = svc.tailor(job)
+    except Exception as exc:  # report and exit cleanly; nothing is written
+        print(f"Resume not generated: {exc}", file=sys.stderr)
+        return 1
     safe = "".join(c if c.isalnum() else "_" for c in f"{args.company}_{job.title}")[:80]
     path = OUT / f"resume_{safe}.pdf"
     path.write_bytes(t.rendered.pdf)

@@ -59,6 +59,7 @@ class LLMErrorKind(StrEnum):
     RETRYABLE = "RETRYABLE"
     INVALID_OUTPUT = "INVALID_OUTPUT"
     UNAVAILABLE = "UNAVAILABLE"  # model id not available to this project/location
+    TRUNCATED = "TRUNCATED"  # hit max_output_tokens even after one retry
 
 
 class LLMError(Exception):
@@ -73,6 +74,7 @@ class Usage:
     prompt_tokens: int
     output_tokens: int
     thought_tokens: int
+    truncated: bool = False  # finish_reason == MAX_TOKENS
 
     @property
     def billed_output(self) -> int:
@@ -98,7 +100,14 @@ class LLMResult[R: BaseModel]:
 
 class ModelBackend(Protocol):
     def generate_json(
-        self, *, model: str, system: str, prompt: str, json_schema: dict[str, Any], max_output_tokens: int
+        self,
+        *,
+        model: str,
+        system: str,
+        prompt: str,
+        json_schema: dict[str, Any],
+        max_output_tokens: int,
+        thinking: str | None = None,
     ) -> tuple[str, Usage]: ...
 
 
@@ -111,7 +120,14 @@ class VertexGeminiBackend:
         self._client = genai.Client(vertexai=True, project=project, location=location)
 
     def generate_json(
-        self, *, model: str, system: str, prompt: str, json_schema: dict[str, Any], max_output_tokens: int
+        self,
+        *,
+        model: str,
+        system: str,
+        prompt: str,
+        json_schema: dict[str, Any],
+        max_output_tokens: int,
+        thinking: str | None = None,
     ) -> tuple[str, Usage]:
         from google.genai import errors, types
 
@@ -121,6 +137,10 @@ class VertexGeminiBackend:
             response_json_schema=json_schema,
             max_output_tokens=max_output_tokens,
             temperature=0.0,
+            # Thinking tokens count against max_output_tokens; bound them for structured tasks.
+            thinking_config=types.ThinkingConfig(thinking_level=types.ThinkingLevel(thinking.upper()))
+            if thinking
+            else None,
         )
         try:
             resp = self._client.models.generate_content(model=model, contents=prompt, config=config)
@@ -134,11 +154,13 @@ class VertexGeminiBackend:
         except errors.ServerError as e:
             raise LLMError(LLMErrorKind.RETRYABLE, f"server error {getattr(e, 'code', '')}") from e
         meta = resp.usage_metadata
+        finish = resp.candidates[0].finish_reason if resp.candidates else None
         usage = Usage(
             model=model,
             prompt_tokens=(meta.prompt_token_count or 0) if meta else 0,
             output_tokens=(meta.candidates_token_count or 0) if meta else 0,
             thought_tokens=(meta.thoughts_token_count or 0) if meta else 0,
+            truncated=finish == types.FinishReason.MAX_TOKENS,
         )
         return resp.text or "", usage
 
@@ -188,6 +210,7 @@ class LLMGateway:
         untrusted: dict[str, str],
         schema: type[T],
         max_output_tokens: int = 1024,
+        thinking: str | None = None,
     ) -> LLMResult[T]:
         parts = [f"## {k}\n{v}" for k, v in trusted.items()]
         parts += [wrap_untrusted(k, v) for k, v in untrusted.items()]
@@ -209,15 +232,24 @@ class LLMGateway:
             raise LLMError(LLMErrorKind.POLICY_BLOCKED, ",".join(decision.reasons))
 
         start = self._mono()
-        text, usage = self._backend.generate_json(
-            model=model,
-            system=system,
-            prompt=prompt,
-            json_schema=schema.model_json_schema(),
-            max_output_tokens=max_output_tokens,
-        )
+        limit = max_output_tokens
+        for attempt in range(2):
+            text, usage = self._backend.generate_json(
+                model=model,
+                system=system,
+                prompt=prompt,
+                json_schema=schema.model_json_schema(),
+                max_output_tokens=limit,
+                thinking=thinking,
+            )
+            self._record(task, usage, now, ok=not usage.truncated)
+            if not usage.truncated:
+                break
+            if attempt == 1:
+                raise LLMError(LLMErrorKind.TRUNCATED, f"{task}: output cut off at {limit} tokens twice")
+            # live 2026-12-13: thinking consumed the budget and the JSON was cut mid-string
+            limit = min(limit * 2, 16_384)
         latency = self._mono() - start
-        self._record(task, usage, now, ok=True)
         try:
             value = schema.model_validate_json(text)
         except (ValidationError, ValueError) as e:
@@ -272,11 +304,29 @@ class FakeBackend:
         self.calls: list[dict[str, Any]] = []
 
     def generate_json(
-        self, *, model: str, system: str, prompt: str, json_schema: dict[str, Any], max_output_tokens: int
+        self,
+        *,
+        model: str,
+        system: str,
+        prompt: str,
+        json_schema: dict[str, Any],
+        max_output_tokens: int,
+        thinking: str | None = None,
     ) -> tuple[str, Usage]:
-        self.calls.append({"model": model, "system": system, "prompt": prompt, "schema": json_schema})
+        self.calls.append(
+            {
+                "model": model,
+                "system": system,
+                "prompt": prompt,
+                "schema": json_schema,
+                "max_output_tokens": max_output_tokens,
+                "thinking": thinking,
+            }
+        )
         item = self.responses.pop(0) if self.responses else {}
         if isinstance(item, Exception):
             raise item
+        if isinstance(item, dict) and item.get("__truncated__"):
+            return str(item.get("text", '{"partial": "')), Usage(model, *self.tokens, truncated=True)
         text = item if isinstance(item, str) else json.dumps(item)
         return text, Usage(model, *self.tokens)
