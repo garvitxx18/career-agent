@@ -140,7 +140,7 @@ def test_greenhouse_normalization():
     gh = GreenhouseAdapter(fetcher_for(fixture_router))
     postings = {p.posting_id: p for p in gh.list_postings(company())}
     a, b, c, d = postings["1001"], postings["1002"], postings["1003"], postings["1004"]
-    assert a.group_key == b.group_key == "req:R-1001"  # same requisition in two cities -> one job
+    assert a.group_key == b.group_key == "gh-internal:500"  # one job posted in two cities -> one canonical job
     assert a.requisition_id == "R-1001" and a.department == "Engineering"
     assert "alert" not in a.description_text and "Java 21 & Spring Boot" in a.description_text
     assert a.official_url == "https://job-boards.greenhouse.io/acmegh/jobs/1001"
@@ -149,6 +149,25 @@ def test_greenhouse_normalization():
     assert c.workplace is Workplace.REMOTE
     assert d.workplace is Workplace.HYBRID and d.official_url == "https://acme.example/careers?gh_jid=1004"
     assert a.posted_at is not None and a.updated_at is not None
+
+
+def test_greenhouse_shared_requisition_is_not_trusted():
+    """Live finding 2026-12-13: an employer reused one requisition value across many jobs."""
+    jobs = [
+        {
+            "id": i,
+            "internal_job_id": 900 + i,
+            "title": f"Role {i}",
+            "requisition_id": "SHARED-1",
+            "location": {"name": "Bengaluru"},
+            "absolute_url": f"https://job-boards.greenhouse.io/acmegh/jobs/{i}",
+        }
+        for i in range(1, 5)
+    ]
+    gh = GreenhouseAdapter(fetcher_for(lambda r: httpx.Response(200, json={"jobs": jobs})))
+    postings = gh.list_postings(company())
+    assert len({p.group_key for p in postings}) == 4, "distinct jobs must stay distinct"
+    assert all(p.requisition_id is None for p in postings)
 
 
 def test_greenhouse_single_and_bad_id():

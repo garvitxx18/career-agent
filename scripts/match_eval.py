@@ -67,9 +67,11 @@ def main() -> int:
     jobs = disc.jobs()
     gates = [(j, prefilter(j, by_id[j.company_id], profile, today)) for j in jobs]
     counts = Counter(g.gate for _, g in gates)
-    skip_reasons = Counter(r.split(":")[0] for _, g in gates if g.gate is Gate.SKIP for r in g.reasons)
+    skip_reasons = Counter(g.reasons[0].split(":")[0] for _, g in gates if g.gate is Gate.SKIP)
+    review_reasons = Counter(r.split(":")[0] for _, g in gates if g.gate is Gate.REVIEW for r in g.reasons)
     print(f"\n== prefilter == {len(jobs)} open jobs -> {dict(counts)}")
-    print("top skip reasons:", skip_reasons.most_common(6))
+    print("primary skip reasons:", skip_reasons.most_common(6))
+    print("review reasons:", review_reasons.most_common(6))
 
     candidates = [j for j, g in gates if g.gate is Gate.PASS] + [j for j, g in gates if g.gate is Gate.REVIEW]
     candidates = candidates[: args.max_llm]

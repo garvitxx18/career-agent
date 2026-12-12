@@ -39,8 +39,14 @@ _YEARS = re.compile(
     re.I,
 )
 _YEARS_CONTEXT = re.compile(r"experience|exp\b|background|track record|working|building|developing|industry", re.I)
+# Real work-authorization requirements only. EEO boilerplate ("without regard to ... citizenship")
+# must not match (it appeared in ~40% of live postings on 2026-12-13).
 _AUTH = re.compile(
-    r"(authori[sz]ed to work|right to work|work permit|visa sponsorship|sponsorship|citizenship|security clearance)",
+    r"(authori[sz]ed to work in|legally (?:authori[sz]ed|eligible) to work|right to work in|"
+    r"(?:not|unable to|cannot|won't|will not|do not|does not) (?:provide |offer )?(?:visa )?sponsor|"
+    r"(?:require|need)s? (?:visa )?sponsorship|without (?:the need for )?(?:visa )?sponsorship|"
+    r"work permit (?:is )?required|must (?:hold|have) (?:a )?(?:valid )?(?:work permit|work visa)|"
+    r"security clearance)",
     re.I,
 )
 _REMOTE_RESTRICT = re.compile(

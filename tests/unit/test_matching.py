@@ -140,6 +140,31 @@ def test_location_and_authorization_reviews():
     assert "work_authorization_mentioned" in r.reasons
 
 
+@pytest.mark.parametrize(
+    "text",
+    [
+        "We are an equal opportunity employer and do not discriminate on the basis of race, citizenship or age.",
+        "Visa and Mastercard payments experience is a plus.",
+        "Benefits include relocation and visa support for successful candidates.",
+    ],
+)
+def test_eeo_boilerplate_is_not_a_work_authorization_requirement(text):
+    assert "work_authorization_mentioned" not in gate(job(desc=f"Java. 2 years of experience. {text}")).reasons
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Candidates must be legally authorized to work in Canada.",
+        "We are unable to sponsor visas for this role.",
+        "This role does not offer visa sponsorship.",
+        "Applicants must have the right to work in the UK.",
+    ],
+)
+def test_real_work_authorization_requirements_are_flagged(text):
+    assert "work_authorization_mentioned" in gate(job(desc=f"Java. 2 years of experience. {text}")).reasons
+
+
 def test_compensation_and_exclusions():
     assert gate(job(desc="CTC ₹12-15 LPA. 2 years of experience")).gate is Gate.SKIP
     assert gate(job(desc="CTC ₹25-35 LPA. 2 years of experience")).gate is Gate.PASS
