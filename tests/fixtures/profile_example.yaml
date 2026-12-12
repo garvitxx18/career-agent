@@ -1,0 +1,40 @@
+# EXAMPLE profile for tests and docs. Entirely fictional: no real person, employer claims or metrics.
+profile_version: 1
+candidate_id: example
+identity:
+  full_name: Example Candidate
+  email: candidate@example.com
+  phone: null
+  city: Pune
+  country: India
+  links: {github: "https://github.com/example"}
+roles:
+  - {fact_id: E1, kind: employment, employer: "Fictional Asset Co", title: "Software Engineer II", location: Pune, start: "2024-06", end: null}
+  - {fact_id: I1, kind: internship, employer: "Fictional Payments", title: "Engineering Intern", location: Bengaluru, start: "2024-01", end: "2024-05"}
+facts:
+  - {fact_id: E1.1, kind: achievement, parent: E1, text: "Built Java 21 and Spring Boot microservices on Apache Kafka processing 300+ daily reports.", skills: [Java, Spring Boot, Kafka], metrics: ["300+"]}
+  - {fact_id: E1.2, kind: achievement, parent: E1, text: "Built an internal AI agent portal using Google ADK and MCP with a React and TypeScript UI.", skills: [Google ADK, MCP, React, TypeScript]}
+  - {fact_id: E1.3, kind: achievement, parent: E1, text: "Implemented distributed caching with Hazelcast and PostgreSQL persistence.", skills: [Hazelcast, PostgreSQL]}
+  - {fact_id: I1.1, kind: achievement, parent: I1, text: "Built a batch payout pipeline handling 10K+ payments per run.", metrics: ["10K+"]}
+  - {fact_id: P1.1, kind: project, text: "Document-to-JSON platform in Go with Kafka workflows and Gemini.", skills: [Go, Kafka, Gemini]}
+  - {fact_id: ED1, kind: education, text: "B.Tech, Information Technology, 2024."}
+skills:
+  languages: [Java 21, Go, Python, TypeScript]
+  backend: [Spring Boot, Microservices, REST APIs, Apache Kafka, Hazelcast]
+  data: [PostgreSQL, MongoDB]
+  ai_cloud: [Google ADK, MCP, RAG, Gemini]
+preferences:
+  target_roles: [Backend Engineer, Software Engineer, AI Engineer]
+  role_keywords_include: [backend, software engineer, software development engineer, sde, developer, java, platform engineer, full stack, ai engineer, agent, product engineer, member of technical staff]
+  role_keywords_exclude: [intern, internship, manager, director, vice president, vp, head of, principal, staff engineer, staff software, sales, account executive, android, ios, data scientist, analyst]
+  locations_ok: [Pune, Bengaluru, Bangalore, Mumbai, Hyderabad, India]
+  remote_ok: true
+  relocation_ok: true
+  open_to_international: true
+  notice_period_days: 30
+  min_compensation_inr_lpa: 20
+  excluded_company_ids: [excluded-co]
+  max_required_years: 5
+  review_required_years: 4
+work_authorization: {by_country: {}}
+approved_answers: {}
