@@ -21,7 +21,7 @@ from career_agent.adapters.discovery.ashby import AshbyAdapter
 from career_agent.adapters.discovery.greenhouse import GreenhouseAdapter
 from career_agent.adapters.discovery.http import SafeFetcher
 from career_agent.adapters.discovery.lever import LeverAdapter
-from career_agent.agents.llm import USAGE, LLMError, LLMGateway, VertexGeminiBackend
+from career_agent.agents.llm import LLMError, LLMGateway, VertexGeminiBackend
 from career_agent.config import Settings
 from career_agent.domain.profile import load_profile
 from career_agent.domain.registry import load_registry
@@ -101,7 +101,10 @@ def main() -> int:
         fetcher.close()
         return 0
 
-    candidates = [j for j, g in gates if g.gate is Gate.PASS] + [j for j, g in gates if g.gate is Gate.REVIEW]
+    dupes = sum(1 for j, _ in gates if j.duplicate_of)
+    candidates = [j for j, g in gates if g.gate is Gate.PASS and not j.duplicate_of]
+    candidates += [j for j, g in gates if g.gate is Gate.REVIEW and not j.duplicate_of]
+    print(f"possible duplicates not scored: {dupes}")
     candidates = candidates[: args.max_llm]
     gw = LLMGateway(VertexGeminiBackend(project=project), store)
     svc = MatchService(gw, store, profile, model=args.model)
@@ -121,7 +124,7 @@ def main() -> int:
             f"R{c.get('role_relevance', 0):>3} L{c.get('location', 0):>3} D{c.get('domain', 0):>3}  "
             f"{j.company_id:<11} {j.title[:55]:<55} {('|'.join(m.reasons + m.flags))[:70]}"
         )
-    usage = store.get(USAGE, today.isoformat()) or {}
+    usage = gw.usage_today()
     tiers = Counter(m.tier for _, m, _ in rows)
     print(f"\ntiers: { {str(k): v for k, v in tiers.items()} }")
     print(

@@ -170,6 +170,22 @@ def test_greenhouse_shared_requisition_is_not_trusted():
     assert all(p.requisition_id is None for p in postings)
 
 
+def test_greenhouse_placeholder_location_falls_back_to_offices():
+    """Live finding: Stripe reports location 'N/A' but lists offices."""
+    jobs = [
+        {
+            "id": 1,
+            "internal_job_id": 1,
+            "title": "Software Engineer",
+            "location": {"name": "N/A"},
+            "offices": [{"id": 9, "name": "Bengaluru"}],
+            "absolute_url": "https://job-boards.greenhouse.io/acmegh/jobs/1",
+        }
+    ]
+    gh = GreenhouseAdapter(fetcher_for(lambda r: httpx.Response(200, json={"jobs": jobs})))
+    assert gh.list_postings(company())[0].locations == ["Bengaluru"]
+
+
 def test_greenhouse_single_and_bad_id():
     gh = GreenhouseAdapter(fetcher_for(fixture_router))
     assert gh.get_posting(company(), "1003").title == "Senior Platform Engineer"

@@ -326,3 +326,21 @@ def test_placeholder_location_is_unknown_not_outside():
 def test_years_evidence_is_recorded():
     r = gate(job(desc="About us.\nYou have 8+ years of experience building payment systems. Nice to have: Go."))
     assert r.gate is Gate.SKIP and r.years_evidence == "You have 8+ years of experience building payment systems"
+
+
+def test_skill_groups_are_citable_ids():
+    """Live finding: the model cited skill lines, which had no ids and were flagged as fabricated."""
+    assert "S.backend" in PROFILE.fact_ids()
+    assert "S.backend: [skills]" in PROFILE.facts_for_model()
+    _, cats, flags = score_assessment(assessment(ids=("S.backend", "S.languages")), PASS_GATE, PROFILE, TODAY)
+    assert flags == [] and cats["technical"] == 90
+
+
+def test_usage_today_uses_the_recording_date_basis():
+    """Live finding: the eval script read local date while usage is recorded per UTC day."""
+    svc, _, store = service([good()])
+    svc.evaluate(job(), company())
+    late_utc = datetime(2026, 12, 12, 21, 30, tzinfo=UTC)  # 03:00 IST on the 13th
+    gw = LLMGateway(FakeBackend([good()]), store, clock=lambda: late_utc)
+    call_day = LLMGateway(FakeBackend([]), store, clock=lambda: NOW).usage_today()
+    assert call_day["calls"] == 1 and gw.usage_today() == {}

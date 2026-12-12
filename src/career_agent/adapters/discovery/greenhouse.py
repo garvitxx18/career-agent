@@ -8,6 +8,7 @@ Application POST needs the employer's key: never used.
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 from career_agent.adapters.discovery.base import (
@@ -24,6 +25,7 @@ from career_agent.domain.enums import AdapterStatus
 from career_agent.domain.models import Company
 
 API = "https://boards-api.greenhouse.io/v1/boards"
+_PLACEHOLDER_LOC = re.compile(r"^\s*(n/?a|na|tbd|tba|none|-+)?\s*$", re.I)
 HOSTED = frozenset({"job-boards.greenhouse.io", "boards.greenhouse.io", "job-boards.eu.greenhouse.io"})
 
 
@@ -78,6 +80,10 @@ def parse_job(
         raise FetchError(AdapterStatus.PORTAL_CHANGED, "greenhouse job missing id/title") from e
     location = (job.get("location") or {}).get("name") if isinstance(job.get("location"), dict) else None
     locations = [s.strip() for s in str(location).split(";") if s.strip()] if location else []
+    if not locations or all(_PLACEHOLDER_LOC.match(x) for x in locations):
+        # e.g. Stripe reports location "N/A" but lists the real offices
+        offices = [o.get("name") for o in job.get("offices") or [] if isinstance(o, dict) and o.get("name")]
+        locations = [str(o).strip() for o in offices] or locations
     requisition = clean_requisition(job.get("requisition_id"))
     if requisition and ambiguous_reqs and requisition in ambiguous_reqs:
         requisition = None  # shared across different jobs: not a usable identifier

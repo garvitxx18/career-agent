@@ -108,6 +108,7 @@ class Job(Entity):
     reopened_at: UtcDatetime | None = None
     feed_misses: dict[str, int] = Field(default_factory=dict)
     repost_of: str | None = None
+    duplicate_of: str | None = None  # an OPEN job with identical title/location/description
     sources: list[SourceRecord] = Field(default_factory=list)
     needs_review: list[str] = Field(default_factory=list)
 

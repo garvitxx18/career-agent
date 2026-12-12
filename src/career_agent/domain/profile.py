@@ -111,8 +111,12 @@ class CandidateProfile(Strict):
 
     # -------- derived, deterministic --------
 
+    def skill_ids(self) -> dict[str, list[str]]:
+        """Owner-stated skill groups as citable ids, e.g. S.backend."""
+        return {f"S.{cat}": items for cat, items in self.skills.items()}
+
     def fact_ids(self) -> set[str]:
-        return {r.fact_id for r in self.roles} | {f.fact_id for f in self.facts}
+        return {r.fact_id for r in self.roles} | {f.fact_id for f in self.facts} | set(self.skill_ids())
 
     def full_time_months(self, today: date) -> int:
         """Months of full-time employment (internships excluded). Never inferred from keywords."""
@@ -139,8 +143,8 @@ class CandidateProfile(Strict):
         for f in self.facts:
             parent = f" (under {f.parent})" if f.parent else ""
             lines.append(f"{f.fact_id}: [{f.kind}]{parent} {f.text}")
-        for cat, items in self.skills.items():
-            lines.append(f"SKILLS/{cat}: {', '.join(items)}")
+        for sid, items in self.skill_ids().items():
+            lines.append(f"{sid}: [skills] {', '.join(items)}")
         return "\n".join(lines)
 
 

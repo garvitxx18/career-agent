@@ -171,9 +171,12 @@ class LLMGateway:
         self._mono = monotonic
         self._settings = SettingsService(store, clock)
 
+    def usage_today(self) -> dict[str, Any]:
+        """Today's usage record (UTC day, the same basis used when recording)."""
+        return self._store.get(USAGE, self._now().date().isoformat()) or {}
+
     def tokens_used_today(self) -> int:
-        doc = self._store.get(USAGE, self._now().date().isoformat())
-        return int(doc.get("total_tokens", 0)) if doc else 0
+        return int(self.usage_today().get("total_tokens", 0))
 
     def generate(
         self,
