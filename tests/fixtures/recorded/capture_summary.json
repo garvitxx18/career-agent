@@ -1,0 +1,61 @@
+{
+ "captured_at": "2026-12-12T21:15:05.197301+00:00",
+ "results": [
+  {
+   "company": "stripe",
+   "ats": "greenhouse",
+   "tenant": "stripe",
+   "status": "OK",
+   "jobs_total": 732
+  },
+  {
+   "company": "coinbase",
+   "ats": "greenhouse",
+   "tenant": "coinbase",
+   "status": "OK",
+   "jobs_total": 245
+  },
+  {
+   "company": "databricks",
+   "ats": "greenhouse",
+   "tenant": "databricks",
+   "status": "OK",
+   "jobs_total": 802
+  },
+  {
+   "company": "gitlab",
+   "ats": "greenhouse",
+   "tenant": "gitlab",
+   "status": "OK",
+   "jobs_total": 229
+  },
+  {
+   "company": "cred",
+   "ats": "lever",
+   "tenant": "cred",
+   "status": "OK",
+   "jobs_total": 6
+  },
+  {
+   "company": "probe:razorpaysoftwareprivatelimited",
+   "ats": "greenhouse",
+   "tenant": "razorpaysoftwareprivatelimited",
+   "status": "OK",
+   "jobs_total": 20
+  },
+  {
+   "company": "probe:phonepe",
+   "ats": "greenhouse",
+   "tenant": "phonepe",
+   "status": "ERROR",
+   "detail": "UNSUPPORTED: not found at boards-api.greenhouse.io (board token or posting id)"
+  },
+  {
+   "company": "probe:postman",
+   "ats": "greenhouse",
+   "tenant": "postman",
+   "status": "ERROR",
+   "detail": "UNSUPPORTED: not found at boards-api.greenhouse.io (board token or posting id)"
+  }
+ ]
+}

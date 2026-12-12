@@ -1,0 +1,1527 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4753012005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4463152005,
+   "location": {
+    "name": "USA"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "United States"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "USA",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4753012005,
+   "updated_at": "2026-12-11T04:56:20-05:00",
+   "requisition_id": "14945",
+   "title": "Associate Director, Partnerships",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-12-11T04:56:20-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The Associate Director, Strategic Partnerships owns both sides of Razorpay’s US partnership ecosystem.&lt;/p&gt;\n&lt;p&gt;On the supply side, you will lead the execution around our PayFac program setup and our relationships with sponsor banks, acquirers and processors, and card networks. The infrastructure that lets Razorpay accept and move money in the US.&lt;/p&gt;\n&lt;p&gt;On the demand side, you will build and scale distribution partnerships with vertical SaaS, ISVs, other traditional referral partners that put Razorpay in front of US businesses at scale.&lt;/p&gt;\n&lt;p&gt;The role sits at the i",
+   "departments": [
+    {
+     "id": 4141487005,
+     "name": "Business Development",
+     "child_ids": [],
+     "parent_id": 4021992005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4024236005,
+     "name": "I18N",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754926005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4464035005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4754926005,
+   "updated_at": "2026-11-18T03:38:21-05:00",
+   "requisition_id": "14958",
+   "title": "Communication Designer",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-11-18T03:38:21-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 2+ years in graphic/visual design. A sharp portfolio beats a strict years cutoff — show us the work.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;As the Editorial Graphic Designer for Razorpay&#39;s editorial department, you&#39;ll shape how our stories look, feel, and move. Think of the visual language of &lt;a href=&quot;https://eyeondesign.aiga.org/&quot;&gt;Eye on Design&lt;/a&gt;, &lt;a href=&quot;https://www.newyorker.com/&quot;&gt;The New Yorker&lt;/a",
+   "departments": [
+    {
+     "id": 4024764005,
+     "name": "Marketing",
+     "child_ids": [
+      4134241005,
+      4024767005,
+      4024771005,
+      4024773005,
+      4024765005,
+      4024772005,
+      4024766005,
+      4024769005,
+      4024768005,
+      4024770005,
+      4024774005,
+      4024775005,
+      4149360005
+     ],
+     "parent_id": 4021992005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009552005,
+     "name": "Corporate",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4730552005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4452812005,
+   "location": {
+    "name": "Malaysia"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Malaysia"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Malaysia",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4730552005,
+   "updated_at": "2026-09-28T07:02:10-04:00",
+   "requisition_id": "14667",
+   "title": "DevOps Enginer",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-09-03T05:17:10-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;DevOps engineer is critical to the project’s overall success, right from planning to supporting primary KPI as customer satisfaction and productivity. A DevOps Engineering Expert has an essential role in integrating the project functions and resources across the product life cycle, right from planning, building, testing, and deployment to support.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location &amp;amp; Commitments&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Permanent full time role based at our office -&amp;nbsp; Kuala Lumpur (Mondays to Fridays)&lt;/li&gt;\n&lt;/ul&gt;\n&lt",
+   "departments": [
+    {
+     "id": 4024810005,
+     "name": "DevOps",
+     "child_ids": [],
+     "parent_id": 4024806005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4020546005,
+     "name": "Curlec",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4466568005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4761661005,
+   "updated_at": "2026-12-08T07:54:18-05:00",
+   "requisition_id": "15054",
+   "title": "Executive, Group Compliance",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-12-08T07:54:18-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p class=&quot;p1&quot;&gt;&lt;strong&gt;The Role:&lt;/strong&gt;&lt;/p&gt;\n&lt;p class=&quot;p1&quot;&gt;The primary responsibility of the role will be managing all compliances with the Companies Act and&amp;nbsp;related legislation, administering secretarial matters, and maintaining the highest levels of corporate&amp;nbsp;governance, compliance under FEMA, RBI guidelines and any other matters that may come up from&amp;nbsp;time to time.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Roles and Responsibilities:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li class=&quot;p1&quot;&gt;To ensure compliance of the provisions of Companies Law and rules made there-under and other statutes an",
+   "departments": [
+    {
+     "id": 4130661005,
+     "name": "Group Compliance",
+     "child_ids": [],
+     "parent_id": 4021992005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009552005,
+     "name": "Corporate",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4741222005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4458140005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4741222005,
+   "updated_at": "2026-11-23T08:59:09-05:00",
+   "requisition_id": "14806",
+   "title": "Lead Communication Designer",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-10-08T07:40:13-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;br&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;We&#39;re hiring a Lead Communication Designer for the product marketing design pod in Razorpay&#39;s in-house creative studio. The pod designs product marketing&amp;nbsp;content, GTMs, feature launches, and advertising campaigns for every Razorpay product across countries, and takes part in Razorpay brand and ad campaigns.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, helve",
+   "departments": [
+    {
+     "id": 4024802005,
+     "name": "Communication Design",
+     "child_ids": [],
+     "parent_id": 4024801005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009556005,
+     "name": "Platforms",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4744101005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4459393005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4744101005,
+   "updated_at": "2026-10-19T05:20:50-04:00",
+   "requisition_id": "14845",
+   "title": "Lead Database Administrator",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-10-19T05:20:50-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;The Role:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;A Senior Database Administrator at Razorpay is well-grounded - responsible for managing and maintaining databases. Their primary role is to ensure the integrity, security, and performance of the databases that store and retrieve data critical to the organization&#39;s operations. Engineering creates a significant impact across different areas, considering the scale of product outreach. You’re also expected to influence the culture of the company and help shape it in the right way.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Roles and Responsibilities:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Ensure the reliabil",
+   "departments": [
+    {
+     "id": 4024810005,
+     "name": "DevOps",
+     "child_ids": [],
+     "parent_id": 4024806005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009556005,
+     "name": "Platforms",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749790005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4461868005,
+   "location": {
+    "name": "Malaysia"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Malaysia"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Malaysia",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4749790005,
+   "updated_at": "2026-12-02T01:57:50-05:00",
+   "requisition_id": "14924",
+   "title": "Manager, Events Marketing",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-12-02T01:57:50-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Razorpay Curlec is looking for an Event Manager to independently own the planning and execution of events and activations across Southeast Asia. You will run the full lifecycle of each event — from brief and concept to budget, logistics, execution, and post-event reporting — across trade shows, SME networking sessions, CXO panels, customer appreciation events, and our own flagship formats.&lt;/p&gt;\n&lt;p&gt;The role reports to the Marketing Director, Southeast Asia, and works closely with Sales, Customer Success, and external vendors and agencies. You will be the go-to person for delivery: trusted t",
+   "departments": [
+    {
+     "id": 4024764005,
+     "name": "Marketing",
+     "child_ids": [
+      4134241005,
+      4024767005,
+      4024771005,
+      4024773005,
+      4024765005,
+      4024772005,
+      4024766005,
+      4024769005,
+      4024768005,
+      4024770005,
+      4024774005,
+      4024775005,
+      4149360005
+     ],
+     "parent_id": 4021992005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4024236005,
+     "name": "I18N",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4760744005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4466108005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4760744005,
+   "updated_at": "2026-12-10T04:27:38-05:00",
+   "requisition_id": "15038",
+   "title": "Manager,Growth Marketing",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-12-10T04:27:38-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the role&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a hands-on growth marketer who can find and scale ways to acquire customers, improve&amp;nbsp; conversion and grow revenue. Experience growing a D2C or e-commerce business is especially relevant: you should&amp;nbsp; understand paid acquisition, creative performance, purchase behaviour and retention.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;The role includes growing merchant adoption of Razorpay Ads. You need to understand advertising as a business:&amp;nbsp; what makes merchants spend, what delivers value and what brings them back.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you",
+   "departments": [
+    {
+     "id": 4024771005,
+     "name": "Growth Marketing",
+     "child_ids": [],
+     "parent_id": 4024764005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4024233005,
+     "name": "EngageHQ",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4753870005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4463613005,
+   "location": {
+    "name": "Malaysia"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Malaysia"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Malaysia",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4753870005,
+   "updated_at": "2026-11-16T05:01:59-05:00",
+   "requisition_id": "14959",
+   "title": "Manager, Risk Management",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-11-13T05:55:47-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;span style=&quot;font-family: &#39;times new roman&#39;, times, serif; font-size: 10pt;&quot;&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/span&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: &#39;times new roman&#39;, times, serif; font-size: 10pt;&quot;&gt;We are seeking an experienced &lt;strong&gt;Risk Manager&lt;/strong&gt; to lead and enhance our AML, transaction monitoring, and merchant risk oversight functions. The ideal candidate has deep analytical skills, strong investigative instincts, and a solid understanding of financial crime risk within payments, fintech, or financial services sectors in Malaysia.&lt;/span&gt;&lt;/p&gt;\n&lt;",
+   "departments": [
+    {
+     "id": 4024791005,
+     "name": "Risk Management",
+     "child_ids": [
+      4135368005,
+      4135369005,
+      4184627005,
+      4135170005
+     ],
+     "parent_id": 4021992005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4024236005,
+     "name": "I18N",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4465601005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4759463005,
+   "updated_at": "2026-12-10T04:21:11-05:00",
+   "requisition_id": "15024",
+   "title": "Product Manager II",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-12-10T04:20:06-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Roles and Responsibilities:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Build Customer Empathy: PMs have to regularly meet and understand customer needs first-hand as well as stay on top of the customer pulse via secondary insights - both qualitative and quantitative.&lt;/li&gt;\n&lt;li&gt;Devise Strategy: Define both long-term strategy and quarterly roadmap to achieve the product vision and create impact.&lt;/li&gt;\n&lt;li&gt;Conceptualize new solutions: Product Conceptualization with a problem first, data-driven, and test &amp;amp; iterate approach. Ensures conceptualization from a platform and a long-term view. Ensures value-based prioritizatio",
+   "departments": [
+    {
+     "id": 4024823005,
+     "name": "Product Management",
+     "child_ids": [
+      4040953005
+     ],
+     "parent_id": 4024822005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009555005,
+     "name": "Payments",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4462053005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4750360005,
+   "updated_at": "2026-11-25T06:34:37-05:00",
+   "requisition_id": "14930",
+   "title": "Product Manager II - AI ",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-11-25T05:09:02-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span style=&quot;font-family: tahoma, arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;&lt;strong&gt;Role&amp;nbsp;Summary&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: tahoma, arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;Most&amp;nbsp;engineers,&amp;nbsp;PMs&amp;nbsp;and&amp;nbsp;designers&amp;nbsp;use&amp;nbsp;AI.&amp;nbsp;Few&amp;nbsp;are&amp;nbsp;AI-native.&amp;nbsp;We&amp;nbsp;are&amp;nbsp;hiring&amp;nbsp;the&amp;nbsp;latter.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: tahoma, arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;As&amp;nbsp;an&amp;nbsp;FSB&amp;nbsp;you&amp;nbs",
+   "departments": [
+    {
+     "id": 4024823005,
+     "name": "Product Management",
+     "child_ids": [
+      4040953005
+     ],
+     "parent_id": 4024822005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009552005,
+     "name": "Corporate",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4727236005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4451083005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4727236005,
+   "updated_at": "2026-12-10T04:24:11-05:00",
+   "requisition_id": "14635",
+   "title": "Product Manager II - Payment Methods ",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-11-04T04:43:08-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Roles and Responsibilities:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Build Customer Empathy: PMs have to regularly meet and understand customer needs first-hand as well as stay on top of the customer pulse via secondary insights - both qualitative and quantitative.&lt;/li&gt;\n&lt;li&gt;Devise Strategy: Define both long-term strategy and quarterly roadmap to achieve the product vision and create impact.&lt;/li&gt;\n&lt;li&gt;Conceptualize new solutions: Product Conceptualization with a problem first, data-driven, and test &amp;amp; iterate approach. Ensures conceptualization from a platform and a long-term view. Ensures value-based prioritizatio",
+   "departments": [
+    {
+     "id": 4024823005,
+     "name": "Product Management",
+     "child_ids": [
+      4040953005
+     ],
+     "parent_id": 4024822005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009556005,
+     "name": "Platforms",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4445145005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4715389005,
+   "updated_at": "2026-12-10T04:19:23-05:00",
+   "requisition_id": "14496",
+   "title": "Product Manager II - POS ",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-09-07T05:29:58-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;We have a peculiar product culture that enables us to build products that customers love. Customer-centricity, Empowerment, End-to-end ownership and Empowerment are the key pillars that enable this.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;Our Product Managers are responsible for owning and driving a critical product and business problem throughout its lifecycle - identifying &amp;amp; prioritizing problems, solving them and designing the GTM strategy. They drive everything about their problem ",
+   "departments": [
+    {
+     "id": 4024823005,
+     "name": "Product Management",
+     "child_ids": [
+      4040953005
+     ],
+     "parent_id": 4024822005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4024237005,
+     "name": "Razorpay POS",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749803005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4461874005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4749803005,
+   "updated_at": "2026-12-10T07:28:40-05:00",
+   "requisition_id": "14928",
+   "title": "Product Marketing Manager",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-11-02T03:58:20-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Job Summary:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The PMM team at Razorpay is responsible for identifying new product innovation opportunities as well as maximizing the potential of our existing products. They are aligned with individual products and own them through the product journey. Responsible for the growth of the product, aligned to company goals, the PMM is expected to be the internal and external evangelist. They are responsible for launching the product as well identifying new avenues and opportunities.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Roles and Responsibilities:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Product Marketing Strategy: Own ",
+   "departments": [
+    {
+     "id": 4024764005,
+     "name": "Marketing",
+     "child_ids": [
+      4134241005,
+      4024767005,
+      4024771005,
+      4024773005,
+      4024765005,
+      4024772005,
+      4024766005,
+      4024769005,
+      4024768005,
+      4024770005,
+      4024774005,
+      4024775005,
+      4149360005
+     ],
+     "parent_id": 4021992005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009552005,
+     "name": "Corporate",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4725604005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4450234005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4725604005,
+   "updated_at": "2026-10-28T05:16:57-04:00",
+   "requisition_id": "14618",
+   "title": "Senior Associate - Corporate Strategy ",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-08-19T04:54:54-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;We are looking for a someone to join Razorpay’s high-impact Strategy team and work closely with the Founders, CXOs, and BU Heads to solve complex organizational and business challenges. This is a unique opportunity to drive strategic thinking, business transformation, and future growth initiatives across a rapidly scaling fintech organization.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;&lt;strong&gt;Key Responsibilities&amp;nbsp;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot",
+   "departments": [
+    {
+     "id": 4024796005,
+     "name": "Corporate Strategy",
+     "child_ids": [],
+     "parent_id": 4024793005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009552005,
+     "name": "Corporate",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759906005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4465767005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4759906005,
+   "updated_at": "2026-12-09T06:25:47-05:00",
+   "requisition_id": "15028",
+   "title": "Senior Associate, Emerging Business",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-12-07T03:53:14-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;What You’ll Do&lt;/strong&gt;&lt;br&gt;&lt;br&gt;● Drive B2B sales for Razorpay, targeting export-focused businesses, freelancers, SaaS&amp;nbsp;companies, and service providers.&lt;br&gt;● Own the complete sales cycle — from lead qualification to closure — ensuring a&amp;nbsp;consultative, value-driven approach.&lt;br&gt;● Collaborate with marketing, product, and operations to build pipeline and tailor offerings&amp;nbsp;to merchant needs.&lt;br&gt;● Maintain a healthy funnel, build strong merchant relationships, and exceed revenue and&amp;nbsp;activation targets.&lt;br&gt;● Stay updated on competitors (e.g. PayPal, Wise, Payoneer) and market tren",
+   "departments": [
+    {
+     "id": 4044878005,
+     "name": "Emerging Business",
+     "child_ids": [],
+     "parent_id": 4021992005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009555005,
+     "name": "Payments",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759912005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4465769005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4759912005,
+   "updated_at": "2026-12-04T08:00:13-05:00",
+   "requisition_id": "15030",
+   "title": "Senior Associate, Emerging Business",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-12-04T08:00:13-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;The Role:&lt;/strong&gt;&lt;br&gt;To sustain and nurture solid relationships with key clients that generate the most income for Razorpay.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Roles and Responsibilities:&lt;/strong&gt;&lt;br&gt;● Building and maintaining relationships with clients and key personnel within their&amp;nbsp;company.&lt;br&gt;● Cross Selling and Up-selling to the client base and growing the account to achieve the&amp;nbsp;portfolio quota.&lt;br&gt;● Conducting business reviews to ensure clients are satisfied with their products and&amp;nbsp;services.&lt;br&gt;● Attending meetings with clients inside and outside their offices to build better&",
+   "departments": [
+    {
+     "id": 4044878005,
+     "name": "Emerging Business",
+     "child_ids": [],
+     "parent_id": 4021992005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009555005,
+     "name": "Payments",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4742859005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4458825005,
+   "location": {
+    "name": "Malaysia"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Malaysia"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Malaysia",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4742859005,
+   "updated_at": "2026-10-13T22:42:41-04:00",
+   "requisition_id": "14818",
+   "title": "Senior Audit Finance",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-10-13T22:42:41-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About The Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The Senior Audit Finance (Financial Reporting) supports the financial reporting, consolidation, and regulatory compliance functions within a fast-growing FinTech environment. This role ensures accurate and timely reporting while navigating complex financial products, digital transactions, and evolving regulatory requirements.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Key&lt;/strong&gt;&lt;strong&gt; &lt;/strong&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Prepare monthly, quarterly, and annual financial statements in accordance with IFRS.&amp;nb",
+   "departments": [
+    {
+     "id": 4021992005,
+     "name": "Business",
+     "child_ids": [
+      4024743005,
+      4135081005,
+      4134248005,
+      4038759005,
+      4038484005,
+      4040706005,
+      4024737005,
+      4130660005,
+      4141485005,
+      4135090005,
+      4130661005,
+      4024739005,
+      4135159005,
+      4141487005,
+      4135162005,
+      4135164005,
+      4145118005,
+      4145123005,
+      4029702005,
+      4044868005,
+      4044878005,
+      4044879005,
+      4021999005,
+      4144767005,
+      4021993005,
+      4024744005,
+      4024750005,
+      4024751005,
+      4024758005,
+      4024757005,
+      4024763005,
+      4024764005,
+      4024776005,
+      4024779005,
+      4024782005,
+      4024793005,
+      4024785005,
+      4024791005,
+      4024800005,
+      4039244005,
+      4037907005,
+      4145107005,
+      4135155005,
+      4135082005,
+      4135083005,
+      4135084005,
+      4135089005,
+      4135085005,
+      4135086005,
+      4135088005,
+      4135087005,
+      4134249005,
+      4134250005,
+      4038760005,
+      4024792005,
+      4141486005,
+      4135156005,
+      4135157005,
+      4135158005,
+      4024740005,
+      4024741005,
+      4135161005,
+      4135160005,
+      4135163005,
+      4135165005,
+      4145119005,
+      4145120005,
+      4145121005,
+      4145122005,
+      4145125005,
+      4145124005,
+      4044869005,
+      4044870005,
+      4044871005,
+      4044872005,
+      4044873005,
+      4044877005,
+      4135380005,
+      4044885005,
+      4044880005,
+      4044881005,
+      4044882005,
+      4044884005,
+      4044883005,
+      4044886005,
+      4134564005,
+      4040798005,
+      4022001005,
+      4022000005,
+      4030804005,
+      4038260005,
+      4036710005,
+      4030802005,
+      4022003005,
+      4038588005,
+      4145134005,
+      4145130005,
+      4145127005,
+      4145132005,
+      4145126005,
+      4145128005,
+      4145129005,
+      4145131005,
+      4145133005,
+      4145135005,
+      4144768005,
+      4145136005,
+      4145138005,
+      4145137005,
+      4145139005,
+      4147065005,
+      4021994005,
+      4021995005,
+      4021996005,
+      4021997005,
+      4021998005,
+      4134236005,
+      4134237005,
+      4145471005,
+      4134240005,
+      4024747005,
+      4137275005,
+      4024745005,
+      4024746005,
+      4024748005,
+      4024749005,
+      4135077005,
+      4134554005,
+      4135166005,
+      4024742005,
+      4130657005,
+      4130658005,
+      4040797005,
+      4130659005,
+      4024752005,
+      4024753005,
+      4024754005,
+      4024755005,
+      4024756005,
+      4024760005,
+      4024759005,
+      4024761005,
+      4024762005,
+      4134241005,
+      4024767005,
+      4024771005,
+      4024773005,
+      4024765005,
+      4024772005,
+      4024766005,
+      4024769005,
+      4024768005,
+      4024770005,
+      4024774005,
+      4024775005,
+      4149360005,
+      4024777005,
+      4024778005,
+      4024781005,
+      4024780005,
+      4145884005,
+      4039845005,
+      4134246005,
+      4024783005,
+      4024784005,
+      4024794005,
+      4024795005,
+      4024797005,
+      4024796005,
+      4024798005,
+      4024799005,
+      4035817005,
+      4024787005,
+      4024786005,
+      4024788005,
+      4024789005,
+      4024790005,
+      4042579005,
+      4135368005,
+      4135369005,
+      4184627005,
+      4135170005,
+      4041328005,
+      4041329005,
+      4129870005,
+      4134242005,
+      4134244005,
+      4134247005,
+      4132428005,
+      4039245005,
+      4134251005,
+      4145116005,
+      4145113005,
+      4145114005,
+      4145117005,
+      4145108005,
+      4145109005,
+      4145115005,
+      4145110005,
+      4145112005,
+      4145111005,
+      4145401005
+     ],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4024236005,
+     "name": "I18N",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761656005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4466566005,
+   "location": {
+    "name": "Mumbai"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Mumbai"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Mumbai",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4761656005,
+   "updated_at": "2026-12-11T02:46:46-05:00",
+   "requisition_id": "15051",
+   "title": "Senior Manager, Key Accounts",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-12-08T10:10:24-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;&lt;strong&gt;The Role&lt;/strong&gt;&lt;/span&gt;&lt;/h2&gt;\n&lt;p&gt;To manage, nurture, and grow strategic existing client relationships within the BFSI (Banking, Financial Services, and Insurance) sector, focusing on account farming, revenue growth, cross-selling, and upselling to maximize client lifetime value and achieve portfolio revenue targets.&lt;/p&gt;\n&lt;h2&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;Roles and Responsibilities&lt;/strong&gt;&lt;/span&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Build, strengthen, and maintain long-term relationships with key BFSI clients and senior stakehold",
+   "departments": [
+    {
+     "id": 4044871005,
+     "name": "Key Accounts - Hybrid",
+     "child_ids": [],
+     "parent_id": 4044868005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009555005,
+     "name": "Payments",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "employment": "employment_required",
+   "internal_job_id": 4461639005,
+   "location": {
+    "name": "Bengaluru"
+   },
+   "metadata": [
+    {
+     "id": 4731492005,
+     "name": "Job Location",
+     "value": [
+      "Bengaluru"
+     ],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 9708137005,
+     "name": "Job Location ( Base Location )",
+     "value": "Bengaluru",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4749341005,
+   "updated_at": "2026-12-08T01:21:50-05:00",
+   "requisition_id": "14920",
+   "title": "Senior Product Manager",
+   "company_name": "Razorpay Software Private Limited",
+   "first_published": "2026-11-10T08:18:41-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.&lt;/p&gt;\n&lt;p&gt;Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.&lt;/p&gt;\n&lt;p&gt;From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech&lt;/p&gt;\n&lt;p&gt;Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.&lt;/p&gt;\n&lt;p&gt;Today, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.&lt;/p&gt;\n&lt;p&gt;Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India’s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region.&lt;/p&gt;\n&lt;p&gt;We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India &amp;amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia.&lt;/p&gt;\n&lt;p&gt;But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you’re curious, you’ll feel at home here. People &amp;gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say “thank you.” Guided by our values of Customer First, Autonomy &amp;amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors,&amp;nbsp; you’ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;The Role&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;We have a peculiar product culture that enables us to build products that customers love. Customer-centricity, Empowerment, End-to-end ownership, and a culture of celebrating failure that lets us take appropriate risks are the key pillars that enable this.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;We are now building Razorpay&#39;s next set of AI-led initiatives for SMBs — think website builders, payment pages, hosting, and a range of new experiments that tie one o",
+   "departments": [
+    {
+     "id": 4024823005,
+     "name": "Product Management",
+     "child_ids": [
+      4040953005
+     ],
+     "parent_id": 4024822005
+    }
+   ],
+   "offices": [
+    {
+     "id": 4009556005,
+     "name": "Platforms",
+     "location": null,
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  }
+ ],
+ "meta": {
+  "total": 20
+ }
+}

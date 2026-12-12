@@ -344,3 +344,20 @@ def test_usage_today_uses_the_recording_date_basis():
     gw = LLMGateway(FakeBackend([good()]), store, clock=lambda: late_utc)
     call_day = LLMGateway(FakeBackend([]), store, clock=lambda: NOW).usage_today()
     assert call_day["calls"] == 1 and gw.usage_today() == {}
+
+
+def test_worth_matching_spends_tokens_only_where_model_helps():
+    from career_agent.matching.prefilter import worth_matching
+
+    assert worth_matching(gate(job()), PROFILE)
+    assert worth_matching(gate(job(title="Senior Backend Engineer", desc="Java")), PROFILE)
+    assert not worth_matching(gate(job(locs=("Remote - USA",), workplace="REMOTE")), PROFILE)
+    assert not worth_matching(gate(job(title="Engineering Manager")), PROFILE)
+    with_auth = PROFILE.model_copy(
+        update={
+            "work_authorization": PROFILE.work_authorization.model_copy(
+                update={"by_country": {"IN": "yes", "US": "no"}}
+            )
+        }
+    )
+    assert worth_matching(gate(job(locs=("Remote - USA",), workplace="REMOTE")), with_auth)

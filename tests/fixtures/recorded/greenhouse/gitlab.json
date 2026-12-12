@@ -1,0 +1,1375 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6592243002,
+   "location": {
+    "name": "Remote, United Kingdom"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8962191002,
+   "updated_at": "2026-12-01T04:33:59-05:00",
+   "requisition_id": "7489",
+   "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+   "company_name": "GitLab",
+   "first_published": "2026-12-01T04:32:27-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As a Backend Engineer (Go) on the Workflow Engine team, you&#39;ll work on AutoFlow, GitLab&#39;s universal workflow engine. The Go services you build and operate are the foundation other parts of GitLab use to run workflows. You&#39;ll take features from design to production with minimal oversight.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Build secure, well-tested Go services that perform reliably at scale.&lt;/li&gt;\n&lt;li&gt;Use AI tools and agents daily to build, test, and review code more efficiently without lowering code quality.&lt;/li&gt;\n&lt;li&gt;Own features from design and implementation through deployment, then refine them based on what you learn in production.&lt;/li&gt;\n&lt;li&gt;Write code that meets the team&#39;s standards and give peers clear, actionable feedback in code reviews.&lt;/li&gt;\n&lt;li&gt;Identify technical debt and other obstacles in the services you work on, and propose ways to address them.&lt;/li&gt;\n&lt;li&gt;Deliver agreed features in collaboration with Product Management and engineers on your team and adjacent teams.&lt;/li&gt;\n&lt;li&gt;Migrate services to AutoFlow alongside other GitLab teams and get those services running on the engine in production.&lt;/li&gt;\n&lt;li&gt;Join the team&#39;s on-call rotation to troubleshoot production issues and handle urgent engineering work.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll bring&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Professional experience building and running Go backend services in production, with experience delivering features for distributed systems or services at scale.&lt;/li&gt;\n&lt;li&gt;Daily use of AI coding tools and agents to build, test, and review code, with concrete examples of where they improved your work without compromising quality and where you chose not to rely on them.&lt;/li&gt;\n&lt;li&gt;Experience monitoring and debugging production services.&lt;/li&gt;\n&lt;li&gt;Experience with Docker and Kubernetes.&lt;/li&gt;\n&lt;li&gt;Experience with relational databases such as PostgreSQL.&lt;/li&gt;\n&lt;li&gt;Ability to explain technical problems and trade-offs clearly and collaborate across time zones in an asynchronous, fully remote environment.&lt;/li&gt;\n&lt;li&gt;Ability to manage your own work and propose solutio",
+   "departments": [
+    {
+     "id": 4135580002,
+     "name": "Architecture Engineering",
+     "child_ids": [],
+     "parent_id": 4011044002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040908002,
+     "name": "United Kingdom",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019553002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8704363002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6478405002,
+   "location": {
+    "name": "Remote, Canada; Remote, Poland; Remote, United Kingdom"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8704363002,
+   "updated_at": "2026-11-10T10:45:04-05:00",
+   "requisition_id": "6808",
+   "title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
+   "company_name": "GitLab",
+   "first_published": "2026-08-19T09:38:27-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As an Intermediate Backend Engineer (Python) in GitLab&#39;s Agent Foundations stage, you&#39;ll go beyond using AI tools. You&#39;ll help build the foundations for GitLab&#39;s agentic AI experiences: the platform that lets AI agents work across the whole software delivery lifecycle, not just write code. That covers the reusable building blocks agents and flows are made from as well as our core harness, Duo Developer.&lt;/p&gt;\n&lt;p&gt;Most of your work will be backend engineering in Python, using libraries such as LangGraph to build secure, reliable and scalable features in our AI Gateway. You&#39;ll also work across the stack where needed. You&#39;ll work closely with engineers across the stage and other AI Engineering teams. This is a high-visibility area where GitLab&#39;s core platform meets its AI strategy.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you&#39;ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop, ship and maintain features for the Duo Agent Platform in the Duo Workflow Service, the AI Gateway and, where needed, the GitLab monolith. Keep them secure, well-tested and performant.&lt;/li&gt;\n&lt;li&gt;Build and improve agentic flows and their reusable parts with LangChain and LangGraph, including the Flow Registry.&lt;/li&gt;\n&lt;li&gt;Work with Product Management, UX, frontend, backend and AI specialists to refine requirements and ship improvements in small iterations.&lt;/li&gt;\n&lt;li&gt;Design, implement and review APIs (including GraphQL and REST) and the backend logic behind them, with reliable, scalable and clear contracts for clients such as the GitLab monolith, IDE extensions and Duo CLI.&lt;/li&gt;\n&lt;li&gt;Improve and extend automated testing (pytest and other frameworks), including evaluations of agent and flow behavior, to strengthen quality and give developers faster feedback.&lt;/li&gt;\n&lt;li&gt;Share standards, patterns and learnings with other engineers to raise the bar for responsible AI integration and evidence-driven engineering.&lt;/li&gt;\n&lt;li&gt;Join Tier 2 &lt;a href=&quot;https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/&quot;&gt;on-call rotations&lt;/a&gt; to troubleshoot production issues, contribute to root cause analysis, and improve observability and resiliency.&lt;/li&gt;\n&lt;li&gt;",
+   "departments": [
+    {
+     "id": 4115238002,
+     "name": "AI Engineering",
+     "child_ids": [],
+     "parent_id": 4011044002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4142718002,
+     "name": "Poland",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019553002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8940898002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6582759002,
+   "location": {
+    "name": "Remote, United Kingdom"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8940898002,
+   "updated_at": "2026-11-17T08:18:23-05:00",
+   "requisition_id": "7424",
+   "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog ",
+   "company_name": "GitLab",
+   "first_published": "2026-11-17T08:18:23-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As an Intermediate Backend Engineer in GitLab&#39;s Agent Foundations stage, you&#39;ll go beyond using AI tools. You&#39;ll help build the foundations for GitLab&#39;s agentic AI experiences: the platform that lets AI agents work across the whole software delivery lifecycle, not just write code. That covers how agents are created, shared and connected to tools inside and outside GitLab, how they run, and how their work shows up and can be observed across GitLab.&lt;/p&gt;\n&lt;p&gt;In this role you&#39;ll work closely with engineers across the stage and other AI Engineering teams. This is a high-visibility area where GitLab&#39;s core platform meets its AI strategy.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you&#39;ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop, ship and maintain features for the Duo Agent Platform in the GitLab monolith (Ruby) and, where needed, the AI Gateway (Python). Keep them secure, well-tested and performant.&lt;/li&gt;\n&lt;li&gt;Work with Product Management, UX, frontend, backend and AI specialists to refine requirements and ship improvements in small iterations.&lt;/li&gt;\n&lt;li&gt;Design, implement and review GraphQL and REST APIs and the backend logic behind them, with reliable, scalable and clear contracts for clients.&lt;/li&gt;\n&lt;li&gt;Improve and extend automated testing (RSpec and other frameworks) to strengthen quality and give developers faster feedback.&lt;/li&gt;\n&lt;li&gt;Share standards, patterns and learnings with other engineers to raise the bar for responsible AI integration and evidence-driven engineering.&lt;/li&gt;\n&lt;li&gt;Join Tier 2 &lt;a href=&quot;https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/&quot;&gt;on-call rotations&lt;/a&gt; to troubleshoot production issues, contribute to root cause analysis, and improve observability and resiliency.&lt;/li&gt;\n&lt;li&gt;Keep an eye on the competitive landscape to help keep GitLab&#39;s agent platform best-in-class.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What you&#39;ll bring&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience building and maintaining production Ruby on Rails applications, including background jobs, APIs and data models.&lt;/li&gt;\n&lt;li&gt;Comfort working across the stack in a mature codebase. Famili",
+   "departments": [
+    {
+     "id": 4115238002,
+     "name": "AI Engineering",
+     "child_ids": [],
+     "parent_id": 4011044002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040908002,
+     "name": "United Kingdom",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019553002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8922427002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6575277002,
+   "location": {
+    "name": "Remote, Canada"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8922427002,
+   "updated_at": "2026-12-08T11:14:45-05:00",
+   "requisition_id": "7321",
+   "title": "Backend Engineer, Source Code: Repository Services (Ruby) ",
+   "company_name": "GitLab",
+   "first_published": "2026-10-29T15:54:13-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As an Intermediate Backend Engineer, you will take backend features and improvements from clarifying the problem through shipping them and following up in production. You will work within a product area, partnering with Product Management, Frontend, Infrastructure, and Security to deliver predictably and contribute to the quality, security, performance, and maintainability of shared backend code and services. You will be trusted to work with minimal guidance, to know when to seek help, and to communicate clearly in a remote, asynchronous environment — with other tenured engineers alongside you to review your work, think through hard problems with you, and help you grow.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Why you’ll love this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Ownership:&lt;/strong&gt; You&#39;ll take features from requirements through delivery and follow-up; your code will run on a platform used by millions of users.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Learning and Growth :&lt;/strong&gt; You’ll work alongside your engineering team, who treat code review and design review as a learning loop rather than a gate — one of the fastest ways to grow your engineering judgment.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Innovative Culture:&lt;/strong&gt; You’ll use AI as a genuine part of daily engineering work, developing the judgment to know when to trust it and when not to.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Autonomy:&lt;/strong&gt; You’ll thrive in our remote-first, asynchronous organization, where clear written communication and self-direction are the pillars of success.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;User-Centric Collaboration:&lt;/strong&gt; You’ll partner closely with PMs and designers to shape requirements, so you understand why you’re building something, not just what.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Own and Ship Features:&lt;/strong&gt; Design, implement, test, and ship backend features and improvements with minimal guidance, working in Ruby/Rails, Go, or any other modern languages.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Build for Production:&lt;/strong&gt; Write maintainable, secure, observable, and performant code. Design and maintain APIs, background jobs, integrations, and bounded service fu",
+   "departments": [
+    {
+     "id": 4034706002,
+     "name": "DevOps Engineering",
+     "child_ids": [],
+     "parent_id": 4011044002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040901002,
+     "name": "Canada",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6570671002,
+   "location": {
+    "name": "Remote, United Kingdom"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8912709002,
+   "updated_at": "2026-12-04T08:35:53-05:00",
+   "requisition_id": "7293",
+   "title": "BackendEngineer, Source Code: Repository Services (Ruby)",
+   "company_name": "GitLab",
+   "first_published": "2026-10-29T14:56:06-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;br&gt;We&#39;re looking for a Backend Engineer to join our Repository Services team in GitLab&#39;s Create stage. The team owns the repository side of Source Code: how code gets into a repository, who may change it, and how those changes are verified. We build this as an access layer on the primitives the Gitaly team provides, for GitLab&#39;s own features and for the artificial intelligence agents now writing and pushing code alongside people.&lt;br&gt;You&#39;ll work in one of GitLab&#39;s oldest and most complex product areas, using Ruby and GraphQL across &lt;a href=&quot;http://GitLab.com&quot; target=&quot;_blank&quot;&gt;GitLab.com&lt;/a&gt;, self-managed instances, and GitLab Dedicated. Repository Services is a new team, and its first months are about reliability and support, so you&#39;ll spend real time on performance and structured query language tuning, caching, rate limiting, testing, observability, and resiliency, with experienced team members to lean on. You&#39;ll collaborate with product management, product design, testing, security, user experience research, technical writing, Gitaly, Code Review, and the other Source Code teams.&lt;br&gt;&lt;br&gt;&lt;strong&gt;What you&#39;ll do&lt;/strong&gt;&lt;/div&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop secure, well-tested, performant features and improvements using Ruby and GraphQL.&lt;/li&gt;\n&lt;li&gt;Work through complex requirements and legacy constraints to deliver clear solutions while protecting the reliability of this critical system.&lt;/li&gt;\n&lt;li&gt;Design and maintain backend services, application programming interfaces, data models, and business logic that control how code reaches a repository, who may change it, and how it is verified.&lt;/li&gt;\n&lt;li&gt;Build on the primitives Gitaly provides and work closely with the Gitaly team.&lt;/li&gt;\n&lt;li&gt;Triage and fix bugs and support requests for the features the team owns.&lt;/li&gt;\n&lt;li&gt;Collaborate across functions and teams, both asynchronously and synchronously, and involve domain experts when their input will improve the outcome.&lt;/li&gt;\n&lt;li&gt;Use artificial intelligence agents for well-scoped work when they can speed up delivery without sacrificing quality, and critically review their output.&lt;/li&gt;\n&lt;li&gt;Write maintainable code that follows GitLab&#39;s standards and contribu",
+   "departments": [
+    {
+     "id": 4034706002,
+     "name": "DevOps Engineering",
+     "child_ids": [],
+     "parent_id": 4011044002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040908002,
+     "name": "United Kingdom",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019553002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6580484002,
+   "location": {
+    "name": "Remote, Poland"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8935315002,
+   "updated_at": "2026-12-03T12:15:11-05:00",
+   "requisition_id": "7391",
+   "title": "Backend Engineer, Trusted Agentic Development",
+   "company_name": "GitLab",
+   "first_published": "2026-12-03T12:15:11-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;An overview of this role&lt;/h2&gt;\n&lt;p&gt;As an Backend Engineer, Trusted Agentic Development, based in Poland, you&#39;ll build backend systems that help GitLab engineers trust the software they create with artificial intelligence agents. Agents can generate code and tests in seconds, but passing tests don&#39;t always mean the software works as intended. You&#39;ll contribute to validation approaches and feedback mechanisms that help agents catch that gap and self-correct while they work.&lt;/p&gt;\n&lt;p&gt;This isn&#39;t a quality assurance or test automation role. We’re looking for someone who has built with agents, run into the gap between passing tests and working software, and wants to help close it.&lt;/p&gt;\n&lt;h2&gt;What you’ll do&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li value=&quot;1&quot;&gt;Own backend features from design through production rollout, making the design calls within the architecture the team agrees on.&lt;/li&gt;\n&lt;li value=&quot;2&quot;&gt;Build agentic code-review and validation workflows that check whether generated code does what was intended, not just whether its tests pass.&lt;/li&gt;\n&lt;li value=&quot;3&quot;&gt;Prototype focused validation and feedback mechanisms with your teammates, and use what you learn to improve the platform.&lt;/li&gt;\n&lt;li value=&quot;4&quot;&gt;Develop language-aware validation approaches, starting with Rust, Ruby, and Go, adapting techniques to each language while applying a shared definition of trusted software to assess whether agent-generated code delivers the intended behavior.&lt;/li&gt;\n&lt;li value=&quot;5&quot;&gt;Implement feedback that helps agents identify problems and self-correct during development.&lt;/li&gt;\n&lt;li value=&quot;6&quot;&gt;Collaborate with engineering teams to test these approaches in real workflows, measure adoption, engineer trust, and validation quality, and use those measurements to evaluate improvements.&lt;/li&gt;\n&lt;li value=&quot;7&quot;&gt;Participate in code and design reviews, explain implementation trade-offs, and seek feedback on your work.&lt;/li&gt;\n&lt;li value=&quot;8&quot;&gt;Take part in on-call or operational support where your team&#39;s ownership model requires it.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;What you’ll bring&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li value=&quot;1&quot;&gt;Hands-on experience building software with artificial intelligence agents and understanding why",
+   "departments": [
+    {
+     "id": 4016843002,
+     "name": "Platforms Engineering",
+     "child_ids": [],
+     "parent_id": 4011044002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4142718002,
+     "name": "Poland",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019553002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8532274002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6407486002,
+   "location": {
+    "name": "Remote, Ireland; Remote, Spain; Remote, United Kingdom"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "N/A",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8532274002,
+   "updated_at": "2026-12-01T12:29:11-05:00",
+   "requisition_id": "6347",
+   "title": "Business Development Representative ",
+   "company_name": "GitLab",
+   "first_published": "2026-05-01T11:28:37-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;This is a future opportunity that may not be immediately available, but we&#39;re proactively building our pipeline of exceptional talent. At GitLab, we believe in connecting with outstanding professionals before we have an urgent need, allowing us to move quickly when the right moment arises. If you are excited about co-creating the future as we&#39;re building the most comprehensive AI-powered DevSecOps platform, we want to hear from you. We&#39;ll keep your information on file and reach out when a position becomes available that matches your skills and interests.&lt;/strong&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;This position is 100% remote and will be based in the UK, Ireland, and Spain.&lt;br&gt;&lt;br&gt;GitLab is looking for an enthusiastic and strategic Business Development Representative (BDR) to join our growing Sales team. As a BDR at GitLab, you get the opportunity to lead the initial outreach to targeted accounts working in conjunction with the Field and Digital Marketing teams as well as the Sales and Customer Success teams. In this role you&#39;ll leverage creative marketing and sales tactics to prospect and engage with multiple buyer personas and roles to introduce GitLab&#39;s AI-powered DevSecOps platform. You&#39;ll be responsible for generating qualified meetings and pipeline for GitLab&#39;s Sales organization.&lt;/p&gt;\n&lt;p&gt;Our BDRs come from a diverse background. Many have worked in closing roles previously or managed teams.&lt;/p&gt;\n&lt;p&gt;We have an extensive onboarding and training program at GitLab and you&#39;ll be provided with necessary DevOps and GitLab knowledge to fulfill your role.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Execute outbound prospecting initiatives to generate qualified meetings and pipeline in your assigned territory.&lt;/li&gt;\n&lt;li&gt;Generate New Logo opportunities and Growth opportunities on existing customer accounts.&lt;/li&gt;\n&lt;li&gt;Conduct high-level discovery conversations with target accounts to understand business needs, qualify opportunities, and create Sales Accepted Opportunities (SAOs).&lt;/li&gt;\n&lt;li&gt;Meet or exceed monthly and quarterly BDR-sourced Sales Accepted Opportunity (SAO) targets (e.g., Stage 1 and Stage 3 opportunities) by consistently converting quali",
+   "departments": [
+    {
+     "id": 4011059002,
+     "name": "Sales Development",
+     "child_ids": [],
+     "parent_id": 4011049002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040905002,
+     "name": "Ireland",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019553002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6407485002,
+   "location": {
+    "name": "Remote, North America"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "N/A",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8532272002,
+   "updated_at": "2026-12-01T12:28:41-05:00",
+   "requisition_id": "6346",
+   "title": "Business Development Representative ",
+   "company_name": "GitLab",
+   "first_published": "2026-05-01T11:27:22-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;This is a future opportunity that may not be immediately available, but we&#39;re proactively building our pipeline of exceptional talent. At GitLab, we believe in connecting with outstanding professionals before we have an urgent need, allowing us to move quickly when the right moment arises. If you are excited about co-creating the future as we&#39;re building the most comprehensive AI-powered DevSecOps platform, we want to hear from you. We&#39;ll keep your information on file and reach out when a position becomes available that matches your skills and interests.&lt;/strong&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;This position is 100% remote and will be based in the United States and/ or Canada.&lt;br&gt;&lt;br&gt;GitLab is looking for an enthusiastic and strategic Business Development Representative (BDR) to join our growing Sales team. As a BDR at GitLab, you get the opportunity to lead the initial outreach to targeted accounts working in conjunction with the Field and Digital Marketing teams as well as the Sales and Customer Success teams. In this role you&#39;ll leverage creative marketing and sales tactics to prospect and engage with multiple buyer personas and roles to introduce GitLab&#39;s AI-powered DevSecOps platform. You&#39;ll be responsible for generating qualified meetings and pipeline for GitLab&#39;s Sales organization.&lt;/p&gt;\n&lt;p&gt;Our BDRs come from a diverse background. Many have worked in closing roles previously or managed teams.&lt;/p&gt;\n&lt;p&gt;We have an extensive onboarding and training program at GitLab and you&#39;ll be provided with necessary DevOps and GitLab knowledge to fulfill your role.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Execute outbound prospecting initiatives to generate qualified meetings and pipeline in your assigned territory.&lt;/li&gt;\n&lt;li&gt;Generate New Logo opportunities and Growth opportunities on existing customer accounts.&lt;/li&gt;\n&lt;li&gt;Conduct high-level discovery conversations with target accounts to understand business needs, qualify opportunities, and create Sales Accepted Opportunities (SAOs).&lt;/li&gt;\n&lt;li&gt;Meet or exceed monthly and quarterly BDR-sourced Sales Accepted Opportunity (SAO) targets (e.g., Stage 1 and Stage 3 opportunities) by consistently converting",
+   "departments": [
+    {
+     "id": 4011059002,
+     "name": "Sales Development",
+     "child_ids": [],
+     "parent_id": 4011049002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040904002,
+     "name": "United States of America",
+     "location": null,
+     "child_ids": [
+      4040902002
+     ],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8959549002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6591167002,
+   "location": {
+    "name": "Remote, Australia"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "N/A",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8959549002,
+   "updated_at": "2026-11-25T00:15:42-05:00",
+   "requisition_id": "7482",
+   "title": "Business Development Representative, Australia\t",
+   "company_name": "GitLab",
+   "first_published": "2026-11-25T00:15:42-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;This position is 100% remote and will be based in Australia (Sydney/Melbourne).&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;GitLab is looking for an enthusiastic and strategic Business Development Representative to join our growing Go To Market team. As a BDR at GitLab, you will lead the initial outreach to targeted Enterprise and Mid-Market accounts in Australia, working in conjunction with our Field and Digital Marketing teams. In this role you will leverage creative marketing and sales tactics to prospect and engage with multiple buyer personas and roles to introduce GitLab&#39;s value proposition. You will be responsible for generating qualified meetings and pipeline for GitLab&#39;s Sales organization.&lt;/p&gt;\n&lt;p&gt;Don&#39;t have extensive knowledge about GitLab yet? Don&#39;t worry. We have an extensive onboarding and training program at GitLab, and we will provide you with the necessary DevOps and GitLab knowledge to fulfill your role.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Manage inbound lead flow and execute outbound prospecting initiatives.&lt;/li&gt;\n&lt;li&gt;Conduct high-level discovery conversations in target accounts.&lt;/li&gt;\n&lt;li&gt;Meet or exceed BDR sourced Sales Accepted Opportunity (SAO) volume targets.&lt;/li&gt;\n&lt;li&gt;Collaborate with and leverage teammates to develop targeted lists, call strategies, and messaging to drive opportunities.&lt;/li&gt;\n&lt;li&gt;Use business and industry knowledge to research accounts, identify key players, generate interest, identify compelling events, and develop accounts.&lt;/li&gt;\n&lt;li&gt;Execute a variety of touches (call, email, social, etc.) on all leads in your assigned territory using Outreach.io.&lt;/li&gt;\n&lt;li&gt;Manage, track, and report on all activities and results using Salesforce.&lt;/li&gt;\n&lt;li&gt;Participate in documenting all processes in the GitLab handbook and update as needed with your Sales Development Manager.&lt;/li&gt;\n&lt;li&gt;Collaborate with Field and Corporate Marketing to drive attendance at regional marketing events.&lt;/li&gt;\n&lt;li&gt;Attend field marketing events to engage with participants, identify opportunities, and schedule meetings.&lt;/li&gt;\n&lt;li&gt;Act as a mentor for new BDR hires in helping them navigate their key accounts.&lt;/li&gt;\n&lt;li&g",
+   "departments": [
+    {
+     "id": 4011059002,
+     "name": "Sales Development",
+     "child_ids": [],
+     "parent_id": 4011049002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040900002,
+     "name": "Australia",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019590002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8950909002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6587368002,
+   "location": {
+    "name": "Remote"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "N/A",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8950909002,
+   "updated_at": "2026-11-23T21:05:22-05:00",
+   "requisition_id": "7456",
+   "title": "Business Development Representative, Japan",
+   "company_name": "GitLab",
+   "first_published": "2026-11-23T21:05:22-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;This position is 100% remote and will be based in Japan (Tokyo or the wider Tokyo area).&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;GitLab is looking for an enthusiastic and strategic Business Development Representative to join our growing Go To Market team. As a BDR at GitLab, you will lead the initial outreach to targeted Enterprise and Mid-Market accounts in Japan, working in conjunction with our Field and Digital Marketing teams. In this role you will leverage creative marketing and sales tactics to prospect and engage with multiple buyer personas and roles to introduce GitLab&#39;s value proposition. You will be responsible for generating qualified meetings and pipeline for GitLab&#39;s Sales organization.&lt;/p&gt;\n&lt;p&gt;Don&#39;t have extensive knowledge about GitLab yet? Don&#39;t worry. We have an extensive onboarding and training program at GitLab, and we will provide you with the necessary DevOps and GitLab knowledge to fulfill your role.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Manage inbound lead flow and execute outbound prospecting initiatives.&lt;/li&gt;\n&lt;li&gt;Conduct high-level discovery conversations in target accounts.&lt;/li&gt;\n&lt;li&gt;Meet or exceed BDR sourced Sales Accepted Opportunity (SAO) volume targets.&lt;/li&gt;\n&lt;li&gt;Collaborate with and leverage teammates to develop targeted lists, call strategies, and messaging to drive opportunities.&lt;/li&gt;\n&lt;li&gt;Use business and industry knowledge to research accounts, identify key players, generate interest, identify compelling events, and develop accounts.&lt;/li&gt;\n&lt;li&gt;Execute a variety of touches (call, email, social, etc.) on all leads in your assigned territory using Outreach.io.&lt;/li&gt;\n&lt;li&gt;Manage, track, and report on all activities and results using Salesforce.&lt;/li&gt;\n&lt;li&gt;Participate in documenting all processes in the GitLab handbook and update as needed with your Sales Development Manager.&lt;/li&gt;\n&lt;li&gt;Collaborate with Field and Corporate Marketing, and with our partner ecosystem in Japan, to drive attendance at local marketing events.&lt;/li&gt;\n&lt;li&gt;Attend field marketing events to engage with participants, identify opportunities, and schedule meetings.&lt;/li&gt;\n&lt;li&gt;Act as a mentor for new BDR hires in helping them navi",
+   "departments": [
+    {
+     "id": 4011059002,
+     "name": "Sales Development",
+     "child_ids": [],
+     "parent_id": 4011049002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040906002,
+     "name": "Japan",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019590002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8932282002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6579070002,
+   "location": {
+    "name": "Remote, United States"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "N/A",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8932282002,
+   "updated_at": "2026-11-16T15:47:36-05:00",
+   "requisition_id": "7384",
+   "title": "Business Development Representative, SLED - West",
+   "company_name": "GitLab",
+   "first_published": "2026-11-09T13:21:43-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;This position is 100% remote and open to candidates based in the United States who reside in the Pacific Time Zone (PST).&lt;/p&gt;\n&lt;p&gt;GitLab is looking for an enthusiastic and strategic Business Development Representative - US State/Local &amp;amp; EDU (SLED), to join our growing Business Development team. As a BDR at GitLab, you get the opportunity to lead the initial outreach to targeted US SLED working in conjunction with the Field and Digital Marketing teams. In this role you will leverage creative marketing and sales tactics to prospect and engage with multiple buyer personas and roles to introduce GitLab’s value. You will be responsible for generating qualified meetings and pipeline for GitLab&#39;s Sales organization.&lt;/p&gt;\n&lt;p&gt;Don’t have a ton of knowledge about GitLab yet? Don’t worry. We have an extensive onboarding and training program at GitLab and you will be provided with necessary DevOps and GitLab knowledge to fulfill your role.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Effectively conduct outbound prospecting initiatives in collaboration with SLED sales counterparts as well as managing inbound lead flow.&lt;/li&gt;\n&lt;li&gt;Conduct high-level discovery conversations in target accounts&lt;/li&gt;\n&lt;li&gt;Meet or exceed BDR-sourced First Order, Stage 1, and Stage 3 pipeline targets&lt;/li&gt;\n&lt;li&gt;Collaborate with and leverage teammates to develop targeted lists, call strategies, and messaging to drive opportunities&lt;/li&gt;\n&lt;li&gt;Utilize business and industry knowledge to research accounts, identify key players, generate interest, create/identify compelling events, and develop accounts&lt;/li&gt;\n&lt;li&gt;Work to have a variety of touches (call, email, social, etc.) on all prospects in your assigned territory&lt;/li&gt;\n&lt;li&gt;Manage, track, and report on all activities and results using Salesforce&lt;/li&gt;\n&lt;li&gt;Participate in documenting all processes in the GitLab handbook and update as needed with your Business Development Manager&lt;/li&gt;\n&lt;li&gt;Work in collaboration with Field and Corporate Marketing to drive attendance at regional marketing events&lt;/li&gt;\n&lt;li&gt;Attend field marketing events to engage with participants identify opportunities, and to schedule meetings&lt;/",
+   "departments": [
+    {
+     "id": 4011059002,
+     "name": "Sales Development",
+     "child_ids": [],
+     "parent_id": 4011049002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040904002,
+     "name": "United States of America",
+     "location": null,
+     "child_ids": [
+      4040902002
+     ],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8782471002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6513456002,
+   "location": {
+    "name": "Remote, United States"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8782471002,
+   "updated_at": "2026-11-19T21:28:02-05:00",
+   "requisition_id": "6940",
+   "title": "Candidate Experience Specialist, Contractor (AMER)",
+   "company_name": "GitLab",
+   "first_published": "2026-09-08T09:33:32-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h4&gt;&lt;strong&gt;*This is a contract opportunity*&lt;/strong&gt;&lt;/h4&gt;\n&lt;h4&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;As a Candidate Experience Specialist, you&#39;ll shape how candidates experience GitLab from first touch through offer and handoff to our People Operations team. You&#39;ll be a key partner to Recruiters, hiring managers, and recruiting leadership, helping them execute hiring plans, coordinate interviews, and maintain accurate, transparent processes in our applicant tracking system and GitLab repositories. You&#39;ll act as a brand ambassador who embodies our values in every interaction, ensuring candidates receive timely, thoughtful communication and a consistent, high quality experience across a high volume of roles. You’ll focus on building strong relationships with hiring teams, improving and standardizing coordination workflows, and supporting GitLab&#39;s goal of hiring a qualified, diverse, and motivated team in our all-remote, global environment.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You’ll Do&lt;/strong&gt;&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Collaborate with Recruiters, hiring teams, and Recruiting leadership to understand and execute the hiring plan for each job requisition.&lt;/li&gt;\n&lt;li&gt;Coordinate with Recruiters to maintain accurate, up-to-date hiring process information in the applicant tracking system and GitLab repositories.&lt;/li&gt;\n&lt;li&gt;Manage candidate scheduling and act as the Recruiting Coordinator to organize interviews and keep hiring processes running smoothly.&lt;/li&gt;\n&lt;li&gt;Ensure candidates receive timely, thoughtful, and engaging communication at each stage of the hiring process.&lt;/li&gt;\n&lt;li&gt;Help manage candidate traffic for all roles, monitoring pipelines and flagging issues or bottlenecks to the recruiting team.&lt;/li&gt;\n&lt;li&gt;Create and stage employment contracts for candidates receiving offers on behalf of hiring managers and Recruiters.&lt;/li&gt;\n&lt;li&gt;Partner with People Operations to create a seamless handoff for new team members joining GitLab.&lt;/li&gt;\n&lt;li&gt;Promote GitLab&#39;s values, culture, and all-remote approach in every interaction, acting as a brand ambassador for potential team members.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What You’ll Bring&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Expe",
+   "departments": [
+    {
+     "id": 4011065002,
+     "name": "Talent Acquisition",
+     "child_ids": [],
+     "parent_id": 4111246002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040904002,
+     "name": "United States of America",
+     "location": null,
+     "child_ids": [
+      4040902002
+     ],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8948002002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6586127002,
+   "location": {
+    "name": "Remote, Australia"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8948002002,
+   "updated_at": "2026-11-19T22:00:02-05:00",
+   "requisition_id": "7444",
+   "title": "Candidate Experience Specialist, Contractor (AUS)",
+   "company_name": "GitLab",
+   "first_published": "2026-11-19T22:00:02-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h4&gt;&lt;strong&gt;This is a contract opportunity*&lt;/strong&gt;&lt;/h4&gt;\n&lt;h4&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;As a Candidate Experience Specialist, you&#39;ll shape how candidates experience GitLab from first touch through offer and handoff to our People Operations team. You&#39;ll be a key partner to Recruiters, hiring managers, and recruiting leadership, helping them execute hiring plans, coordinate interviews, and maintain accurate, transparent processes in our applicant tracking system and GitLab repositories. You&#39;ll act as a brand ambassador who embodies our values in every interaction, ensuring candidates receive timely, thoughtful communication and a consistent, high quality experience across a high volume of roles. You’ll focus on building strong relationships with hiring teams, improving and standardizing coordination workflows, and supporting GitLab&#39;s goal of hiring a qualified, diverse, and motivated team in our all-remote, global environment.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You’ll Do&lt;/strong&gt;&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Collaborate with Recruiters, hiring teams, and Recruiting leadership to understand and execute the hiring plan for each job requisition.&lt;/li&gt;\n&lt;li&gt;Coordinate with Recruiters to maintain accurate, up-to-date hiring process information in the applicant tracking system and GitLab repositories.&lt;/li&gt;\n&lt;li&gt;Manage candidate scheduling and act as the Recruiting Coordinator to organize interviews and keep hiring processes running smoothly.&lt;/li&gt;\n&lt;li&gt;Ensure candidates receive timely, thoughtful, and engaging communication at each stage of the hiring process.&lt;/li&gt;\n&lt;li&gt;Help manage candidate traffic for all roles, monitoring pipelines and flagging issues or bottlenecks to the recruiting team.&lt;/li&gt;\n&lt;li&gt;Create and stage employment contracts for candidates receiving offers on behalf of hiring managers and Recruiters.&lt;/li&gt;\n&lt;li&gt;Partner with People Operations to create a seamless handoff for new team members joining GitLab.&lt;/li&gt;\n&lt;li&gt;Promote GitLab&#39;s values, culture, and all-remote approach in every interaction, acting as a brand ambassador for potential team members.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What You’ll Bring&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Exper",
+   "departments": [
+    {
+     "id": 4011065002,
+     "name": "Talent Acquisition",
+     "child_ids": [],
+     "parent_id": 4111246002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040900002,
+     "name": "Australia",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019590002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8948050002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6586140002,
+   "location": {
+    "name": "Remote Ireland; Remote, Poland; Remote, United Kingdom"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8948050002,
+   "updated_at": "2026-11-30T07:47:26-05:00",
+   "requisition_id": "7445",
+   "title": "Candidate Experience Specialist, Contractor (EMEA)",
+   "company_name": "GitLab",
+   "first_published": "2026-11-19T12:09:39-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h4&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;As a Candidate Experience Specialist, you&#39;ll shape how candidates experience GitLab from first touch through offer and handoff to our People Operations team. You&#39;ll be a key partner to Recruiters, hiring managers, and recruiting leadership, helping them execute hiring plans, coordinate interviews, and maintain accurate, transparent processes in our applicant tracking system and GitLab repositories. You&#39;ll act as a brand ambassador who embodies our values in every interaction, ensuring candidates receive timely, thoughtful communication and a consistent, high quality experience across a high volume of roles. You’ll focus on building strong relationships with hiring teams, improving and standardizing coordination workflows, and supporting GitLab&#39;s goal of hiring a qualified, diverse, and motivated team in our all-remote, global environment.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You’ll Do&lt;/strong&gt;&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Collaborate with Recruiters, hiring teams, and Recruiting leadership to understand and execute the hiring plan for each job requisition.&lt;/li&gt;\n&lt;li&gt;Coordinate with Recruiters to maintain accurate, up-to-date hiring process information in the applicant tracking system and GitLab repositories.&lt;/li&gt;\n&lt;li&gt;Manage candidate scheduling and act as the Recruiting Coordinator to organize interviews and keep hiring processes running smoothly.&lt;/li&gt;\n&lt;li&gt;Ensure candidates receive timely, thoughtful, and engaging communication at each stage of the hiring process.&lt;/li&gt;\n&lt;li&gt;Help manage candidate traffic for all roles, monitoring pipelines and flagging issues or bottlenecks to the recruiting team.&lt;/li&gt;\n&lt;li&gt;Create and stage employment contracts for candidates receiving offers on behalf of hiring managers and Recruiters.&lt;/li&gt;\n&lt;li&gt;Partner with People Operations to create a seamless handoff for new team members joining GitLab.&lt;/li&gt;\n&lt;li&gt;Promote GitLab&#39;s values, culture, and all-remote approach in every interaction, acting as a brand ambassador for potential team members.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What You’ll Bring&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience supporting end to end hiring processes in partnership with recruiters and hi",
+   "departments": [
+    {
+     "id": 4011065002,
+     "name": "Talent Acquisition",
+     "child_ids": [],
+     "parent_id": 4111246002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040908002,
+     "name": "United Kingdom",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019553002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8943636002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6583935002,
+   "location": {
+    "name": "Bangalore, India"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8943636002,
+   "updated_at": "2026-11-19T23:43:30-05:00",
+   "requisition_id": "7432",
+   "title": "Candidate Experience Specialist, Team Lead (APJ)",
+   "company_name": "GitLab",
+   "first_published": "2026-11-16T19:18:24-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;An overview of this role&lt;/h2&gt;\n&lt;p&gt;As the Candidate Experience Team Lead for [Region], you&#39;ll own how candidates experience GitLab across your region by raising the capability of the specialists around you. You&#39;ll set the quality bar, balance workloads, onboard and develop specialists, and serve as the first escalation point when a process breaks down or a candidate situation needs judgment. You&#39;ll stay hands-on with interview coordination, background checks, and offers, while spending most of your time making the regional function run well. You&#39;ll use candidate experience data to surface patterns and risks to the Director, Talent Acquisition and Enablement, and partner with leads in other regions to maintain one global process. At GitLab, our mission is simple: to enable everyone to contribute to and co-create the software that powers our world.&lt;/p&gt;\n&lt;h2&gt;What you’ll do&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li value=&quot;1&quot;&gt;Lead Candidate Experience Specialists in [Region], setting and modeling standards for interview coordination, candidate communication, contract and offer accuracy, and data hygiene in the applicant tracking system.&lt;/li&gt;\n&lt;li value=&quot;2&quot;&gt;Balance coordination work across the regional team, monitor capacity against hiring volume, and flag resourcing gaps to the Director, Talent Acquisition and Enablement before they affect candidates.&lt;/li&gt;\n&lt;li value=&quot;3&quot;&gt;Resolve escalated scheduling conflicts, candidate issues, and process gaps, bringing clear recommendations to leadership when further support is needed.&lt;/li&gt;\n&lt;li value=&quot;4&quot;&gt;Own onboarding, ramp, and ongoing development for new specialists through documentation, shadowing, and direct feedback on work quality.&lt;/li&gt;\n&lt;li value=&quot;5&quot;&gt;Coordinate interviews, prepare offers and employment contracts, manage background and reference checks, and partner with People Operations on the handoff to onboarding.&lt;/li&gt;\n&lt;li value=&quot;6&quot;&gt;Build and maintain reporting on candidate satisfaction, specialist response times, scheduling turnaround, and data accuracy to identify patterns, bottlenecks, and risks.&lt;/li&gt;\n&lt;li value=&quot;7&quot;&gt;Partner with leads in other regions to maintain one global coordination process, contribute regional evidence to process and tooling improvements, impl",
+   "departments": [
+    {
+     "id": 4011065002,
+     "name": "Talent Acquisition",
+     "child_ids": [],
+     "parent_id": 4111246002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4112140002,
+     "name": "India",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019590002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8921443002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6574855002,
+   "location": {
+    "name": "Remote, France; Remote, Netherlands"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "Account Executive",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8921443002,
+   "updated_at": "2026-11-17T15:24:46-05:00",
+   "requisition_id": "7315",
+   "title": "Commercial Account Executive, Belux",
+   "company_name": "GitLab",
+   "first_published": "2026-11-05T09:52:41-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;Commercial Account Executive, Mid-Market, Belgium &amp;amp; Luxembourg&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Remote | Hiring in the Netherlands or France&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. More than 50 million registered users, and more than half of the Fortune 100, trust us to ship better, more secure software faster. We’re all-remote, with a public handbook, a high-performance culture and a values-led way of working. This is a place where careers accelerate, and where you’ll work with sharp people who care about customers and getting things done.&lt;/p&gt;\n&lt;h3&gt;An overview of this role&lt;/h3&gt;\n&lt;p&gt;Belgium and Luxembourg are a great market for GitLab: a dense mix of fast-growing, engineering-led mid-sized companies, all modernizing how they plan, build, secure and ship software. As Mid-Market AE, you’ll own the territory end to end, from first conversation to close to long-term adoption.&lt;/p&gt;\n&lt;p&gt;You’ll work alongside Sales Development, Solutions Architects, Customer Success, Renewals and Partners. Together you’ll use value-based selling (MEDDPICC and Command of the Message) to build pipeline, forecast accurately and grow GitLab’s footprint.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location and language&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Covers Belgium and Luxembourg, but &lt;strong&gt;you must be based in the Netherlands or France.&lt;/strong&gt; We can’t hire for this role in Belgium itself.&lt;/li&gt;\n&lt;li&gt;Fluent &lt;strong&gt;Dutch and English, or French and English.&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Regular travel within the territory to meet customers and attend events.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;What you’ll do&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Own the Mid-Market book of business in Belgium and Luxembourg, new and expansion, as the CEO of your territory.&lt;/li&gt;\n&lt;li&gt;Build pipeline through consistent prospecting and run disciplined, well-documented sales cycles.&lt;/li&gt;\n&lt;li&gt;Show customers the value of GitLab’s AI-powered DevSecOps platform to both business and technical teams.&lt;/li&gt;\n&lt;li&gt;Partner with Sales Development, Solutions Architects, Customer Success, Renewals and our Partner ecosystem to win and grow accounts.&lt;/li&gt;\n&lt;li&gt;Drive adoption, prevent churn and forecast accurately against your quota.&lt;/li&gt;\n&lt;li&gt;Host and a",
+   "departments": [
+    {
+     "id": 4096748002,
+     "name": "EMEA - Commercial",
+     "child_ids": [],
+     "parent_id": 4096735002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040907002,
+     "name": "Netherlands",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019553002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8891673002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6561248002,
+   "location": {
+    "name": "Remote, Canada"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "Account Executive",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8891673002,
+   "updated_at": "2026-11-06T15:25:07-05:00",
+   "requisition_id": "7228",
+   "title": "Commercial Account Executive - Mid-Market, Canada",
+   "company_name": "GitLab",
+   "first_published": "2026-10-30T13:20:25-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;As a Commercial Account Executive, Mid-Market, you’ll be the primary point of contact for prospective and existing customers in our mid-market segment, helping organizations modernize how they plan, build, secure, and ship software with GitLab’s AI-powered DevSecOps platform. You’ll own a broad book of business in your territory and serve as a strategic, trusted advisor to your accounts as you prospect, run complex sales cycles, and guide customers on their journey with GitLab to achieve clear business outcomes while supporting adoption and reducing churn. You’ll collaborate closely with Sales Development, Solutions Consultant, Renewals, Partners, and Sales leadership, using value-based selling and structured sales methodologies (such as MEDDPICC) to build a healthy pipeline, run accurate forecasts, and support revenue goals across a wide range of deal sizes.&lt;/p&gt;\n&lt;p&gt;Must be located in Canada.&amp;nbsp;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Own and manage a broad Commercial book of business as the primary point of contact in your territory, focusing only on expansion opportunities.&lt;/li&gt;\n&lt;li&gt;Focus on customer accounts with with low to modest current investments in Gitlab in an effort to grow and expand our partnership&lt;/li&gt;\n&lt;li&gt;Articulate the value of GitLab’s AI-powered DevSecOps platform to Commercial prospects and customers, tailoring messaging to their business and technical needs.&lt;/li&gt;\n&lt;li&gt;Build and maintain a healthy pipeline through consistent prospecting, qualification, and advancement of opportunities, using structured methodologies (such as MEDDPICC and Command of the Message) to support your pipeline and revenue goals.&lt;/li&gt;\n&lt;li&gt;Document buying criteria, decision processes, next steps, and key stakeholders to run disciplined, well-orchestrated sales cycles.&lt;/li&gt;\n&lt;li&gt;Collaborate with sales development, customer success, renewals, marketing, technical teams, and partners to deliver a cohesive pre- and post-sales experience, co-sell and close opportunities, and expand GitLab’s footprint while delivering added value for customers.&lt;/li&gt;\n&lt;li&gt;Support customer adoption of GitLab solutions, proactively work to reduce churn and contraction, and participate in quarterly forecasting and territory planning.&lt;/li&gt;\n&lt;li&gt;Contribut",
+   "departments": [
+    {
+     "id": 4096745002,
+     "name": "AMER - Commercial",
+     "child_ids": [],
+     "parent_id": 4096733002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040901002,
+     "name": "Canada",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8891752002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6561284002,
+   "location": {
+    "name": "Remote, United States"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "Account Executive",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8891752002,
+   "updated_at": "2026-11-24T12:15:32-05:00",
+   "requisition_id": "7231",
+   "title": "Commercial Account Executive - Mid-Market, East",
+   "company_name": "GitLab",
+   "first_published": "2026-11-24T12:15:32-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;div&gt;\n&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As a Commercial Account Executive, Mid-Market, you’ll be the primary point of contact for prospective and existing customers in our mid-market segment, helping organizations modernize how they plan, build, secure, and ship software with GitLab’s AI-powered DevSecOps platform. You’ll own a broad book of business in your territory and serve as a strategic, trusted advisor to your accounts as you prospect, run complex sales cycles, and guide customers on their journey with GitLab to achieve clear business outcomes while supporting adoption and reducing churn. You’ll collaborate closely with Sales Development, Solutions Consultant, Renewals, Partners, and Sales leadership, using value-based selling and structured sales methodologies (such as MEDDPICC and Command of the Message) to build a healthy pipeline, run accurate forecasts, and support revenue goals across a wide range of deal sizes.&lt;/p&gt;\n&lt;p&gt;Must be located in East or Central timezones in the US.&amp;nbsp;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Own and manage a broad Mid-Market book of business as the primary point of contact in your territory, focusing on new and expansion opportunities.&lt;/li&gt;\n&lt;li&gt;Focus on customer accounts with 250 to 1,999 employees, managing the spectrum of project sizes and complexity within the mid-market segment.&lt;/li&gt;\n&lt;li&gt;Articulate the value of GitLab’s AI-powered DevSecOps platform to Mid-Market prospects and customers, tailoring messaging to their business and technical needs.&lt;/li&gt;\n&lt;li&gt;Build and maintain a healthy pipeline through consistent prospecting, qualification, and advancement of opportunities, using structured methodologies (such as MEDDPICC and Command of the Message) to support your pipeline and revenue goals.&lt;/li&gt;\n&lt;li&gt;Document buying criteria, decision processes, next steps, and key stakeholders to run disciplined, well-orchestrated sales cycles.&lt;/li&gt;\n&lt;li&gt;Collaborate with sales development, customer success, renewals, marketing, technical teams, and partners to deliver a cohesive pre- and post-sales experience, co-sell and close opportunities, and expand GitLab’s footprint while delivering added value for customers.&lt;/li&gt;\n&lt;li&gt;Support customer adoption of GitLa",
+   "departments": [
+    {
+     "id": 4096745002,
+     "name": "AMER - Commercial",
+     "child_ids": [],
+     "parent_id": 4096733002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040904002,
+     "name": "United States of America",
+     "location": null,
+     "child_ids": [
+      4040902002
+     ],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8962373002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6592267002,
+   "location": {
+    "name": "Remote, United States"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "Account Executive",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8962373002,
+   "updated_at": "2026-12-03T16:09:07-05:00",
+   "requisition_id": "7490",
+   "title": "Commercial Account Executive, Named - East",
+   "company_name": "GitLab",
+   "first_published": "2026-12-03T16:09:07-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h4&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;Commercial Named Account Executives are the primary point of contact between prospective and existing customers of GitLab within the top end of the mid-market, which currently works with companies that employ between 2,500 to 4,000 employees. These GitLab team members manage the spectrum of project sizes, ranging from small fast growing teams in smaller agile organizations to complex enterprise projects advising on the journey with GitLab to achieve specific business outcomes.&lt;/p&gt;\n&lt;p&gt;Commercial Named AEs work closely in tandem with the business development team and sales management to manage a broad book of business spread over a large opportunity value range and focus on exceeding client expectations.&lt;/p&gt;\n&lt;p&gt;This person must be located in Central or Eastern Timezones.&amp;nbsp;&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;What you&#39;ll do&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Meet or exceed quota while fostering strong customer relationships&lt;/li&gt;\n&lt;li&gt;Articulate the value of GitLab to our &lt;a href=&quot;https://handbook.gitlab.com/handbook/sales/#market-segmentation&quot;&gt;Commercial&lt;/a&gt; prospects and customers in the US Eastern region&lt;/li&gt;\n&lt;li&gt;Take ownership of and act as the CEO for the book of business in your territory:&lt;/li&gt;\n&lt;ul&gt;\n&lt;li&gt;Document the buying criteria &amp;amp; process, next steps &amp;amp; owners&lt;/li&gt;\n&lt;li&gt;Build a strong pipeline through a healthy cadence of prospecting activity&lt;/li&gt;\n&lt;li&gt;Prospect and close new business to expand your territory&lt;/li&gt;\n&lt;li&gt;Ensure adoption of our solutions and do your best to avoid churn and contraction&lt;/li&gt;\n&lt;li&gt;Work and collaborate with our Partner ecosystem to drive new business and value for our customers&lt;/li&gt;\n&lt;li&gt;Create an accurate forecast for each quarter against your plan/budget&lt;/li&gt;\n&lt;li&gt;Drive attendance to our events, which you will be part of to further network with current and prospective customers&lt;/li&gt;\n&lt;/ul&gt;\n&lt;li&gt;Contribute to root cause analyses on wins/losses.&lt;/li&gt;\n&lt;ul&gt;\n&lt;li&gt;Communicate lessons learned to the team, including account managers, the marketing team, and the technical team.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;li&gt;Contribute to documenting improvements in our",
+   "departments": [
+    {
+     "id": 4096745002,
+     "name": "AMER - Commercial",
+     "child_ids": [],
+     "parent_id": 4096733002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040904002,
+     "name": "United States of America",
+     "location": null,
+     "child_ids": [
+      4040902002
+     ],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8592555002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6431957002,
+   "location": {
+    "name": "Remote, United States"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "Account Executive",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8592555002,
+   "updated_at": "2026-11-06T15:25:07-05:00",
+   "requisition_id": "6484",
+   "title": "Commercial Account Executive, Named - West",
+   "company_name": "GitLab",
+   "first_published": "2026-08-03T13:02:31-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h4&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;Commercial Named Account Executives are the primary point of contact between prospective and existing customers of GitLab within the top end of the mid-market, which currently works with companies that employ between 2,500 to 4,000 employees. These GitLab team members manage the spectrum of project sizes, ranging from small fast growing teams in smaller agile organizations to complex enterprise projects advising on the journey with GitLab to achieve specific business outcomes.&lt;/p&gt;\n&lt;p&gt;Commercial Named AEs work closely in tandem with the business development team and sales management to manage a broad book of business spread over a large opportunity value range and focus on exceeding client expectations.&lt;/p&gt;\n&lt;p&gt;This person must be located in Central, Mountain, or Pacific Timezones.&amp;nbsp;&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;What you&#39;ll do&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Meet or exceed quota while fostering strong customer relationships&lt;/li&gt;\n&lt;li&gt;Articulate the value of GitLab to our &lt;a href=&quot;https://handbook.gitlab.com/handbook/sales/#market-segmentation&quot;&gt;Commercial&lt;/a&gt; prospects and customers in the US Western region&lt;/li&gt;\n&lt;li&gt;Take ownership of and act as the CEO for the book of business in your territory:&lt;/li&gt;\n&lt;ul&gt;\n&lt;li&gt;Document the buying criteria &amp;amp; process, next steps &amp;amp; owners&lt;/li&gt;\n&lt;li&gt;Build a strong pipeline through a healthy cadence of prospecting activity&lt;/li&gt;\n&lt;li&gt;Prospect and close new business to expand your territory&lt;/li&gt;\n&lt;li&gt;Ensure adoption of our solutions and do your best to avoid churn and contraction&lt;/li&gt;\n&lt;li&gt;Work and collaborate with our Partner ecosystem to drive new business and value for our customers&lt;/li&gt;\n&lt;li&gt;Create an accurate forecast for each quarter against your plan/budget&lt;/li&gt;\n&lt;li&gt;Drive attendance to our events, which you will be part of to further network with current and prospective customers&lt;/li&gt;\n&lt;/ul&gt;\n&lt;li&gt;Contribute to root cause analyses on wins/losses.&lt;/li&gt;\n&lt;ul&gt;\n&lt;li&gt;Communicate lessons learned to the team, including account managers, the marketing team, and the technical team.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;li&gt;Contribute to documenting improvem",
+   "departments": [
+    {
+     "id": 4096745002,
+     "name": "AMER - Commercial",
+     "child_ids": [],
+     "parent_id": 4096733002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040904002,
+     "name": "United States of America",
+     "location": null,
+     "child_ids": [
+      4040902002
+     ],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8887241002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6559339002,
+   "location": {
+    "name": "Remote, South Korea"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "Account Executive",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8887241002,
+   "updated_at": "2026-11-06T15:25:07-05:00",
+   "requisition_id": "7216",
+   "title": "Commercial Account Executive - South Korea",
+   "company_name": "GitLab",
+   "first_published": "2026-10-16T03:13:37-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As a Commercial Account Executive in our South Korea team, you&#39;ll drive GitLab&#39;s growth by helping Commercial organizations adopt, implement, and expand our AI-powered DevSecOps platform. You&#39;ll also elevate your impact through team leadership and mentoring. You&#39;ll primarily focus on commercial accounts across South Korea, guiding customers through their digital and DevSecOps journeys and driving pipeline generation that translates into measurable new ARR and long-term expansion. In this role, you&#39;ll act as a key connector between customer stakeholders and GitLab&#39;s field organization so GitLab is seen as a trusted, long-term partner across the full sales cycle. You&#39;ll also mentor and coach fellow team members, sharing knowledge and learnings to elevate team performance. In your first year at this level, you&#39;ll deepen executive-level customer relationships, continue building a healthy book of business, and demonstrate consistent top-tier performance while supporting the growth of your peers.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you&#39;ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Own and grow a book of commercial accounts in your primary territory across South Korea, focusing on organizations that can benefit from GitLab&#39;s AI-powered DevSecOps platform.&lt;/li&gt;\n&lt;li&gt;Drive the full sales cycle with commercial customers by generating and qualifying pipeline through outbound prospecting, then leading discovery, negotiation, and close to create new ARR.&lt;/li&gt;\n&lt;li&gt;Work with your key customers to drive adoption and consumption in new products.&lt;/li&gt;\n&lt;li&gt;Meet or exceed quota by building strong, long-term customer relationships and acting as the primary point of contact for all commercial opportunities in your territory.&lt;/li&gt;\n&lt;li&gt;Articulate the value of GitLab to Commercial prospects and customers, clearly connecting our platform to their business outcomes, productivity goals, and security needs.&lt;/li&gt;\n&lt;li&gt;Manage your territory by documenting buying criteria and processes, defining next steps and owners, and keeping opportunity information accurate and up to date. Create clear quarterly forecasts against your plan through regular pipeline and deal reviews.&lt;/li&gt;\n&lt;li&gt;Collaborate closely with partner",
+   "departments": [
+    {
+     "id": 4096751002,
+     "name": "APAC - Commercial",
+     "child_ids": [],
+     "parent_id": 4096736002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4042579002,
+     "name": "Korea, Republic of",
+     "location": "South Korea",
+     "child_ids": [],
+     "parent_id": 4019590002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8872259002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6552586002,
+   "location": {
+    "name": "Remote, United States"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8872259002,
+   "updated_at": "2026-11-13T11:00:07-05:00",
+   "requisition_id": "7151",
+   "title": "Corporate Development Director",
+   "company_name": "GitLab",
+   "first_published": "2026-10-20T14:21:59-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2 id=&quot;an-overview-of-this-role&quot; data-lfile-container=&quot;21ea07e5-ded4-47e8-ad92-4ca7b7d6be35&quot; data-pm-slice=&quot;1 1 []&quot;&gt;An overview of this role&lt;/h2&gt;\n&lt;p&gt;As the Corporate Development Director, you&#39;ll help influence how GitLab invests to win: what we build, what we buy, where we partner, and what we should not pursue. This role sits within the Corporate Development &amp;amp; Strategic Partnerships team, reporting to the VP, Corporate Development &amp;amp; Strategic Partnerships.&lt;/p&gt;\n&lt;p&gt;This role straddles strategy and M&amp;amp;A engagements. You&#39;ll lead research that frames GitLab&#39;s options: mapping the markets in and around our AI-powered DevSecOps platform, testing where we have a right to win, and turning that into clear recommendations for the executive team. When the answer is to acquire, you&#39;ll drive the deal process end to end, from outreach through close and integration.&lt;/p&gt;\n&lt;p&gt;Success here is not measured by deal count. It looks like sharper strategic choices: a well-reasoned point of view on our priority markets, investment theses that product and executive leaders rely on, acquisitions that speed up the roadmap when buying is the right answer, and an educated no when it isn&#39;t. You&#39;ll own the wider market perspective rather than individual product categories, and work with the team&#39;s Analyst on the research behind it.&lt;/p&gt;\n&lt;h2 id=&quot;what-youll-do&quot;&gt;What you&#39;ll do&lt;/h2&gt;\n&lt;h3 id=&quot;strategy-and-research&quot;&gt;Strategy and research&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Own the wider market view.&lt;/strong&gt; Research the broader market GitLab competes in, beyond specific product categories: competitive dynamics, AI-native entrants, technology shifts and where value is moving. Collaborate with the team&#39;s Analyst on the research and turn the findings into a clear point of view on where GitLab should play.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Build an investment thesis for each focus area.&lt;/strong&gt; Work with Product and Engineering leaders to define the problems worth solving, the capabilities GitLab needs, and what it would cost in time and money to get there on our own.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Own the competitive and landscape view.&lt;/strong&gt; Maintain market maps and a current read on GitLab&#39;s competitors: t",
+   "departments": [
+    {
+     "id": 4111248002,
+     "name": "Corporate Affairs",
+     "child_ids": [],
+     "parent_id": 4043188002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040904002,
+     "name": "United States of America",
+     "location": null,
+     "child_ids": [
+      4040902002
+     ],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8920912002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6574600002,
+   "location": {
+    "name": "Remote, United States"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8920912002,
+   "updated_at": "2026-11-06T15:25:07-05:00",
+   "requisition_id": "7312",
+   "title": "Customer Experience Enablement Lead",
+   "company_name": "GitLab",
+   "first_published": "2026-10-30T16:04:41-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h4&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;GitLab’s Enablement &amp;amp; AI organization helps revenue teams build the knowledge, skills, tools, and confidence they need to sell GitLab effectively and deliver better customer outcomes. The team partners across Sales, Customer Success, Solutions Architecture, Partnerships, Product, Marketing, and Operations to turn business priorities—including product launches, new GTM motions, and AI adoption—into scalable programs, practical content, training, onboarding, and accreditations. It’s a high-impact, cross-functional team focused on improving field productivity, strengthening customer-facing capabilities, and measuring enablement’s contribution to business growth.&lt;/p&gt;\n&lt;p&gt;This role supports GitLabs Customer Experience team and reports to the Vice President, Enablement &amp;amp; AI.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You&#39;ll Do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Program manage and lead the build and execution of enablement programs to ensure internal customer success &amp;amp; professional services teams are equipped with content, resources, tools and training to effectively differentiate and sell the GitLab solution.&lt;/li&gt;\n&lt;li&gt;Partner with field leadership and leverage CX resources across the globe to identify needs, collaborate on plans, and tailor/deliver content, customized to the nuances of the specific teams/markets.&lt;/li&gt;\n&lt;li&gt;Scope and build new enablement content, including programs focused on product knowledge, skill development, onboarding, leadership development, and many other areas, specifically for the CX organization.&lt;/li&gt;\n&lt;li&gt;Collaborate with the enablement content and enablement office, along with other SMEs to identify and develop core sales training and enablement curriculum, customized for CX, for various internal teams.&lt;/li&gt;\n&lt;li&gt;Ensure alignment of enablement activities with key internal and external events, such as new product releases, campaigns, and essential industry trade shows.&lt;/li&gt;\n&lt;li&gt;Leverage Salesforce, Cornerstone, Gong, and other tools to deliver training and educate the field on how to use specific tools in the region.&lt;/li&gt;\n&lt;li&gt;Develop CX training job aids, supporting materials, and assessments to enhance field effectiveness across the CX organization.&lt;",
+   "departments": [
+    {
+     "id": 4114891002,
+     "name": "Enablement",
+     "child_ids": [],
+     "parent_id": 4011049002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040904002,
+     "name": "United States of America",
+     "location": null,
+     "child_ids": [
+      4040902002
+     ],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6554857002,
+   "location": {
+    "name": "Remote, United States"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8877426002,
+   "updated_at": "2026-11-16T18:42:19-05:00",
+   "requisition_id": "7173",
+   "title": "Customer Success Architect",
+   "company_name": "GitLab",
+   "first_published": "2026-10-16T15:58:24-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;An overview of this role&lt;/h2&gt;\n&lt;p&gt;As a Customer Success Architect, you’ll be a strategic advisor to some of GitLab’s most important customers, helping them connect our DevSecOps platform to their business goals and realize meaningful, long-term outcomes. You’ll partner closely with customers after the sale to turn pre-sales command plans into concrete success plans, guide them along the customer journey, and drive hands-on enablement, adoption, utilization, and maturity. Reporting into a Senior Manager within our North America Customer Success organization, you’ll own a book of customers, act as their primary GitLab liaison for questions and escalations, and coordinate with Product Management, Engineering, Sales, Professional Services, and Support so customers can navigate complex technical and organizational challenges with confidence.&lt;/p&gt;\n&lt;p&gt;You’ll use your understanding of Git, software development lifecycles, and continuous integration, continuous deployment, and DevSecOps practices to help customers adopt best practices and stay current with new GitLab capabilities. In your first year, success looks like building strong, consultative relationships with key stakeholders, increasing adoption of the GitLab platform, and strengthening retention, growth, and customer satisfaction across your portfolio.&lt;/p&gt;\n&lt;h2&gt;What you’ll do&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li value=&quot;1&quot;&gt;Partner with customers to translate pre-sales command plans and desired business outcomes into actionable objectives and clear success criteria.&lt;/li&gt;\n&lt;li value=&quot;2&quot;&gt;Guide customers on how to best use the GitLab platform, including common DevSecOps best practices, Git workflows, CI/CD, and adoption patterns.&lt;/li&gt;\n&lt;li value=&quot;3&quot;&gt;Own a book of customers and drive adoption, retention, expansion, and overall satisfaction through ongoing strategic and technical engagement.&lt;/li&gt;\n&lt;li value=&quot;4&quot;&gt;Build and maintain Customer Success Plans, define critical goals and key performance indicators, and track progress with customers over time.&lt;/li&gt;\n&lt;li value=&quot;5&quot;&gt;Act as the primary GitLab liaison for assigned accounts, coordinating responses to questions, issues, and escalations across Support, Product Management, Sales, and Professional Services.&lt;/li&gt;\n&lt;li value=&quot;6&quot;&gt;Provide han",
+   "departments": [
+    {
+     "id": 4114812002,
+     "name": "Customer Success Architecture",
+     "child_ids": [],
+     "parent_id": 4011043002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040904002,
+     "name": "United States of America",
+     "location": null,
+     "child_ids": [
+      4040902002
+     ],
+     "parent_id": 4019551002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8926449002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6576903002,
+   "location": {
+    "name": "Remote, Australia"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "Overlay Quota Rep (OQR)",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8926449002,
+   "updated_at": "2026-11-16T01:33:02-05:00",
+   "requisition_id": "7351",
+   "title": "Customer Success Architect, Australia",
+   "company_name": "GitLab",
+   "first_published": "2026-11-16T01:33:02-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As a Customer Success Architect, you&#39;ll serve as a strategic technical advisor to some of GitLab&#39;s most important enterprise customers across the APJ region. In this role, you&#39;ll help customers connect GitLab&#39;s intelligent DevSecOps platform to their business goals and achieve meaningful, long-term outcomes. You&#39;ll work closely with customers after the sale to turn pre-sales command plans into clear success plans, guide them through their customer journey, and support adoption, utilization, and technical maturity.&lt;/p&gt;\n&lt;p&gt;Reporting into the APJ Customer Success organization, you&#39;ll own a portfolio of enterprise customers, act as their primary GitLab liaison for questions and escalations, and coordinate with teams across Product Management, Engineering, Sales, Professional Services, and Support. You&#39;ll bring technical depth in CI/CD, cloud platforms, and DevSecOps practices to help customers apply best practices, configure GitLab for their environments, and stay current with platform capabilities. In your first year, success will look like building strong relationships with key stakeholders, increasing platform adoption and technical maturity, and supporting retention, growth, and customer satisfaction across your portfolio.&lt;/p&gt;\n&lt;p&gt;Some examples of our projects:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Turning pre-sales command plans into measurable customer success plans that align technical adoption with business outcomes&lt;/li&gt;\n&lt;li&gt;Guiding enterprise customers on GitLab best practices across CI/CD, DevSecOps, cloud architecture, and platform consolidation&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Partner with enterprise customers to translate pre-sales command plans and desired business outcomes into actionable goals, clear success criteria, and measurable key performance indicators tracked over time.&lt;/li&gt;\n&lt;li&gt;Build and maintain Customer Success Plans for assigned accounts, defining critical goals, adoption milestones, and remediation actions that are reviewed regularly with customer stakeholders.&lt;/li&gt;\n&lt;li&gt;Guide customers on GitLab platform best practices, including Git workflows, branching strategies, CI/CD pipeline design, DevSecOps adoption patterns, an",
+   "departments": [
+    {
+     "id": 4016437002,
+     "name": "Customer Success",
+     "child_ids": [],
+     "parent_id": 4011043002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4040900002,
+     "name": "Australia",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4019590002
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  }
+ ],
+ "meta": {
+  "total": 229
+ }
+}

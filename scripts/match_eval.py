@@ -26,7 +26,7 @@ from career_agent.config import Settings
 from career_agent.domain.profile import load_profile
 from career_agent.domain.registry import load_registry
 from career_agent.matching.match import MatchService
-from career_agent.matching.prefilter import Gate, prefilter
+from career_agent.matching.prefilter import Gate, prefilter, worth_matching
 from career_agent.persistence.memory import InMemoryStore
 from career_agent.workflows.discovery import DiscoveryService
 
@@ -103,7 +103,9 @@ def main() -> int:
 
     dupes = sum(1 for j, _ in gates if j.duplicate_of)
     candidates = [j for j, g in gates if g.gate is Gate.PASS and not j.duplicate_of]
-    candidates += [j for j, g in gates if g.gate is Gate.REVIEW and not j.duplicate_of]
+    candidates += [j for j, g in gates if g.gate is Gate.REVIEW and not j.duplicate_of and worth_matching(g, profile)]
+    held = sum(1 for j, g in gates if g.gate is Gate.REVIEW and not worth_matching(g, profile))
+    print(f"review held for owner (location/work authorization, no model call): {held}")
     print(f"possible duplicates not scored: {dupes}")
     candidates = candidates[: args.max_llm]
     gw = LLMGateway(VertexGeminiBackend(project=project), store)

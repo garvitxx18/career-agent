@@ -174,3 +174,24 @@ def _max_inr_lpa(text: str) -> float | None:
     for m in _INR.finditer(text):
         values.append(float(m.group(2) or m.group(1)))
     return max(values) if values else None
+
+
+# Review reasons the model can help with (fit judgement), vs. ones only the owner can resolve.
+MODEL_RESOLVABLE_REVIEW = ("senior_title_no_stated_years", "requires_", "official_url_unverified")
+OWNER_ONLY_REVIEW = ("remote_region_restricted", "location_outside_preferences", "work_authorization_mentioned")
+
+
+def worth_matching(result: PrefilterResult, profile: CandidateProfile) -> bool:
+    """Spend model tokens only where the answer can change a decision.
+
+    PASS -> yes. REVIEW -> only if every reason is a fit question; location / work-authorization
+    reviews wait for the owner (or for profile.work_authorization to be filled in).
+    """
+    if result.gate is Gate.PASS:
+        return True
+    if result.gate is Gate.SKIP:
+        return False
+    owner_only = [r for r in result.reasons if r.startswith(OWNER_ONLY_REVIEW)]
+    if owner_only and not profile.work_authorization.by_country:
+        return False
+    return all(r.startswith(MODEL_RESOLVABLE_REVIEW + OWNER_ONLY_REVIEW) for r in result.reasons)

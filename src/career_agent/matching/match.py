@@ -25,7 +25,7 @@ from career_agent.matching.prefilter import Gate, PrefilterResult, prefilter
 from career_agent.persistence.base import DocumentStore
 
 MATCHES = "match_results"
-PROMPT_VERSION = "match-v1"
+PROMPT_VERSION = "match-v2"
 WEIGHTS = {"technical": 40, "experience": 25, "role_relevance": 20, "location": 10, "domain": 5}
 UNCITED_CAP = 50
 
@@ -66,7 +66,9 @@ INSTRUCTIONS = (
     "Assess how well the candidate fits the job using ONLY the candidate facts provided (cite their ids). "
     "Rate 0-100 for: technical (required skills/stack), experience (depth and level vs what is asked), "
     "role_relevance (kind of work), domain (industry/problem domain). "
-    "List the job's key requirements (max 15), mark must_have when the posting says required/must, and set "
+    "List the job's key verifiable requirements (max 15): technologies, years, domain knowledge, degrees, "
+    "location or work-authorization constraints. Do NOT list soft skills (communication, teamwork, ownership, "
+    "curiosity): they cannot be verified from facts. Mark must_have when the posting says required/must, and set "
     "status met/partially_met/not_met/unknown with supporting fact ids. Never invent facts, years, or skills; "
     "if the facts do not show something, the status is not_met or unknown. Be calibrated, not generous."
 )
