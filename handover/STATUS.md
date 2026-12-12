@@ -31,7 +31,7 @@
 
 | Done | Notes |
 |---|---|
-| GCP dev project `career-agent-dev-gp27` (owner) | Billing linked; Vertex AI and Budget APIs on; ₹1,000/month alert budget (credits excluded); ADC via `gcloud auth login --update-adc`. **Vertex cache disable: pending confirmation.** The trial-era account was closed, so the owner moved to a new paid account with ₹27,732 credit (expires 2027-03-14). |
+| GCP dev project `career-agent-dev-gp27` (owner) | Billing linked; Vertex AI and Budget APIs on; ₹1,000/month alert budget (credits excluded); ADC via `gcloud auth login --update-adc`. Vertex data caching **disabled** (confirmed 2026-12-13, operation done=true). The trial-era account was closed, so the owner moved to a new paid account with ₹27,732 credit (expires 2027-03-14). |
 | LLM gateway + live smoke test | 3 models available on the global endpoint; injection resisted; Flash-Lite ≈ $0.0002/call. See `docs/research/M03_GEMINI_SMOKE.md`. |
 | Candidate profile | `domain/profile.py`: versioned facts with ids, dates validated, full-time months computed (30), work authorization never defaulted. The real profile is in git-ignored `config/private/`; a fictional example is in `config/` and `tests/fixtures/`. |
 | Pre-filter | Title include/exclude, experience bounds (≥4 y review, >5 y skip), location/remote restrictions, work-authorization mentions, INR floor, excluded companies, unverified URLs. |

@@ -22,6 +22,7 @@ from career_agent.adapters.discovery.greenhouse import GreenhouseAdapter
 from career_agent.adapters.discovery.http import SafeFetcher
 from career_agent.adapters.discovery.lever import LeverAdapter
 from career_agent.agents.llm import USAGE, LLMError, LLMGateway, VertexGeminiBackend
+from career_agent.config import Settings
 from career_agent.domain.profile import load_profile
 from career_agent.domain.registry import load_registry
 from career_agent.matching.match import MatchService
@@ -38,9 +39,9 @@ def main() -> int:
     ap.add_argument("--model", default="gemini-3.5-flash-lite")
     ap.add_argument("--companies", nargs="*", help="limit to these company ids")
     args = ap.parse_args()
-    project = os.environ.get("CA_GCP_PROJECT")
+    project = os.environ.get("CA_GCP_PROJECT") or Settings().gcp_project  # env var, else .env
     if not project:
-        print("Set CA_GCP_PROJECT", file=sys.stderr)
+        print("Set CA_GCP_PROJECT in .env (e.g. CA_GCP_PROJECT=career-agent-dev-gp27)", file=sys.stderr)
         return 2
 
     profile = load_profile(ROOT / "config" / "private" / "candidate_profile.yaml")
