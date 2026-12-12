@@ -1,0 +1,42 @@
+[
+ {
+  "id": "0f1e2d3c-4b5a-6978-8a9b-0c1d2e3f4a5b",
+  "text": "Software Engineer - Payments",
+  "categories": {
+   "commitment": "Full-time",
+   "department": "Engineering",
+   "team": "Payments",
+   "location": "Bengaluru",
+   "allLocations": [
+    "Bengaluru",
+    "Remote - India"
+   ]
+  },
+  "workplaceType": "remote",
+  "hostedUrl": "https://jobs.lever.co/acmelever/0f1e2d3c-4b5a-6978-8a9b-0c1d2e3f4a5b",
+  "applyUrl": "https://jobs.lever.co/acmelever/0f1e2d3c-4b5a-6978-8a9b-0c1d2e3f4a5b/apply",
+  "createdAt": 1764000000000,
+  "descriptionPlain": "Payouts at scale with Java and Kafka.",
+  "lists": [
+   {
+    "text": "Requirements",
+    "content": "<li>2+ years Java</li><li>Kafka</li>"
+   }
+  ],
+  "additionalPlain": "Equal opportunity employer."
+ },
+ {
+  "id": "1a2b3c4d-5e6f-7081-92a3-b4c5d6e7f809",
+  "text": "Frontend Engineer",
+  "categories": {
+   "commitment": "Full-time",
+   "location": "Mumbai"
+  },
+  "workplaceType": "onsite",
+  "hostedUrl": "https://jobs.lever.co/acmelever/1a2b3c4d-5e6f-7081-92a3-b4c5d6e7f809",
+  "applyUrl": null,
+  "createdAt": 1764100000000,
+  "descriptionPlain": "React and TypeScript.",
+  "lists": []
+ }
+]

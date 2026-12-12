@@ -1,0 +1,34 @@
+{
+ "apiVersion": "1",
+ "jobs": [
+  {
+   "id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+   "title": "Backend Engineer (Remote, Global)",
+   "department": "Engineering",
+   "team": "Core",
+   "employmentType": "FullTime",
+   "location": "Remote",
+   "secondaryLocations": [
+    {
+     "location": "India"
+    }
+   ],
+   "publishedAt": "2026-12-05T00:00:00.000+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/acmeashby/aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+   "applyUrl": "https://jobs.ashbyhq.com/acmeashby/aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee/application",
+   "descriptionHtml": "<p>Go and Postgres.</p>",
+   "descriptionPlain": "Go and Postgres."
+  },
+  {
+   "id": "ffffffff-1111-2222-3333-444444444444",
+   "title": "Hidden Role",
+   "location": "Berlin",
+   "isListed": false,
+   "jobUrl": "https://jobs.ashbyhq.com/acmeashby/ffffffff-1111-2222-3333-444444444444",
+   "descriptionPlain": "x"
+  }
+ ]
+}

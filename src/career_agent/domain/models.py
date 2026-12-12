@@ -7,7 +7,7 @@ import json
 from datetime import UTC, date, datetime
 from typing import Annotated, Any
 
-from pydantic import AfterValidator, BaseModel, ConfigDict, Field, HttpUrl
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field
 
 from career_agent.domain.enums import (
     Actor,
@@ -66,30 +66,50 @@ class Company(Entity):
 # ---------- Jobs ----------
 
 
-class JobSource(Entity):
-    source_id: str
-    source_url: HttpUrl
-    fetched_at: UtcDatetime
-    source_kind: str  # greenhouse_api | lever_api | manual_import | email_alert ...
+class SourceRecord(Entity):
+    """Provenance: one place this canonical job was seen (charter §5)."""
+
+    source_key: str  # "greenhouse:stripe:1234567" | "manual:<url-hash>"
+    feed_key: str | None  # "greenhouse:stripe" for feeds; None for manual imports (never auto-closed)
+    kind: str  # greenhouse_api | lever_api | ashby_api | manual_import
+    posting_id: str
+    source_url: str
+    posting_url: str | None = None
+    first_seen_at: UtcDatetime
+    last_seen_at: UtcDatetime
 
 
 class Job(Entity):
+    """Canonical job: one per (company, requisition or ATS job group)."""
+
     job_id: str
     company_id: str
-    title: str
-    external_requisition_id: str | None = None
+    canonical_key: str  # "req:<id>" | "gh-internal:<id>" | "lever:<id>" | "ashby:<id>" | "manual:<hash>"
+    requisition_id: str | None = None
     requisition_verified: bool = False
-    location: str | None = None
-    remote_eligibility: str | None = None
+    title: str
+    locations: list[str] = Field(default_factory=list)
+    workplace: str = "UNKNOWN"
     employment_type: str | None = None
-    seniority: str | None = None
-    official_url: HttpUrl | None = None
-    description_hash: str
-    employer_posted_at: UtcDatetime | None = None
-    first_seen_at: UtcDatetime
+    department: str | None = None
+    official_url: str | None = None
+    apply_url: str | None = None
+    description_text: str = ""
+    content_hash: str
+    fingerprint: str  # provisional fingerprint for repost detection
+    revision: int = 1
+    description_changed_at: UtcDatetime | None = None
+    employer_posted_at: UtcDatetime | None = None  # as reported by the employer, may be absent
+    first_seen_at: UtcDatetime  # when *we* first saw it (distinct from employer_posted_at)
     last_seen_at: UtcDatetime
+    last_verified_at: UtcDatetime | None = None
     is_open: bool = True
-    sources: list[JobSource] = Field(default_factory=list)
+    closed_at: UtcDatetime | None = None
+    reopened_at: UtcDatetime | None = None
+    feed_misses: dict[str, int] = Field(default_factory=dict)
+    repost_of: str | None = None
+    sources: list[SourceRecord] = Field(default_factory=list)
+    needs_review: list[str] = Field(default_factory=list)
 
 
 # ---------- Candidate ----------
