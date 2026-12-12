@@ -27,6 +27,20 @@
 - ≥3 permitted feed adapter fixture suites: **met with synthetic fixtures**. Recorded suites follow your `make capture`.
 - Duplicate, closed and stale tests; manual import; source provenance: **met**.
 
+## M03: in progress (`feature/m03-gemini`)
+
+| Done | Notes |
+|---|---|
+| GCP dev project `career-agent-dev-gp27` (owner) | Billing linked; Vertex AI and Budget APIs on; ₹1,000/month alert budget (credits excluded); ADC via `gcloud auth login --update-adc`. **Vertex cache disable: pending confirmation.** The trial-era account was closed, so the owner moved to a new paid account with ₹27,732 credit (expires 2027-03-14). |
+| LLM gateway + live smoke test | 3 models available on the global endpoint; injection resisted; Flash-Lite ≈ $0.0002/call. See `docs/research/M03_GEMINI_SMOKE.md`. |
+| Candidate profile | `domain/profile.py`: versioned facts with ids, dates validated, full-time months computed (30), work authorization never defaulted. The real profile is in git-ignored `config/private/`; a fictional example is in `config/` and `tests/fixtures/`. |
+| Pre-filter | Title include/exclude, experience bounds (≥4 y review, >5 y skip), location/remote restrictions, work-authorization mentions, INR floor, excluded companies, unverified URLs. |
+| Match | The model gives per-category ratings with fact ids. The score is computed in code (40/25/20/10/5). Fake ids are dropped, uncited ratings clamped to 50, experience clamped to stated requirements. Must-have not met → REVIEW. Results cached by (job content, profile digest, prompt version, model). |
+| Eval script | `scripts/match_eval.py`: live discovery → pre-filter → Gemini match on the owner's Mac, capped by `--max-llm`. |
+
+Tests (2026-12-13, cloud workspace): **305 passed, 16 skipped**; ruff, mypy --strict clean. A bug found by a test and fixed: "4.5 years" was parsed as 4; the review threshold is now inclusive.
+Next: resume content model + deterministic PDF renderer + claim validator; golden job set from live runs.
+
 ## Owner decisions (2026-12-13)
 - M00 approved: company list accepted as proposed; ADRs 0001–0006 approved, including **Firestore** as the canonical DB.
 - **Deutsche Bank / DWS excluded** permanently (registry `excluded:`; a test enforces it).
