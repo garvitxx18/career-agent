@@ -1,4 +1,4 @@
-.PHONY: setup lint typecheck test test-firestore emulator api check
+.PHONY: setup lint typecheck test test-firestore emulator api check capture
 
 setup:            ## install pinned dev environment
 	uv sync --group dev
@@ -22,3 +22,6 @@ api:              ## local control plane, bound to localhost only
 	uv run uvicorn career_agent.api.app:create_app --factory --host 127.0.0.1 --port 8000
 
 check: lint typecheck test
+
+capture:          ## owner, on the Mac: record public listing fixtures (read-only GETs)
+	uv run python scripts/capture_fixtures.py

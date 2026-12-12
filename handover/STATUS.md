@@ -1,6 +1,31 @@
 # STATUS: Career Agent
 
-**Updated:** 2026-12-13 (Asia/Kolkata) · **Milestone:** M01 complete, awaiting your review · **Branches:** `feature/m00-feasibility` (M00), `feature/m01-foundation` (M01, based on M00) · **Remote:** `garvitxx18/career-agent` (private)
+**Updated:** 2026-12-13 (Asia/Kolkata) · **Milestone:** M02 complete (synthetic fixtures); real-feed fixtures pending your capture run · **Branches:** `main` (= M00+M01, approved 2026-12-13), `feature/m02-discovery` (M02) · **Remote:** `garvitxx18/career-agent` (private)
+
+## M02: discovery and canonicalization
+
+| Area | Delivered |
+|---|---|
+| Egress | `adapters/discovery/http.py` `SafeFetcher`: https only; allowlist of 4 documented listing-API hosts; every resolved IP must be public (blocks private, loopback, link-local/metadata, CGNAT); no redirects; 20 s timeout; 8 MiB cap; 1 req/s/host; errors map to the charter §6 taxonomy |
+| Adapters | Greenhouse (list + single; requisition-aware grouping; escaped-HTML to text, scripts dropped); Lever (paginated; workplaceType; lists); Ashby (unlisted filtered). Posting URLs are kept only when their host is the company's or the ATS's known host. |
+| Canonicalization | `workflows/discovery.py`. Canonical key = real employer requisition, else ATS job group, so one requisition posted in N cities becomes 1 job with N sources. Provenance per source. `first_seen_at` is kept separate from `employer_posted_at`. Content-hash revisions; reopen; repost flag via fingerprint. |
+| Closure safety | Closed only after **2 consecutive successful** runs without the job. Fetch errors never count. **Suspicious runs** (empty feed with ≥3 previously open, or <50% of ≥10) skip all closures. |
+| Manual import | Known ATS URLs and `?gh_jid=` on registry hosts are fetched from the official API. Restricted portals (GS: robots-disallowed) are recorded from **your metadata, with no fetch**. Unknown hosts or tenants go to `pending_companies` (Tier C). http, credentials in the URL and bad hosts are rejected. |
+| Policy | Every fetch is gated by the policy engine (kill switch plus `DOCUMENTED_PUBLIC_API` only). |
+| API | `GET /jobs`, `GET /jobs/{id}`, `POST /jobs/import`, `POST /discovery/run/{company_id}` |
+| Owner tool | `scripts/capture_fixtures.py` / `make capture`: records trimmed real feeds and probes the Razorpay, PhonePe and Postman tokens |
+| Design note | Job sources are embedded in the job document (`sources[]`) rather than a separate `job_sources` collection. This is one read per job on Firestore and stays well under the 1 MiB document limit. |
+
+### M02 test results (executed 2026-12-13, cloud workspace)
+- `uv run pytest -q` → **259 passed, 16 skipped**. The skips are 15 Firestore-emulator variants (run in CI) and 1 recorded-fixture test waiting for your capture.
+- Fixture suites: **3 synthetic** (Greenhouse, Lever, Ashby; schema-faithful with adversarial cases). **Recorded real-feed suites: 0 so far.** The workspace cannot reach the ATS APIs (DNS blocked); the capture script was dry-run and failed safely with `RETRYABLE_READ_ERROR`.
+- Mutation checks: closing after 1 miss is caught by 1 failing test; removing the suspicious-feed guard is caught by 2 failing tests.
+- ruff, ruff format and mypy --strict (35 files) are clean.
+- **Evidence classes:** all M02 results are synthetic or mocked. No live fetches.
+
+### Exit criteria vs charter §13 (M02)
+- ≥3 permitted feed adapter fixture suites: **met with synthetic fixtures**. Recorded suites follow your `make capture`.
+- Duplicate, closed and stale tests; manual import; source provenance: **met**.
 
 ## Owner decisions (2026-12-13)
 - M00 approved: company list accepted as proposed; ADRs 0001–0006 approved, including **Firestore** as the canonical DB.
@@ -87,15 +112,17 @@ None. M00 is research only. `python3 scripts/cost_model.py` was **executed** and
 
 ## Blockers
 - The cloud workspace can't reach ATS APIs or download the Firestore emulator. Fixtures and emulator tests run on your Mac or in CI.
-- No `main` branch exists yet. Creating or merging it needs your approval.
+- GitHub's default branch is still `feature/m00-feasibility`. Switch it to `main` in Settings → General → Default branch.
 
 ## Pending owner decisions
-1. Review M01. Approve creating `main` from the reviewed branches.
+1. Review M02 and approve merging `feature/m02-discovery` into `main`.
 2. GCP: confirm a personal billing account and the trial start date, and choose a project ID (`career-agent-dev`?). No provisioning before M07.
 3. Dedicated Gmail account: create it when we reach M04, not now.
 
 ## Next task
-**M02: discovery and canonicalization.** Greenhouse and Lever adapters, normalization, dedup, closed-job detection, SSRF guard, manual import. Needs recorded feed fixtures: a small script you run on your Mac (read-only public GETs) to capture them.
+1. **You:** run `make capture` on the Mac and share `tests/fixtures/recorded/capture_summary.json` (no secrets in it), then commit the recorded fixtures on `feature/m02-discovery`.
+2. **Me:** update the registry from the probe results (Razorpay, PhonePe, Postman tokens).
+3. **M03:** candidate profile from your resume (git-ignored), deterministic pre-filter, ADK match agent, truthful resume generation. This needs a Vertex AI decision: either local fakes only until M07, or your approval for a small dev project to call Gemini.
 
 ## Cost notes
 No GCP spend. No paid services used.
