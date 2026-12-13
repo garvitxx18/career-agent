@@ -1,5 +1,24 @@
 # STATUS: Career Agent
 
+**Updated:** 2026-12-13 (Asia/Kolkata) · **Milestone:** M04 built and tested with mocks; live Gmail step waiting on owner setup · **Branches:** `main` (M00–M03 merged), `feature/m04-auth-email` (M04) · **Remote:** `garvitxx18/career-agent` (private)
+
+## M04: authentication feasibility (`feature/m04-auth-email`)
+
+Details: `docs/research/M04_AUTH_FEASIBILITY.md`. Runbook: `docs/runbooks/GMAIL.md`.
+
+| Delivered | Notes |
+|---|---|
+| Secret store | Keychain locally (`keyring`); tests use memory |
+| Gmail read-only | OAuth Desktop client, `gmail.readonly`; Testing-mode 7-day expiry with a day-6 reminder; `scripts/gmail_auth.py authorize/status/poll` |
+| Email classifier | Verification mail goes only to the broker (no model, nothing stored). Rules cover received, rejection, interview, assessment and job alerts; a model fallback runs on redacted text. Events store no bodies, codes or links. |
+| Ingest | History cursor, bounded rescan when the history id expires, idempotent per message, cursor moves only after the whole batch |
+| Auth broker + verification broker | Charter §7 state machine; mocked matrix of 18 cases incl. crash-after-register and parallel portals |
+
+Tests (2026-12-13, cloud workspace): **409 passed, 15 skipped** (emulator variants run in CI); ruff, mypy --strict clean. 7 deliberate breaks of safety guards were each caught.
+**Evidence class:** all mocked or synthetic. Live: none yet. No portal accounts were created.
+Pending owner: Gmail account + OAuth client (see runbook), then `authorize` and a `poll` dry run.
+Next: M05 browser/form executor against synthetic portals.
+
 **Updated:** 2026-12-13 (Asia/Kolkata) · **Milestone:** M02 complete (synthetic fixtures); real-feed fixtures pending your capture run · **Branches:** `main` (= M00+M01, approved 2026-12-13), `feature/m02-discovery` (M02) · **Remote:** `garvitxx18/career-agent` (private)
 
 ## M02: discovery and canonicalization
@@ -27,7 +46,7 @@
 - ≥3 permitted feed adapter fixture suites: **met with synthetic fixtures**. Recorded suites follow your `make capture`.
 - Duplicate, closed and stale tests; manual import; source provenance: **met**.
 
-## M03: in progress (`feature/m03-gemini`)
+## M03: matching and resumes (done, merged; owner confirmed working)
 
 | Done | Notes |
 |---|---|

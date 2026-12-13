@@ -16,6 +16,8 @@ dependencies = [
   "google-genai>=2.34,<4",
   "reportlab>=5.1,<6",
   "pypdf>=7.3,<8",
+  "keyring>=25.7,<26",
+  "google-auth-oauthlib>=1.5,<2",
 ]
 
 [project.optional-dependencies]
@@ -65,5 +67,5 @@ packages = ["career_agent"]
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["google.cloud.*", "reportlab.*"]
+module = ["google.cloud.*", "reportlab.*", "google_auth_oauthlib.*", "keyring.*"]
 ignore_missing_imports = true
