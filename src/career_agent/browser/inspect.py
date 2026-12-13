@@ -26,14 +26,29 @@ _EXTRACT = r"""
     return !!(el.offsetParent || el.getClientRects().length);
   };
   const clean = (t) => (t || '').replace(/\s+/g, ' ').trim();
-  const byIds = (ids) => clean((ids || '').split(/\s+/).map(i => { const n = document.getElementById(i); return n ? n.textContent : ''; }).join(' '));
+  const byIds = (ids) => clean((ids || '').split(/\s+/).map(i => { const n = document.getElementById(i); return n ? (n.innerText || n.textContent) : ''; }).join(' '));
   const labelOf = (el) => {
     let t = byIds(el.getAttribute('aria-labelledby'));
     if (!t) t = clean(el.getAttribute('aria-label'));
-    if (!t && el.labels && el.labels.length) t = clean(Array.from(el.labels).map(l => l.textContent).join(' '));
-    if (!t) { const lab = el.closest('label'); if (lab) t = clean(lab.textContent); }
+    // innerText, not textContent: hidden helper text ("No location found", spinners) is excluded
+    if (!t && el.labels && el.labels.length) t = clean(Array.from(el.labels).map(l => l.innerText).join(' '));
+    if (!t) { const lab = el.closest('label'); if (lab) t = clean(lab.innerText); }
     if (!t) t = clean(el.getAttribute('placeholder'));
+    if (el.type === 'file' && (!t || GENERIC.test(t))) t = nearbyLabel(el) || t;
     return t;
+  };
+  // Upload widgets often label the input with its button text ("Attach"); find the field's real caption.
+  const GENERIC = /^(attach|upload|choose( a)? file|browse|drop|select file)/i;
+  const nearbyLabel = (el) => {
+    let node = el.parentElement;
+    for (let i = 0; i < 4 && node; i++, node = node.parentElement) {
+      for (const c of node.querySelectorAll('label, legend, [id*="label"], [class*="label"], h3, h4')) {
+        if (c.contains(el)) continue;
+        const t = clean(c.innerText);
+        if (t && !GENERIC.test(t) && t.length <= 120) return t;
+      }
+    }
+    return '';
   };
   const groupLabel = (el) => {
     const grp = el.closest('[role="radiogroup"],[role="group"],fieldset');
@@ -97,6 +112,9 @@ _KINDS = {
 
 
 def _strip_required_marker(label: str) -> tuple[str, bool]:
+    """'Name *' and Lever-style 'Full name✱ <widget text>': the marker means required; text after it is noise."""
+    if "✱" in label:
+        return label.split("✱", 1)[0].strip(), True
     star = label.rstrip().endswith("*")
     return label.rstrip(" *").strip(), star
 
@@ -122,8 +140,11 @@ async def inspect_form(page: Page) -> FormSchema:
         blockers.append(Blocker.CAPTCHA)
     if raw["hasPassword"]:
         blockers.append(Blocker.LOGIN_REQUIRED)
-    if not fields:
-        blockers.append(Blocker.IFRAME_FORM if raw["iframeForm"] else Blocker.NO_FORM)
+    if not fields and raw["iframeForm"]:
+        blockers.append(Blocker.IFRAME_FORM)
+    elif not raw["submit"] and not raw["next"]:
+        # No submit/next control: a listing or a closed job (Greenhouse redirects closed jobs to the board).
+        blockers.append(Blocker.NO_FORM)
     parts = urlsplit(page.url)
     return FormSchema(
         url=f"{parts.scheme}://{parts.netloc}{parts.path}",

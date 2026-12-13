@@ -42,4 +42,32 @@ Greenhouse job-boards has no rules; Lever allows all with `Crawl-delay: 1` (we w
 form loads via `/api/`, which `jobs.ashbyhq.com/robots.txt` disallows. robots.txt is not a grant of permission;
 this run is the owner's own browsing of public pages, one at a time, with no data entered or sent.
 
-Results: _to be filled from the owner's run._
+### Run 1 — 2026-12-14 00:38 IST, owner's Mac, `--headed --country IN`, 4 postings
+
+| Posting | Result | Writes blocked |
+|---|---|---|
+| GitLab, Intermediate Backend Engineer, Authorization (Bangalore) | Landed on the board listing (search + department only): job closed. Was reported as SUPPORTED. | 0 |
+| GitLab, Intermediate Backend Engineer, India (Bangalore) | Same: job closed. | 0 |
+| GitLab, Backend Engineer (Python), AI Engineering (remote CA/PL/UK) | Form read: 19 questions, 8 required. | 0 |
+| CRED, fraud analytics engineer (Lever) | hCaptcha present → HUMAN_ACTION_REQUIRED; 11 questions read. | **11** |
+
+Nothing was typed, uploaded or sent. The Lever page attempted 11 write requests (none got through).
+
+**Defects found and fixed (each now has a fake-portal test, and each fix was mutation-checked):**
+1. Closed jobs reported as SUPPORTED → no submit/next control is now `NO_FORM`; a redirect away from the
+   posting path gives `job_closed_or_moved`.
+2. **Wrong answer source:** "Are you subject to any employment agreements … with your current employer?"
+   (a yes/no dropdown) was mapped to the profile's *employer name*. Profile answers now apply only to short
+   captions (≤ 60 chars) and never to yes/no questions on option fields.
+3. Greenhouse resume upload labelled "Attach" (its button) → not recognised as the resume and not marked
+   required. The field caption next to the upload is now used, plus the field id (`resume`).
+4. Lever labels carried widget text ("ATTACH RESUME/CV… Analyzing resume…", "No location found…") and the
+   `✱` marker was not read as required → visible text only (`innerText`), `✱` = required, text after it dropped.
+5. Yes/no questions rendered as comboboxes (Greenhouse) were never answerable for work authorization → allowed
+   when the question is yes/no; the fill still fails safely if no matching option appears.
+6. "What is your current country of residence?" → answered from the profile country.
+
+Still owner-answered by design: previous employment at the company, current location in specific countries,
+employment agreements, interview-accessibility needs, free-text questions. These suit the approved-answer bank
+(M06 dashboard). Note: `--country` is the *job's* country; for remote roles outside India leave it unset so
+work-authorization questions go to the owner.

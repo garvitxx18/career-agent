@@ -46,6 +46,10 @@ _DECLARATION = re.compile(
     re.I,
 )
 _SPONSOR = re.compile(r"(sponsor\w*|visa)", re.I)
+_YES_NO_QUESTION = re.compile(r"^(are|do|does|did|have|has|will|would|is|can|could|were|was)\b", re.I)
+OPTION_KINDS = frozenset({FieldKind.SELECT, FieldKind.RADIO, FieldKind.COMBOBOX})
+PROFILE_LABEL_MAX = 60  # profile answers fit short captions ("Email", "Current company"), not long questions
+
 _AUTHORIZED = re.compile(
     r"(legally (?:authori[sz]ed|eligible)|authori[sz]ed to work|right to work|work permit|"
     r"eligible to work)",
@@ -144,7 +148,7 @@ def map_field(f: FormField, profile: CandidateProfile, job_country: str | None, 
     role = _current_role(profile)
 
     if f.kind is FieldKind.FILE:
-        if re.search(r"\b(resume|cv|curriculum)\b", label):
+        if re.search(r"\b(resume|cv|curriculum)\b", label) or re.search(r"resume|(^|[^a-z])cv([^a-z]|$)", f.key, re.I):
             return plan(AnswerSource.RESUME_FILE, "resume", "resume")
         return plan(AnswerSource.MISSING if f.required else AnswerSource.SKIP_OPTIONAL, rule="file_other")
 
@@ -165,8 +169,16 @@ def map_field(f: FormField, profile: CandidateProfile, job_country: str | None, 
             "location",
         ),
         (r"notice period", f"{profile.preferences.notice_period_days} days", "notice_period"),
+        (
+            r"^(current )?country( of residence)?$|country of residence|where do you (currently )?(live|reside)",
+            ident.country,
+            "country",
+        ),
     ]
+    yes_no_question = f.kind in OPTION_KINDS and bool(_YES_NO_QUESTION.search(label))
     for pattern, value, rule in rules:
+        if len(label) > PROFILE_LABEL_MAX or yes_no_question:
+            break  # "Are you subject to ... agreements with your current employer?" is NOT the employer's name
         if re.search(pattern, label):
             if value is None:
                 break
@@ -176,9 +188,10 @@ def map_field(f: FormField, profile: CandidateProfile, job_country: str | None, 
         auth = profile.work_authorization.by_country.get(job_country or "") if job_country else None
         if auth is None and job_country:
             auth = profile.work_authorization.other_countries
-        yes_no = f.kind in (FieldKind.RADIO, FieldKind.SELECT) and any(
-            o.strip().lower().startswith(("yes", "no")) for o in f.options
-        )
+        yes_no = (
+            f.kind in (FieldKind.RADIO, FieldKind.SELECT)
+            and any(o.strip().lower().startswith(("yes", "no")) for o in f.options)
+        ) or (f.kind is FieldKind.COMBOBOX and bool(_YES_NO_QUESTION.search(label)))  # options load on open
         if auth is None or not yes_no:  # free-text visa questions ("which visa?") are the owner's call
             return plan(
                 AnswerSource.MISSING if f.required else AnswerSource.SKIP_OPTIONAL,

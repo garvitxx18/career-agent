@@ -283,3 +283,39 @@ def test_no_confirmation_is_submission_unknown(portal: FakePortal, resume: Any) 
     res = run(portal, s, mode=GuardMode.SUBMIT, resume=resume, profile=_profile(**{CONSENT: "Yes"}))
     assert res.status is AdapterStatus.SUBMISSION_UNKNOWN
     assert len(portal.submissions) == before + 1  # it WAS sent: exactly why "unknown" must never be retried
+
+
+# ------------------------------------------------------------------ shapes seen on real forms (2026-12-14)
+
+
+def test_closed_job_redirect_to_board_is_not_a_form(portal: FakePortal) -> None:
+    r = run(portal, lambda ex, g: ex.draft(portal.base + "/job/closed", fill=False), mode=GuardMode.READ_ONLY)
+    assert (r.status, r.reason) == (AdapterStatus.UNSUPPORTED, "job_closed_or_moved")
+
+
+def test_greenhouse_style_form(portal: FakePortal, resume: Any) -> None:
+    async def s(ex: FormExecutor, g: NetworkGuard) -> Any:
+        r = await ex.draft(portal.base + "/job/gh-style")
+        vals = await ex._page.evaluate(
+            "() => ({sp: q_sponsor.value, c: q_country.value, ag: q_agreements.value, g: q_gender.value,"
+            " file: resume.files.length, cover: cover_letter.files.length})"
+        )
+        return r, vals
+
+    r, v = run(portal, s, resume=resume)
+    by = {p.label: p for p in r.plan.fields}
+    assert by["Resume/CV"].source is AnswerSource.RESUME_FILE and by["Resume/CV"].required
+    assert by["Cover Letter"].source is AnswerSource.SKIP_OPTIONAL
+    agreements = next(p for label, p in by.items() if label.startswith("Are you subject"))
+    assert agreements.source is AnswerSource.MISSING  # never the employer's name
+    assert by["What is your current country of residence?"].source is AnswerSource.PROFILE
+    assert by["Gender"].source is AnswerSource.MANUAL_SENSITIVE
+    assert v == {"sp": "No", "c": "India", "ag": "", "g": "", "file": 1, "cover": 0}
+    assert [p.label for p in r.plan.needs_owner] == [agreements.label]
+
+
+def test_lever_style_labels_are_clean(portal: FakePortal) -> None:
+    r = run(portal, lambda ex, g: ex.draft(portal.base + "/job/lever-style", fill=False), mode=GuardMode.READ_ONLY)
+    fields = {f.label: f for f in r.steps[0].fields}
+    assert set(fields) == {"Resume/CV", "Full name", "Email", "Current location", "Current company"}
+    assert fields["Resume/CV"].required and fields["Full name"].required and not fields["Current location"].required

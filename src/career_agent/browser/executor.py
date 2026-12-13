@@ -12,6 +12,7 @@ from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date, datetime
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from playwright.async_api import Error as PlaywrightError
 from playwright.async_api import Page
@@ -77,6 +78,7 @@ class FormExecutor:
         self._planned: dict[str, FieldPlan] = {}
         self._last: FormSchema | None = None
         self._submitted = False
+        self._moved = False
 
     # --------------------------------------------------------------- draft
 
@@ -88,6 +90,7 @@ class FormExecutor:
         if not self._guard.check_page(self._page.url):
             await self._page.goto("about:blank")
             return None
+        self._moved = urlsplit(self._page.url).path.rstrip("/") != urlsplit(url).path.rstrip("/")
         await self._page.wait_for_load_state("networkidle", timeout=15_000)
         return await inspect_form(self._page)
 
@@ -110,7 +113,9 @@ class FormExecutor:
             if Blocker.LOGIN_REQUIRED in schema.blockers:
                 return DraftResult(AdapterStatus.AUTH_REQUIRED, self._plan(), steps, problems, "login_required")
             if Blocker.NO_FORM in schema.blockers or Blocker.IFRAME_FORM in schema.blockers:
-                return DraftResult(AdapterStatus.UNSUPPORTED, self._plan(), steps, problems, schema.blockers[0].lower())
+                closed = self._moved and Blocker.NO_FORM in schema.blockers
+                reason = "job_closed_or_moved" if closed else schema.blockers[0].lower()
+                return DraftResult(AdapterStatus.UNSUPPORTED, self._plan(), steps, problems, reason)
             if not fill:
                 break
             for _pass in range(MAX_REVEAL_PASSES):  # conditional fields appear after answers
