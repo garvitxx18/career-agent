@@ -28,6 +28,9 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from career_agent.adapters.discovery.greenhouse import GreenhouseAdapter
+from career_agent.adapters.discovery.http import FetchError, SafeFetcher
+from career_agent.adapters.discovery.lever import LeverAdapter
 from career_agent.agents.llm import LLMGateway, VertexGeminiBackend
 from career_agent.browser.executor import FormExecutor
 from career_agent.browser.guard import GuardMode, NetworkGuard
@@ -36,6 +39,7 @@ from career_agent.browser.llm_match import LlmKeyMatcher
 from career_agent.browser.mapping import AUTO_SOURCES, AnswerSource, FillPlan
 from career_agent.config import Settings
 from career_agent.domain.answers import AnswerBank, load_answer_bank
+from career_agent.domain.geo import countries_from_locations
 from career_agent.domain.profile import load_profile
 from career_agent.domain.registry import load_registry
 from career_agent.persistence.memory import InMemoryStore
@@ -87,6 +91,32 @@ def company_for(url: str) -> str | None:
         if (c.ats_tenant or "").lower() == tenant:
             return c.name
     return None
+
+
+def job_countries(url: str) -> tuple[str | None, list[str]]:
+    """Countries from the posting's location in the public listing API (same API discovery uses)."""
+    parts = urlsplit(url)
+    segs = parts.path.strip("/").split("/")
+    company = next(
+        (c for c in load_registry(ROOT / Settings().registry_path) if (c.ats_tenant or "").lower() == segs[0].lower()),
+        None,
+    )
+    if company is None:
+        return None, []
+    fetcher = SafeFetcher()
+    try:
+        if parts.netloc == "jobs.lever.co" and len(segs) >= 2:
+            posting = LeverAdapter(fetcher).get_posting(company, segs[1])
+        elif "greenhouse" in parts.netloc and "jobs" in segs:
+            posting = GreenhouseAdapter(fetcher).get_posting(company, segs[segs.index("jobs") + 1])
+        else:
+            return None, []
+    except FetchError:
+        return None, []
+    finally:
+        fetcher.close()
+    found = countries_from_locations(posting.locations)
+    return (",".join(sorted(found)) or None), posting.locations
 
 
 def load_bank() -> AnswerBank | None:
@@ -176,7 +206,11 @@ async def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("urls", nargs="+")
     ap.add_argument("--headed", action="store_true", help="show the browser window")
-    ap.add_argument("--country", default=None, help="job country code for work-authorization mapping, e.g. IN")
+    ap.add_argument(
+        "--country",
+        default=None,
+        help="override the job's countries, e.g. IN or CA,GB,PL (default: read from the job listing)",
+    )
     ap.add_argument(
         "--llm",
         action="store_true",
@@ -206,7 +240,13 @@ async def main() -> int:
     for i, url in enumerate(urls):
         if i:
             await asyncio.sleep(3)
-        res = await inspect_one(url, args.headed, args.country, matcher)
+        country = args.country
+        if country is None:
+            country, locations = job_countries(url)
+            print(
+                f"\njob location: {'; '.join(locations) or 'unknown'} -> countries: {country or 'unknown (you answer)'}"
+            )
+        res = await inspect_one(url, args.headed, country, matcher)
         show(res)
         slug = re.sub(r"[^a-z0-9]+", "-", urlsplit(url).path.lower()).strip("-")[:80]
         (out / f"{urlsplit(url).netloc}_{slug}.json").write_text(json.dumps(res, indent=2))
