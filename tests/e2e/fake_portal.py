@@ -155,7 +155,8 @@ PAGES["/job/gh-style"] = _page(
 <div class="file-upload"><div id="upload-label-resume" class="label">Resume/CV *</div>
   <label class="btn">Attach<input id="resume" name="resume" type="file" style="position:absolute;width:1px;height:1px;opacity:0"></label></div>
 <div class="file-upload"><div id="upload-label-cover_letter" class="label">Cover Letter</div>
-  <label class="btn">Attach<input id="cover_letter" name="cover_letter" type="file" style="position:absolute;width:1px;height:1px;opacity:0"></label></div>
+  <button type="button" id="cl_manual">Enter manually</button>
+  <label class="btn">Attach<input id="cover_letter" name="cover_letter" aria-labelledby="cl_manual" type="file" style="position:absolute;width:1px;height:1px;opacity:0"></label></div>
 """
         + _combo(
             "q_agreements",
@@ -171,6 +172,7 @@ PAGES["/job/gh-style"] = _page(
             True,
         )
         + _combo("q_country", "What is your current country of residence?", ["Canada", "India", "Poland"], True)
+        + _combo("phone_country", "Country", ["Indonesia +62", "India +91", "Ireland +353"], False)
         + _combo("q_gender", "Gender", ["Decline to self-identify", "Female", "Male"], False)
         + _combo(
             "q_veteran",

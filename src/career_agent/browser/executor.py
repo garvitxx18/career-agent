@@ -224,6 +224,11 @@ class FormExecutor:
                 "e => e.tagName === 'INPUT'"
             ) else await self._page.keyboard.type(p.value or "")
             opt = self._page.get_by_role("option", name=p.value or "", exact=True)
+            if await opt.count() == 0 and p.value:
+                # "India" vs "India +91" (phone-country pickers): accept an option that starts with the value
+                opt = self._page.get_by_role("option", name=re.compile(rf"^{re.escape(p.value)}\b", re.I))
+                if await opt.count() != 1:
+                    opt = self._page.get_by_role("option", name=p.value, exact=True)
             if await opt.count() == 0 and DECLINE_VALUE.search(p.value or ""):
                 # "Decline to self-identify": open the full list and pick this form's decline wording
                 await loc.fill("", timeout=5_000)
