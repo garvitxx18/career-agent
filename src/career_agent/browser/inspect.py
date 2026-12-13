@@ -38,7 +38,7 @@ _EXTRACT = r"""
     return t;
   };
   // Upload widgets often label the input with its button text ("Attach"); find the field's real caption.
-  const GENERIC = /^(attach|upload|choose( a)? file|browse|drop|select file)/i;
+  const GENERIC = /^(attach|upload|choose( a)? file|browse|drop|select file|enter manually|google drive|dropbox)/i;
   const nearbyLabel = (el) => {
     let node = el.parentElement;
     for (let i = 0; i < 4 && node; i++, node = node.parentElement) {

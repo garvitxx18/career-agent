@@ -335,12 +335,21 @@ def test_greenhouse_style_with_answer_bank(portal: FakePortal, resume: Any) -> N
         ex._bank = bank
         r = await ex.draft(portal.base + "/job/gh-style")
         vals = await ex._page.evaluate(
-            "() => ({ag: q_agreements.value, g: q_gender.value, v: q_veteran.value, sp: q_sponsor.value})"
+            "() => ({ag: q_agreements.value, g: q_gender.value, v: q_veteran.value, sp: q_sponsor.value,"
+            " pc: phone_country.value})"
         )
         return r, vals
 
     before = len(portal.submissions)
     r, v = run(portal, s, resume=resume)
-    assert v == {"ag": "No", "g": "Decline to self-identify", "v": "I don't wish to answer", "sp": "No"}
+    assert v == {
+        "ag": "No",
+        "g": "Decline to self-identify",
+        "v": "I don't wish to answer",
+        "sp": "No",
+        "pc": "India +91",
+    }
+    labels = {p.label for p in r.plan.fields}
+    assert {"Resume/CV", "Cover Letter"} <= labels and "Enter manually" not in labels
     assert r.status is AdapterStatus.SUPPORTED, (r.reason, r.problems, [p.label for p in r.plan.needs_owner])
     assert len(portal.submissions) == before  # dry run

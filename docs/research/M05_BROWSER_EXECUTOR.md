@@ -71,3 +71,11 @@ Still owner-answered by design: previous employment at the company, current loca
 employment agreements, interview-accessibility needs, free-text questions. These suit the approved-answer bank
 (M06 dashboard). Note: `--country` is the *job's* country; for remote roles outside India leave it unset so
 work-authorization questions go to the owner.
+
+### Run 2 — 2026-12-14 02:24 IST, GitLab Backend Engineer (Python), answer bank loaded, countries read from listing
+
+Job location "Remote, Canada; Remote, Poland; Remote, United Kingdom" → CA, GB, PL. **8 of 8 required questions
+answered automatically** (sponsorship = Yes per owner rule; agreements, previous employment, current location from
+the answer bank). New: Greenhouse now shows a reCAPTCHA on this form (not detected on run 1) → the system fills
+but the owner clicks Submit (no CAPTCHA automation). Fixed: upload widgets labelled "Enter manually" (now use the
+field caption) and phone-country pickers whose options read "India +91" (prefix match when exactly one option fits).
