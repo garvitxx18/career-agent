@@ -39,9 +39,22 @@ Prepared 2026-12-13. Evidence classes are labelled: **fixture/mocked** (executed
 
 Seven key guards were deliberately broken one at a time; each break made a test fail.
 
-## Live plan (owner-approved steps only; nothing done yet)
+## Live results
 
-1. **Gmail read-only** — owner authorizes; `poll --days 30` dry run. Expect: lines with kinds only. Record counts.
+**2026-12-13/14, owner's Mac, mailbox garvitprasad333@gmail.com (also the GCP account), read-only:**
+- `authorize`: consent granted for `gmail.readonly` only; token in macOS Keychain; Testing expiry assumed Sun 20 Dec 23:59 IST.
+- `poll --days 30` (in-memory, nothing stored): fetched=15, events=15, verification=1.
+  14 Google account/billing notices → `OTHER`; 1 Google code email → `VERIFICATION` (body not printed or stored).
+  No recruitment mail in the box yet, so recruitment kinds are untested live.
+- Finding: every notice was flagged `low_confidence` review. Fix: automated Google account/billing senders are
+  classified `OTHER` without review; recruitment rules run first, and a named person at google.com is not
+  treated as a notice.
+- Setup note: two OAuth clients were downloaded (different project numbers); the owner kept the one in
+  `career-agent-dev-gp27` (the client used in the live run starts with project number 52173316842).
+
+## Live plan (owner-approved steps only)
+
+1. **Gmail read-only** — done 2026-12-14 (above).
 2. **Reauth** — after day 7, confirm `poll` reports reauthorization needed and `authorize` restores it.
 3. **No portal accounts are created in M04.** Real portal sign-in arrives with the browser executor (M05), and
    each portal account requires a separate owner approval naming the portal, plus its terms review.

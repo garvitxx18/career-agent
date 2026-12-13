@@ -49,6 +49,9 @@ ATS_SENDER_DOMAINS = (
     "smartrecruiters.com",
     "successfactors.com",
 )
+# Mail about the owner's own Google account / cloud billing: never recruitment, no review needed.
+ACCOUNT_NOTICE_DOMAINS = ("accounts.google.com", "google.com", "cloud.google.com", "googlecloud.com")
+
 JOB_ALERT_DOMAINS = ("linkedin.com", "naukri.com", "indeed.com", "instahyre.com", "wellfound.com", "cutshort.io")
 
 _VERIFY = re.compile(
@@ -134,6 +137,13 @@ def is_verification(msg: EmailMessage) -> bool:
     return bool(_VERIFY.search(msg.subject) or _VERIFY.search(msg.text[:3000]))
 
 
+def is_account_notice(msg: EmailMessage) -> bool:
+    """Automated notices about the owner's own account/billing. A person at google.com is NOT a notice."""
+    local = msg.from_addr.split("@", 1)[0]
+    automated = bool(re.search(r"no-?reply|noreply|notifications?|billing|payments?", local, re.I))
+    return msg.from_domain == "accounts.google.com" or (msg.from_domain in ACCOUNT_NOTICE_DOMAINS and automated)
+
+
 def classify_by_rules(msg: EmailMessage) -> tuple[EmailKind, float] | None:
     if is_verification(msg):
         return EmailKind.VERIFICATION, 1.0
@@ -144,6 +154,8 @@ def classify_by_rules(msg: EmailMessage) -> tuple[EmailKind, float] | None:
     for kind, pattern in _RULES:  # rejection first: "unfortunately ... thank you for applying"
         if pattern.search(blob):
             return kind, 0.85 if msg.from_domain.endswith(ATS_SENDER_DOMAINS) else 0.7
+    if is_account_notice(msg):
+        return EmailKind.OTHER, 0.95
     return None
 
 

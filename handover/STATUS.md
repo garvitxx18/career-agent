@@ -15,8 +15,8 @@ Details: `docs/research/M04_AUTH_FEASIBILITY.md`. Runbook: `docs/runbooks/GMAIL.
 | Auth broker + verification broker | Charter §7 state machine; mocked matrix of 18 cases incl. crash-after-register and parallel portals |
 
 Tests (2026-12-13, cloud workspace): **409 passed, 15 skipped** (emulator variants run in CI); ruff, mypy --strict clean. 7 deliberate breaks of safety guards were each caught.
-**Evidence class:** all mocked or synthetic. Live: none yet. No portal accounts were created.
-Pending owner: Gmail account + OAuth client (see runbook), then `authorize` and a `poll` dry run.
+**Evidence class:** auth matrix mocked. **Live (2026-12-14):** Gmail read-only authorized; dry-run poll fetched 15 messages (14 account notices → OTHER, 1 → VERIFICATION, no recruitment mail yet). No portal accounts were created.
+Owner: re-run `authorize` by Sun 20 Dec 23:59 IST (weekly while the app is in Testing).
 Next: M05 browser/form executor against synthetic portals.
 
 **Updated:** 2026-12-13 (Asia/Kolkata) · **Milestone:** M02 complete (synthetic fixtures); real-feed fixtures pending your capture run · **Branches:** `main` (= M00+M01, approved 2026-12-13), `feature/m02-discovery` (M02) · **Remote:** `garvitxx18/career-agent` (private)
