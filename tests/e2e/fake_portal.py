@@ -1,0 +1,198 @@
+"""Synthetic career portal for browser tests. Local only (127.0.0.1); every page is invented.
+
+Records each write (POST) it receives so tests can prove what was or was not sent.
+"""
+
+from __future__ import annotations
+
+import email
+import email.policy
+import hashlib
+import threading
+import time
+from dataclasses import dataclass, field
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from typing import Any
+
+_STYLE = "<style>.hp{display:none}</style>"
+
+_CORE = """
+<label for="first_name">First Name *</label><input id="first_name" name="first_name" required>
+<label for="last_name">Last Name *</label><input id="last_name" name="last_name" required>
+<label for="email">Email *</label><input id="email" name="email" type="email" required>
+<label for="phone">Phone</label><input id="phone" name="phone" type="tel">
+"""
+
+_REST = """
+<label for="resume">Resume/CV *</label><input id="resume" name="resume" type="file" accept=".pdf" required>
+<label for="linkedin">LinkedIn Profile</label><input id="linkedin" name="linkedin" type="url">
+<label for="notice">Notice period *</label>
+<select id="notice" name="notice" required><option value="">Select...</option>
+  <option>Immediately</option><option>15 days</option><option>30 days</option><option>60 days</option></select>
+<fieldset><legend>Will you now or in the future require visa sponsorship? *</legend>
+  <label><input type="radio" name="sponsorship" value="yes" required> Yes</label>
+  <label><input type="radio" name="sponsorship" value="no"> No</label></fieldset>
+<div id="visa_box" style="display:none"><label for="visa_type">Which visa type would you need? *</label>
+  <input id="visa_type" name="visa_type"></div>
+<label for="gender">Gender</label><select id="gender" name="gender"><option value="">Select...</option>
+  <option>Decline to self-identify</option><option>Female</option><option>Male</option></select>
+<label><input type="checkbox" id="consent" name="consent" required> I agree to the privacy notice *</label>
+<div class="hp"><label for="company_website">Company website</label><input id="company_website" name="company_website"></div>
+<script>
+for (const r of document.querySelectorAll('input[name=sponsorship]')) r.addEventListener('change', () => {
+  const yes = document.querySelector('input[name=sponsorship][value=yes]').checked;
+  document.getElementById('visa_box').style.display = yes ? 'block' : 'none';
+  document.getElementById('visa_type').required = yes;
+});
+</script>
+"""
+
+
+def _page(title: str, body: str) -> str:
+    return f"<!doctype html><html><head><title>{title}</title>{_STYLE}</head><body><h1>{title}</h1>{body}</body></html>"
+
+
+def _form(action: str, inner: str) -> str:
+    return (
+        f'<form method="post" action="{action}" enctype="multipart/form-data">{inner}'
+        '<button type="submit">Submit Application</button></form>'
+    )
+
+
+PAGES: dict[str, str] = {
+    "/job/simple": _page("Backend Engineer - Fakeco", _form("/apply", _CORE + _REST)),
+    "/job/slow": _page("Backend Engineer - Slowco", _form("/apply-slow", _CORE + _REST)),
+    "/job/multistep": _page(
+        "Platform Engineer - Stepco",
+        """
+<form method="post" action="/apply" enctype="multipart/form-data">
+ <div id="s1">"""
+        + _CORE
+        + """<button type="button" id="next">Next</button></div>
+ <div id="s2" style="display:none">"""
+        + _REST
+        + """<button type="submit">Submit Application</button></div>
+</form>
+<script>document.getElementById('next').onclick = () => {
+  document.getElementById('s1').style.display='none'; document.getElementById('s2').style.display='block'; };</script>""",
+    ),
+    "/job/captcha": _page(
+        "Engineer - Captchaco", _form("/apply", _CORE + '<div class="g-recaptcha" data-sitekey="fake"></div>')
+    ),
+    "/job/login": _page(
+        "Sign in - Loginco",
+        _form(
+            "/login",
+            '<label for="u">Email</label><input id="u" type="email">'
+            '<label for="pw">Password</label><input id="pw" type="password">',
+        ),
+    ),
+    "/job/unknown": _page(
+        "Engineer - Askco",
+        _form(
+            "/apply",
+            _CORE + '<label for="why">Why do you want to work here? *</label>'
+            '<textarea id="why" name="why" required></textarea>',
+        ),
+    ),
+    "/job/combobox": _page(
+        "Engineer - Comboco",
+        _form(
+            "/apply",
+            _CORE
+            + """
+<label id="country_lbl">Country *</label>
+<input id="country" role="combobox" aria-labelledby="country_lbl" aria-required="true" aria-controls="country_list" autocomplete="off">
+<ul id="country_list" role="listbox" style="display:none"></ul>
+<script>
+const all = ['India', 'Indonesia', 'Ireland']; const box = document.getElementById('country'); const list = document.getElementById('country_list');
+box.addEventListener('input', () => { list.innerHTML=''; for (const c of all.filter(x => x.toLowerCase().startsWith(box.value.toLowerCase()))) {
+  const li = document.createElement('li'); li.setAttribute('role','option'); li.textContent=c;
+  li.onclick = () => { box.value = c; list.style.display='none'; }; list.appendChild(li); } list.style.display = 'block'; });
+</script>""",
+        ),
+    ),
+    "/job/noform": _page("About us", "<p>We are hiring. No application form here.</p>"),
+    "/thanks": _page("Application received", "<p>Thank you for applying! We have received your application.</p>"),
+}
+
+
+@dataclass
+class Submission:
+    path: str
+    fields: dict[str, str]
+    files: dict[str, str]  # field -> sha256
+
+
+@dataclass
+class FakePortal:
+    host: str = "127.0.0.1"
+    port: int = 0
+    submissions: list[Submission] = field(default_factory=list)
+    _server: ThreadingHTTPServer | None = None
+
+    @property
+    def base(self) -> str:
+        return f"http://{self.host}:{self.port}"
+
+    @property
+    def netloc(self) -> str:
+        return f"{self.host}:{self.port}"
+
+    def start(self) -> FakePortal:
+        portal = self
+
+        class Handler(BaseHTTPRequestHandler):
+            def log_message(self, *_: Any) -> None:
+                pass
+
+            def _send(self, code: int, body: str = "", headers: dict[str, str] | None = None) -> None:
+                data = body.encode()
+                self.send_response(code)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Content-Length", str(len(data)))
+                for k, v in (headers or {}).items():
+                    self.send_header(k, v)
+                self.end_headers()
+                self.wfile.write(data)
+
+            def do_GET(self) -> None:
+                path = self.path.split("?")[0]
+                if path == "/job/redirect":
+                    self._send(302, headers={"Location": f"http://localhost:{portal.port}/job/simple"})
+                elif path in PAGES:
+                    self._send(200, PAGES[path])
+                else:
+                    self._send(404, "not found")
+
+            def do_POST(self) -> None:
+                raw = self.rfile.read(int(self.headers.get("Content-Length", "0")))
+                msg = email.message_from_bytes(
+                    b"Content-Type: " + self.headers.get("Content-Type", "").encode() + b"\r\n\r\n" + raw,
+                    policy=email.policy.HTTP,
+                )
+                fields, files = {}, {}
+                if msg.is_multipart():
+                    for part in msg.iter_parts():
+                        name = part.get_param("name", header="content-disposition")
+                        payload = part.get_payload(decode=True) or b""
+                        if part.get_filename():
+                            files[str(name)] = hashlib.sha256(payload).hexdigest()
+                        else:
+                            fields[str(name)] = payload.decode(errors="replace")
+                portal.submissions.append(Submission(self.path, fields, files))
+                if self.path == "/apply-slow":
+                    time.sleep(3)
+                    self._send(200, _page("Processing", "<p>Please wait...</p>"))
+                else:
+                    self._send(303, headers={"Location": "/thanks"})
+
+        self._server = ThreadingHTTPServer((self.host, 0), Handler)
+        self.port = self._server.server_address[1]
+        threading.Thread(target=self._server.serve_forever, daemon=True).start()
+        return self
+
+    def stop(self) -> None:
+        if self._server:
+            self._server.shutdown()
+            self._server.server_close()

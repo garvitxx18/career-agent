@@ -1,0 +1,132 @@
+"""READ-ONLY inspection of real public application forms (owner-approved 2026-12-14).
+
+  uv run python scripts/inspect_form.py URL [URL ...] [--headed] [--country IN]
+
+What it does: opens each page in a fresh isolated browser, reads the form's labels, field types,
+required flags and options, and shows how each field would be answered (profile / owner / sensitive...).
+What it never does: type, select, tick, upload, click, sign in, or send anything. Every write request
+(POST/PUT/...) from the page is aborted by the network guard; leaving the posting host is aborted too.
+
+Allowed hosts: Greenhouse hosted boards and Lever. Ashby is excluded: its form loads through /api/,
+which jobs.ashbyhq.com/robots.txt disallows. Max 5 URLs per run, one at a time, 3 s apart.
+Output: a table here and JSON (structure only, no values) under out/forms/.
+"""
+
+from __future__ import annotations
+
+import argparse
+import asyncio
+import json
+import re
+import sys
+from collections import Counter
+from datetime import date
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from career_agent.browser.executor import FormExecutor
+from career_agent.browser.guard import GuardMode, NetworkGuard
+from career_agent.browser.launch import browser_session, guarded_context
+from career_agent.browser.mapping import AUTO_SOURCES
+from career_agent.domain.profile import load_profile
+
+ROOT = Path(__file__).resolve().parents[1]
+ALLOWED = {"job-boards.greenhouse.io", "job-boards.eu.greenhouse.io", "boards.greenhouse.io", "jobs.lever.co"}
+MAX_URLS = 5
+
+
+def normalize(url: str) -> str:
+    parts = urlsplit(url.strip())
+    if parts.scheme != "https" or parts.netloc.lower() not in ALLOWED or parts.username or parts.password:
+        raise ValueError(f"not an allowed https posting URL: {parts.netloc or url}")
+    path = parts.path.rstrip("/")
+    if parts.netloc == "jobs.lever.co" and not path.endswith("/apply"):
+        path += "/apply"
+    query = f"?gh_jid={m.group(1)}" if (m := re.search(r"gh_jid=(\d+)", parts.query)) else ""
+    return f"https://{parts.netloc.lower()}{path}{query}"
+
+
+async def inspect_one(url: str, headed: bool, country: str | None) -> dict[str, object]:
+    profile_path = ROOT / "config" / "private" / "candidate_profile.yaml"
+    if not profile_path.exists():
+        profile_path = ROOT / "config" / "candidate_profile.example.yaml"
+    profile = load_profile(profile_path)
+    host = urlsplit(url).netloc
+    guard = NetworkGuard(frozenset({host}), GuardMode.READ_ONLY)
+    async with browser_session(headless=not headed) as browser, guarded_context(browser, guard) as ctx:
+        page = await ctx.new_page()
+        ex = FormExecutor(page, guard, profile, None, None, country, date.today())
+        r = await ex.draft(url, fill=False)
+    by_key = {p.key: p for p in r.plan.fields}
+    fields = [
+        {
+            "label": f.label,
+            "kind": f.kind.value,
+            "required": f.required,
+            "options": f.options[:12],
+            "answer": by_key[f.key].source.value,
+            "rule": by_key[f.key].rule,
+        }
+        for step in r.steps
+        for f in step.fields
+    ]
+    return {
+        "url": url,
+        "status": r.status.value,
+        "reason": r.reason,
+        "steps": len(r.steps),
+        "blockers": sorted({b.value for s in r.steps for b in s.blockers}),
+        "submit_label": r.steps[-1].submit_label if r.steps else None,
+        "fields": fields,
+        "writes_blocked": len(guard.blocked("blocked_write")),
+        "navigations_blocked": sorted({e.host for e in guard.blocked("blocked_navigation")}),
+    }
+
+
+def show(res: dict[str, object]) -> None:
+    fields = res["fields"]
+    assert isinstance(fields, list)
+    print(
+        f"\n=== {res['url']}\nstatus={res['status']} ({res['reason']}) steps={res['steps']} "
+        f"blockers={res['blockers'] or '-'} submit={res['submit_label']!r} writes_blocked={res['writes_blocked']}"
+    )
+    for f in fields:
+        print(f"  {'*' if f['required'] else ' '} {f['kind']:<9} {f['answer']:<19} {f['label'][:80]}")
+    auto = {s.value for s in AUTO_SOURCES}
+    req = [f for f in fields if f["required"]]
+    c = Counter("auto" if f["answer"] in auto else f["answer"] for f in req)
+    print(
+        f"  required: {len(req)} | auto {c.get('auto', 0)} | owner/missing {c.get('MISSING', 0)} | "
+        f"sensitive {c.get('MANUAL_SENSITIVE', 0)} | declarations {c.get('MANUAL_DECLARATION', 0)}"
+    )
+
+
+async def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("urls", nargs="+")
+    ap.add_argument("--headed", action="store_true", help="show the browser window")
+    ap.add_argument("--country", default=None, help="job country code for work-authorization mapping, e.g. IN")
+    args = ap.parse_args()
+    if len(args.urls) > MAX_URLS:
+        print(f"at most {MAX_URLS} URLs per run", file=sys.stderr)
+        return 2
+    try:
+        urls = [normalize(u) for u in args.urls]
+    except ValueError as exc:
+        print(exc, file=sys.stderr)
+        return 2
+    out = ROOT / "out" / "forms"
+    out.mkdir(parents=True, exist_ok=True)
+    for i, url in enumerate(urls):
+        if i:
+            await asyncio.sleep(3)
+        res = await inspect_one(url, args.headed, args.country)
+        show(res)
+        slug = re.sub(r"[^a-z0-9]+", "-", urlsplit(url).path.lower()).strip("-")[:80]
+        (out / f"{urlsplit(url).netloc}_{slug}.json").write_text(json.dumps(res, indent=2))
+    print(f"\nJSON written to {out.relative_to(ROOT)}/ (structure only; no values were typed or sent)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(asyncio.run(main()))
