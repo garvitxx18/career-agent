@@ -310,7 +310,7 @@ def test_greenhouse_style_form(portal: FakePortal, resume: Any) -> None:
     assert agreements.source is AnswerSource.MISSING  # never the employer's name
     assert by["What is your current country of residence?"].source is AnswerSource.PROFILE
     assert by["Gender"].source is AnswerSource.MANUAL_SENSITIVE
-    assert v == {"sp": "No", "c": "India", "ag": "", "g": "", "file": 1, "cover": 0}
+    assert v == {"sp": "No", "c": "India", "ag": "", "g": "", "file": 1, "cover": 0}  # no answer bank: left blank
     assert [p.label for p in r.plan.needs_owner] == [agreements.label]
 
 
@@ -319,3 +319,28 @@ def test_lever_style_labels_are_clean(portal: FakePortal) -> None:
     fields = {f.label: f for f in r.steps[0].fields}
     assert set(fields) == {"Resume/CV", "Full name", "Email", "Current location", "Current company"}
     assert fields["Resume/CV"].required and fields["Full name"].required and not fields["Current location"].required
+
+
+def test_greenhouse_style_with_answer_bank(portal: FakePortal, resume: Any) -> None:
+    import yaml
+
+    from career_agent.domain.answers import AnswerBank
+
+    data = yaml.safe_load((FIXTURES.parents[1] / "config" / "answer_bank.template.yaml").read_text())
+    data["history"]["employment_agreements_or_noncompete"] = "no"
+    data["work_authorization"] = {"IN": "yes", "other_countries": "no"}
+    bank = AnswerBank.model_validate(data)
+
+    async def s(ex: FormExecutor, g: NetworkGuard) -> Any:
+        ex._bank = bank
+        r = await ex.draft(portal.base + "/job/gh-style")
+        vals = await ex._page.evaluate(
+            "() => ({ag: q_agreements.value, g: q_gender.value, v: q_veteran.value, sp: q_sponsor.value})"
+        )
+        return r, vals
+
+    before = len(portal.submissions)
+    r, v = run(portal, s, resume=resume)
+    assert v == {"ag": "No", "g": "Decline to self-identify", "v": "I don't wish to answer", "sp": "No"}
+    assert r.status is AdapterStatus.SUPPORTED, (r.reason, r.problems, [p.label for p in r.plan.needs_owner])
+    assert len(portal.submissions) == before  # dry run

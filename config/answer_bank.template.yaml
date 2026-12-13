@@ -1,0 +1,131 @@
+# Career Agent: answer bank (QUESTIONNAIRE TEMPLATE, no personal data)
+#
+# How to use:
+#   cp config/answer_bank.template.yaml config/private/answer_bank.yaml   # config/private/ is git-ignored
+#   open config/private/answer_bank.yaml in your editor and fill the values
+#   uv run python scripts/answer_bank.py check                             # validates, prints coverage
+#
+# Rules for values:
+#   - Write the answer exactly as you'd want it on a form: "yes" / "no", a number, or short text.
+#   - ASK_EACH_TIME  = never auto-fill; the system asks you on every application that has this question.
+#   - Empty ("")     = not answered yet; treated like ASK_EACH_TIME.
+#   - Only TRUE facts. These are submitted as your answers to employers.
+#
+# How answers are used:
+#   - Code matches form questions to these keys with fixed rules. If a question is worded differently,
+#     Gemini may be asked WHICH KEY it means (it sees only the question and key names, never your values).
+#     Gemini never writes an answer, and is never used for the "sensitive" and "declarations" sections.
+#   - Every application is still shown to you for approval before anything is submitted.
+
+contact:
+  linkedin_url: ""              # https://www.linkedin.com/in/...
+  github_url: ""                # https://github.com/...
+  portfolio_url: ""             # personal site, if any; else leave empty
+  preferred_first_name: ""      # name you'd like used in interviews (e.g. "Garvit")
+  pronouns: ASK_EACH_TIME       # optional on most forms; e.g. "he/him", or keep ASK_EACH_TIME
+
+location:
+  current_city: ""              # e.g. "Pune"
+  current_country: ""           # e.g. "India"
+  willing_to_relocate: ""       # yes / no
+  relocation_note: ""           # optional short text, e.g. "Open to relocating anywhere; 30 days notice"
+  work_mode_preference: ""      # remote / hybrid / onsite / any
+  willing_to_work_onsite: ""    # yes / no  (for "Are you able to work from our X office N days a week?")
+  willing_to_travel: ""         # e.g. "Up to 25%" or "no"
+
+# Work authorization: may you work in this country WITHOUT employer visa sponsorship?
+# yes = authorized now with no sponsorship needed; no = would need sponsorship.
+# The system answers "Do you require sponsorship?" as the opposite of this value.
+work_authorization:
+  IN: ""      # India
+  US: ""      # United States
+  CA: ""      # Canada
+  GB: ""      # United Kingdom
+  IE: ""      # Ireland
+  DE: ""      # Germany
+  NL: ""      # Netherlands
+  PL: ""      # Poland
+  SG: ""      # Singapore
+  AE: ""      # United Arab Emirates
+  AU: ""      # Australia
+  other_countries: ""           # yes / no for any country not listed
+
+availability:
+  notice_period_days: ""        # e.g. 30
+  notice_negotiable: ""         # yes / no  (can you join earlier via buyout?)
+  earliest_start: ""            # short text, e.g. "30 days after offer acceptance"
+  currently_employed: ""        # yes / no
+
+compensation:
+  # Shown only when a form asks. Use what you are comfortable stating.
+  current_ctc_inr_lpa: ASK_EACH_TIME    # e.g. 14  (fixed + variable, lakhs per annum) or ASK_EACH_TIME
+  expected_ctc_inr_lpa: ""              # e.g. 20  (for India roles)
+  expected_comp_text_international: ASK_EACH_TIME  # e.g. "USD 60,000–75,000" for remote/overseas roles
+  comp_negotiable: ""                   # yes / no
+
+experience:
+  # Your own count. Must match the resume (Jun 2024–present full-time; internships separate).
+  total_years_professional: ""  # e.g. 2.5   (full-time only)
+  years_java: ""
+  years_spring_boot: ""
+  years_backend: ""
+  years_typescript_react: ""
+  years_python: ""
+  years_go: ""
+  years_kafka: ""
+  years_cloud: ""               # GCP/AWS/Azure, if any
+  people_management: ""         # yes / no
+
+education:
+  highest_degree: ""            # e.g. "B.Tech"
+  field_of_study: ""            # e.g. "Information Technology"
+  university: ""
+  graduation_year: ""           # e.g. 2024
+  gpa: ASK_EACH_TIME            # e.g. "8.5/10" or ASK_EACH_TIME
+  graduated: ""                 # yes / no
+
+history:
+  # "Have you previously worked at / consulted for <Company>?" -> yes only if the company is in this list.
+  # List EVERY employer, internship and consulting client you have had (resume ones are added automatically).
+  previous_employers_extra: []  # e.g. ["Some Consulting Client"]
+  employment_agreements_or_noncompete: ""   # yes / no  ("Are you subject to non-compete / post-employment restrictions?")
+  employment_agreements_detail: ""          # short text if yes, else empty
+  relatives_at_company: ASK_EACH_TIME       # company-specific; usually keep ASK_EACH_TIME
+  previously_applied_note: ASK_EACH_TIME    # the system will track this itself later
+
+sourcing:
+  how_did_you_hear: ""          # e.g. "Company careers page"
+  referral_name: ""             # leave empty unless someone referred you (asked per company later)
+
+interview:
+  needs_accommodations: ""      # "no", or short text of what you need
+  languages: ""                 # e.g. "English (professional), Hindi (native)"
+  over_18: ""                   # yes / no
+
+declarations:
+  # Legal statements. Default ASK_EACH_TIME = you tick them yourself in the approval preview.
+  # Set to "yes" only if you accept the system ticking them for you (you still approve each application).
+  privacy_notice_acknowledgement: ASK_EACH_TIME   # "I have read and agree to the privacy notice"
+  certify_information_accurate: ASK_EACH_TIME     # "I certify the information provided is true"
+  background_check_consent: ASK_EACH_TIME         # "Do you consent to a background check if offered?"
+  data_retention_future_roles: ASK_EACH_TIME      # "May we keep your data for future roles?"
+
+sensitive:
+  # Voluntary self-identification (mostly US/UK forms). It is always fine to decline.
+  # Suggested: "Decline to self-identify" (the system picks the closest decline option on each form).
+  gender: "Decline to self-identify"
+  race_ethnicity: "Decline to self-identify"
+  hispanic_latino: "Decline to self-identify"
+  veteran_status: "Decline to self-identify"
+  disability_status: "Decline to self-identify"
+  sexual_orientation: "Decline to self-identify"
+  transgender: "Decline to self-identify"
+  date_of_birth: ASK_EACH_TIME
+  nationality: ASK_EACH_TIME
+  criminal_record: ASK_EACH_TIME
+
+texts:
+  # Short reusable answers. Your words. Per-job tailored answers ("Why us?") are drafted later and
+  # always need your approval per application.
+  elevator_pitch: ""            # 2–3 sentences about you as an engineer
+  reason_for_change: ""         # 1–2 sentences, positive framing

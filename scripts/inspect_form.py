@@ -28,11 +28,17 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from career_agent.agents.llm import LLMGateway, VertexGeminiBackend
 from career_agent.browser.executor import FormExecutor
 from career_agent.browser.guard import GuardMode, NetworkGuard
 from career_agent.browser.launch import browser_session, guarded_context
+from career_agent.browser.llm_match import LlmKeyMatcher
 from career_agent.browser.mapping import AUTO_SOURCES, AnswerSource, FillPlan
+from career_agent.config import Settings
+from career_agent.domain.answers import AnswerBank, load_answer_bank
 from career_agent.domain.profile import load_profile
+from career_agent.domain.registry import load_registry
+from career_agent.persistence.memory import InMemoryStore
 
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {"job-boards.greenhouse.io", "job-boards.eu.greenhouse.io", "boards.greenhouse.io", "jobs.lever.co"}
@@ -74,7 +80,23 @@ def highlight_items(plan: FillPlan) -> list[list[str]]:
     ]
 
 
-async def inspect_one(url: str, headed: bool, country: str | None) -> dict[str, object]:
+def company_for(url: str) -> str | None:
+    """Company name from the registry by ATS tenant (first path segment), for 'worked at X before?' questions."""
+    tenant = urlsplit(url).path.strip("/").split("/")[0].lower()
+    for c in load_registry(ROOT / Settings().registry_path):
+        if (c.ats_tenant or "").lower() == tenant:
+            return c.name
+    return None
+
+
+def load_bank() -> AnswerBank | None:
+    path = ROOT / "config" / "private" / "answer_bank.yaml"
+    return load_answer_bank(path) if path.exists() else None
+
+
+async def inspect_one(
+    url: str, headed: bool, country: str | None, matcher: LlmKeyMatcher | None = None
+) -> dict[str, object]:
     profile_path = ROOT / "config" / "private" / "candidate_profile.yaml"
     if not profile_path.exists():
         profile_path = ROOT / "config" / "candidate_profile.example.yaml"
@@ -86,7 +108,18 @@ async def inspect_one(url: str, headed: bool, country: str | None) -> dict[str, 
         guarded_context(browser, guard) as ctx,
     ):
         page = await ctx.new_page()
-        ex = FormExecutor(page, guard, profile, None, None, country, date.today())
+        ex = FormExecutor(
+            page,
+            guard,
+            profile,
+            None,
+            None,
+            country,
+            date.today(),
+            bank=load_bank(),
+            company_name=company_for(url),
+            matcher=matcher,
+        )
         r = await ex.draft(url, fill=False)
         if headed and r.steps:
             await page.evaluate(_HIGHLIGHT, highlight_items(r.plan))
@@ -144,6 +177,11 @@ async def main() -> int:
     ap.add_argument("urls", nargs="+")
     ap.add_argument("--headed", action="store_true", help="show the browser window")
     ap.add_argument("--country", default=None, help="job country code for work-authorization mapping, e.g. IN")
+    ap.add_argument(
+        "--llm",
+        action="store_true",
+        help="ask Gemini which saved answer an unmatched required question means (key only, ~₹0.02)",
+    )
     args = ap.parse_args()
     if len(args.urls) > MAX_URLS:
         print(f"at most {MAX_URLS} URLs per run", file=sys.stderr)
@@ -155,10 +193,20 @@ async def main() -> int:
         return 2
     out = ROOT / "out" / "forms"
     out.mkdir(parents=True, exist_ok=True)
+    matcher = None
+    if args.llm:
+        project = Settings().gcp_project
+        if not project:
+            print("--llm needs CA_GCP_PROJECT in .env", file=sys.stderr)
+            return 2
+        matcher = LlmKeyMatcher(
+            LLMGateway(VertexGeminiBackend(project=project), InMemoryStore()), "gemini-3.5-flash-lite"
+        )
+    print("answer bank:", "loaded" if load_bank() else "not found (run scripts/answer_bank.py init)")
     for i, url in enumerate(urls):
         if i:
             await asyncio.sleep(3)
-        res = await inspect_one(url, args.headed, args.country)
+        res = await inspect_one(url, args.headed, args.country, matcher)
         show(res)
         slug = re.sub(r"[^a-z0-9]+", "-", urlsplit(url).path.lower()).strip("-")[:80]
         (out / f"{urlsplit(url).netloc}_{slug}.json").write_text(json.dumps(res, indent=2))

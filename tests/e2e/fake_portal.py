@@ -171,7 +171,13 @@ PAGES["/job/gh-style"] = _page(
             True,
         )
         + _combo("q_country", "What is your current country of residence?", ["Canada", "India", "Poland"], True)
-        + _combo("q_gender", "Gender", ["Decline to self-identify", "Female", "Male"], False),
+        + _combo("q_gender", "Gender", ["Decline to self-identify", "Female", "Male"], False)
+        + _combo(
+            "q_veteran",
+            "Veteran Status",
+            ["I am a protected veteran", "I am not a protected veteran", "I don't wish to answer"],
+            False,
+        ),
     )
     + _COMBO_JS,
 )
