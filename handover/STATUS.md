@@ -14,8 +14,13 @@ Details: `docs/research/M05_BROWSER_EXECUTOR.md`. Owner decision 2026-12-14: rea
 | Live tool | `scripts/inspect_form.py` (Greenhouse, Lever; Ashby excluded by robots.txt on `/api/`) |
 
 Tests (2026-12-14, cloud workspace): **428 passed, 15 skipped**; 19 browser tests on the fake portal; ruff, mypy --strict clean. 5 deliberate breaks of safety checks were each caught (one only after the dry-run test was strengthened). CI now installs Chromium.
-**Evidence class:** synthetic. Live: none yet; nothing typed into, uploaded to or sent to any real site.
+**Evidence class:** synthetic for fill/submit. **Live read-only (2026-12-14):** 4 postings inspected (2 closed GitLab jobs, 1 GitLab form, 1 Lever form with hCaptcha); 11 write attempts by the Lever page blocked; nothing typed or sent. 6 mapping/inspection defects found and fixed (see M05 doc).
 Next: owner runs the read-only inspection on 3–5 shortlisted postings; then mapping fixes from what real forms ask, then M06 (durable workflow, approvals, dashboard).
+
+## Answer bank (2026-12-14, `feature/answer-bank`)
+
+Owner asked for a questionnaire of standing answers. Delivered as a fill-in template (`config/answer_bank.template.yaml`) that the owner completes locally in git-ignored `config/private/answer_bank.yaml`, so personal and sensitive answers never pass through chat or Git. Deterministic rules map questions to keys; optional Gemini fallback returns a key only (never sees values, never used for sensitive/declaration questions). Runbook: `docs/runbooks/ANSWER_BANK.md`.
+Tests: 32 unit + 1 fake-portal e2e; 8 mutants caught (2 only after adding tests). Pending owner: fill the bank, run `check`, re-run the inspection.
 
 ## M04: authentication feasibility (`feature/m04-auth-email`)
 

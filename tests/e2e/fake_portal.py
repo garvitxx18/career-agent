@@ -117,6 +117,95 @@ box.addEventListener('input', () => { list.innerHTML=''; for (const c of all.fil
 }
 
 
+_COMBO_JS = """<script>
+for (const box of document.querySelectorAll('input[role=combobox][data-options]')) {
+  const list = document.getElementById(box.getAttribute('aria-controls'));
+  const opts = box.dataset.options.split('|');
+  box.addEventListener('input', () => {
+    list.innerHTML = '';
+    for (const c of opts.filter(x => x.toLowerCase().startsWith(box.value.toLowerCase()))) {
+      const li = document.createElement('li'); li.setAttribute('role', 'option'); li.textContent = c;
+      li.onclick = () => { box.value = c; list.style.display = 'none'; }; list.appendChild(li);
+    }
+    list.style.display = 'block';
+  });
+}
+</script>"""
+
+
+def _combo(fid: str, label: str, options: list[str], required: bool) -> str:
+    star = " *" if required else ""
+    req = ' aria-required="true"' if required else ""
+    return (
+        f'<div><label id="{fid}_lbl" for="{fid}">{label}{star}</label>'
+        f'<input id="{fid}" role="combobox" aria-labelledby="{fid}_lbl" aria-controls="{fid}_list"{req}'
+        f' autocomplete="off" data-options="{"|".join(options)}">'
+        f'<ul id="{fid}_list" role="listbox" style="display:none"></ul></div>'
+    )
+
+
+# Modelled on the structure observed on a Greenhouse hosted board form (2026-12-14): an upload whose input is
+# labelled by its "Attach" button, yes/no questions as comboboxes, a long agreements question.
+PAGES["/job/gh-style"] = _page(
+    "Backend Engineer - Greenco",
+    _form(
+        "/apply",
+        _CORE
+        + """
+<div class="file-upload"><div id="upload-label-resume" class="label">Resume/CV *</div>
+  <label class="btn">Attach<input id="resume" name="resume" type="file" style="position:absolute;width:1px;height:1px;opacity:0"></label></div>
+<div class="file-upload"><div id="upload-label-cover_letter" class="label">Cover Letter</div>
+  <label class="btn">Attach<input id="cover_letter" name="cover_letter" type="file" style="position:absolute;width:1px;height:1px;opacity:0"></label></div>
+"""
+        + _combo(
+            "q_agreements",
+            "Are you subject to any employment agreements and/or post-employment restrictions "
+            "(such as a non-compete) with your current employer?",
+            ["Yes", "No"],
+            True,
+        )
+        + _combo(
+            "q_sponsor",
+            "Will you now or in the future require sponsorship for a visa to remain in your country?",
+            ["Yes", "No"],
+            True,
+        )
+        + _combo("q_country", "What is your current country of residence?", ["Canada", "India", "Poland"], True)
+        + _combo("q_gender", "Gender", ["Decline to self-identify", "Female", "Male"], False)
+        + _combo(
+            "q_veteran",
+            "Veteran Status",
+            ["I am a protected veteran", "I am not a protected veteran", "I don't wish to answer"],
+            False,
+        ),
+    )
+    + _COMBO_JS,
+)
+
+# Modelled on a Lever apply page: captions wrap the input with a ✱ marker and widget/status text.
+PAGES["/job/lever-style"] = _page(
+    "fraud engineer - Leverco",
+    _form(
+        "/apply",
+        """
+<label><div class="application-label">Resume/CV <span class="required">✱</span></div>
+  <span class="btn">ATTACH RESUME/CV</span><input id="lv_resume" name="resume" type="file" style="opacity:0;width:1px">
+  <span class="status" style="display:none">Couldn't auto-read resume.</span></label>
+<label><div class="application-label">Full name<span class="required">✱</span></div><input name="name" required></label>
+<label><div class="application-label">Email<span class="required">✱</span></div><input name="email" type="email" required></label>
+<label><div class="application-label">Current location</div><input name="location">
+  <div class="dropdown" style="display:none">No location found. Try entering a different location</div></label>
+<label><div class="application-label">Current company</div><input name="org"></label>
+""",
+    ),
+)
+
+PAGES["/gh-board"] = _page(
+    "Jobs at Greenco",
+    '<label for="s">Search</label><input id="s">' + _combo("dept", "Department", ["Engineering"], False) + _COMBO_JS,
+)
+
+
 @dataclass
 class Submission:
     path: str
@@ -158,7 +247,9 @@ class FakePortal:
 
             def do_GET(self) -> None:
                 path = self.path.split("?")[0]
-                if path == "/job/redirect":
+                if path == "/job/closed":  # Greenhouse sends closed jobs to the board
+                    self._send(302, headers={"Location": "/gh-board?error=true"})
+                elif path == "/job/redirect":
                     self._send(302, headers={"Location": f"http://localhost:{portal.port}/job/simple"})
                 elif path in PAGES:
                     self._send(200, PAGES[path])

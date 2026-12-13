@@ -12,6 +12,7 @@ from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date, datetime
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from playwright.async_api import Error as PlaywrightError
 from playwright.async_api import Page
@@ -19,8 +20,17 @@ from playwright.async_api import TimeoutError as PlaywrightTimeout
 
 from career_agent.browser.guard import GuardMode, NetworkGuard
 from career_agent.browser.inspect import filled_state, inspect_form
-from career_agent.browser.mapping import AUTO_SOURCES, FieldPlan, FillPlan, build_plan
+from career_agent.browser.mapping import (
+    AUTO_SOURCES,
+    DECLINE_OPTION,
+    DECLINE_VALUE,
+    FieldPlan,
+    FillPlan,
+    KeyMatcher,
+    build_plan,
+)
 from career_agent.browser.schema import Blocker, FieldKind, FormSchema
+from career_agent.domain.answers import AnswerBank
 from career_agent.domain.enums import AdapterStatus
 from career_agent.domain.profile import CandidateProfile
 
@@ -66,7 +76,13 @@ class FormExecutor:
         resume_sha256: str | None,
         job_country: str | None,
         today: date,
+        bank: AnswerBank | None = None,
+        company_name: str | None = None,
+        matcher: KeyMatcher | None = None,
     ) -> None:
+        self._bank = bank
+        self._company = company_name
+        self._matcher = matcher
         self._page = page
         self._guard = guard
         self._profile = profile
@@ -77,6 +93,7 @@ class FormExecutor:
         self._planned: dict[str, FieldPlan] = {}
         self._last: FormSchema | None = None
         self._submitted = False
+        self._moved = False
 
     # --------------------------------------------------------------- draft
 
@@ -88,6 +105,7 @@ class FormExecutor:
         if not self._guard.check_page(self._page.url):
             await self._page.goto("about:blank")
             return None
+        self._moved = urlsplit(self._page.url).path.rstrip("/") != urlsplit(url).path.rstrip("/")
         await self._page.wait_for_load_state("networkidle", timeout=15_000)
         return await inspect_form(self._page)
 
@@ -110,7 +128,9 @@ class FormExecutor:
             if Blocker.LOGIN_REQUIRED in schema.blockers:
                 return DraftResult(AdapterStatus.AUTH_REQUIRED, self._plan(), steps, problems, "login_required")
             if Blocker.NO_FORM in schema.blockers or Blocker.IFRAME_FORM in schema.blockers:
-                return DraftResult(AdapterStatus.UNSUPPORTED, self._plan(), steps, problems, schema.blockers[0].lower())
+                closed = self._moved and Blocker.NO_FORM in schema.blockers
+                reason = "job_closed_or_moved" if closed else schema.blockers[0].lower()
+                return DraftResult(AdapterStatus.UNSUPPORTED, self._plan(), steps, problems, reason)
             if not fill:
                 break
             for _pass in range(MAX_REVEAL_PASSES):  # conditional fields appear after answers
@@ -148,7 +168,14 @@ class FormExecutor:
         fresh = [f for f in schema.fields if f.key not in self._planned]
         if fresh:
             part = build_plan(
-                schema.model_copy(update={"fields": fresh}), self._profile, self._country, self._today, self._resume_sha
+                schema.model_copy(update={"fields": fresh}),
+                self._profile,
+                self._country,
+                self._today,
+                self._resume_sha,
+                self._bank,
+                self._company,
+                self._matcher,
             )
             self._planned.update({p.key: p for p in part.fields})
 
@@ -197,6 +224,11 @@ class FormExecutor:
                 "e => e.tagName === 'INPUT'"
             ) else await self._page.keyboard.type(p.value or "")
             opt = self._page.get_by_role("option", name=p.value or "", exact=True)
+            if await opt.count() == 0 and DECLINE_VALUE.search(p.value or ""):
+                # "Decline to self-identify": open the full list and pick this form's decline wording
+                await loc.fill("", timeout=5_000)
+                await loc.press("ArrowDown")
+                opt = self._page.get_by_role("option", name=DECLINE_OPTION)
             if await opt.count() == 0:
                 await self._page.keyboard.press("Escape")
                 raise ValueError("combobox option not found")
