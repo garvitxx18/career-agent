@@ -217,20 +217,18 @@ def map_field(
             return plan(AnswerSource.PROFILE, value, rule)
 
     if _SPONSOR.search(f.label) or _AUTHORIZED.search(f.label):
-        auth = bank.authorized(job_country) if bank else None
-        if auth is None:
-            auth = profile.work_authorization.by_country.get(job_country or "") if job_country else None
-        if auth is None and job_country:
-            auth = profile.work_authorization.other_countries
+        # Owner rule (2026-12-14): authorized without sponsorship only in India, so a job anywhere else is
+        # "Yes, I will require sponsorship". The job's countries decide; unknown or mixed -> owner.
+        auths = {c: _authorized(c, profile, bank) for c in _countries(job_country)}
+        values = set(auths.values())
+        auth = values.pop() if len(values) == 1 else None
         yes_no = (
             f.kind in (FieldKind.RADIO, FieldKind.SELECT)
             and any(o.strip().lower().startswith(("yes", "no")) for o in f.options)
         ) or (f.kind is FieldKind.COMBOBOX and bool(_YES_NO_QUESTION.search(label)))  # options load on open
-        if auth is None or not yes_no:  # free-text visa questions ("which visa?") are the owner's call
-            return plan(
-                AnswerSource.MISSING if f.required else AnswerSource.SKIP_OPTIONAL,
-                rule="work_auth_unknown" if auth is None else "work_auth_freeform",
-            )
+        if auth is None or not yes_no:  # unknown/mixed countries, or free text ("which visa?"): owner decides
+            reason = "work_auth_freeform" if auth else ("work_auth_mixed" if len(auths) > 1 else "work_auth_unknown")
+            return plan(AnswerSource.MISSING if f.required else AnswerSource.SKIP_OPTIONAL, rule=reason)
         if _SPONSOR.search(f.label) and re.search(r"\b(require|need)", label):
             return plan(AnswerSource.WORK_AUTH, "No" if auth == "yes" else "Yes", "needs_sponsorship")
         if _AUTHORIZED.search(f.label):
@@ -255,6 +253,18 @@ def map_field(
             if matched:
                 return _bank_plan(plan, f, label, matched, bank.get(matched), unanswered, "llm")
     return plan(unanswered, rule="unmapped")
+
+
+def _countries(job_country: str | None) -> list[str]:
+    """`job_country` may list several codes ("CA,GB,PL") for multi-country postings."""
+    return sorted({c.strip().upper() for c in (job_country or "").split(",") if c.strip()})
+
+
+def _authorized(country: str, profile: CandidateProfile, bank: AnswerBank | None) -> str | None:
+    auth = bank.authorized(country) if bank else None
+    if auth is None:
+        auth = profile.work_authorization.by_country.get(country) or profile.work_authorization.other_countries
+    return auth
 
 
 def _bank_plan(

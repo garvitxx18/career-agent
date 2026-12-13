@@ -15,7 +15,11 @@ How answers are chosen for a form question, in order:
 3. Declarations (privacy notice, certification, background check, data retention): only if you set `yes`;
    default `ASK_EACH_TIME` means you tick them yourself.
 4. Profile facts (name, email, phone, links, current company/title, city, country, notice period).
-5. Work authorization by the job's country.
+5. Work authorization by the job's country. **Owner rule (2026-12-14):** sponsorship questions ("Will you now
+   or in the future require sponsorship…") are answered **Yes for any job outside India** and No for India,
+   following `work_authorization` (IN: yes, everything else: no). The job's countries come from its location in
+   the listing (e.g. "Remote, Canada; Remote, Poland" → CA, PL). If no country can be read (bare "Remote",
+   "EMEA"), or a posting mixes India with other countries, the question comes to you.
 6. Fixed rules mapping common questions to your keys (start date, salary, years of X, relocation, education,
    previous employment, how you heard, accommodations...). A yes/no question only ever gets yes/no.
 7. Optional (`--llm`): Gemini picks which KEY an unusual required question means. It sees the question and key
