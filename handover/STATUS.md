@@ -1,6 +1,21 @@
 # STATUS: Career Agent
 
-**Updated:** 2026-12-13 (Asia/Kolkata) · **Milestone:** M04 built and tested with mocks; live Gmail step waiting on owner setup · **Branches:** `main` (M00–M03 merged), `feature/m04-auth-email` (M04) · **Remote:** `garvitxx18/career-agent` (private)
+**Updated:** 2026-12-13 (Asia/Kolkata) · **Milestone:** M05 browser executor built and tested on a fake portal; live read-only inspection pending · **Branches:** `main` (M00–M03 merged), `feature/m05-browser` (M05) · **Remote:** `garvitxx18/career-agent` (private)
+
+## M05: browser / form executor (`feature/m05-browser`)
+
+Details: `docs/research/M05_BROWSER_EXECUTOR.md`. Owner decision 2026-12-14: real portals **read-only**; filling and submitting tested only on a local fake portal.
+
+| Delivered | Notes |
+|---|---|
+| Network guard | Dry run aborts every write request; submit writes only to the posting host while armed; landed-host check after redirects |
+| Inspector + mapping | Labels/kinds/required/options, no values; sensitive and declaration fields never auto-answered; work authorization only from owner-configured countries |
+| Executor | Multi-step, conditional fields, uploads, combobox, validation; submit bound to plan digest + expiry + kill switch; one attempt; `SUBMISSION_UNKNOWN` never retried |
+| Live tool | `scripts/inspect_form.py` (Greenhouse, Lever; Ashby excluded by robots.txt on `/api/`) |
+
+Tests (2026-12-14, cloud workspace): **428 passed, 15 skipped**; 19 browser tests on the fake portal; ruff, mypy --strict clean. 5 deliberate breaks of safety checks were each caught (one only after the dry-run test was strengthened). CI now installs Chromium.
+**Evidence class:** synthetic. Live: none yet; nothing typed into, uploaded to or sent to any real site.
+Next: owner runs the read-only inspection on 3–5 shortlisted postings; then mapping fixes from what real forms ask, then M06 (durable workflow, approvals, dashboard).
 
 ## M04: authentication feasibility (`feature/m04-auth-email`)
 
