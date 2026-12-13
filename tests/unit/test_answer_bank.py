@@ -74,7 +74,7 @@ def test_template_loads_and_defaults_are_safe() -> None:
     assert b.get("compensation.current_ctc_inr_lpa") is None  # ASK_EACH_TIME
     assert b.get("declarations.privacy_notice_acknowledgement") is None
     assert b.get("sensitive.gender") == "Decline to self-identify"
-    filled, total, missing = b.coverage()
+    _filled, total, missing = b.coverage()
     assert total > 50 and "contact.linkedin_url" in missing
 
 
