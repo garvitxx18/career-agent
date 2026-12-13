@@ -278,3 +278,35 @@ def test_cursor_not_advanced_when_processing_crashes() -> None:
     with pytest.raises(RuntimeError):
         ing.poll()
     assert store.get(CURSORS, "me@x.com") is None  # next poll re-reads; event dedupe keeps it idempotent
+
+
+@pytest.mark.parametrize("sender", ["no-reply@accounts.google.com", "CloudPlatform-noreply@google.com"])
+def test_own_account_notices_are_other_without_review(sender: str) -> None:
+    ev = classify(
+        msg("Security alert", "Thank you for your payment", sender=sender, name="Google"),
+        COMPANIES,
+        JOBS,
+        gateway=ExplodingGateway(),
+    )  # type: ignore[arg-type]
+    assert ev.kind is EmailKind.OTHER and ev.needs_review == () and ev.source == "rules"
+
+
+def test_google_verification_code_still_routed_to_broker() -> None:
+    ev = classify(
+        msg("Your verification code", "G-123456 is your code", sender="no-reply@accounts.google.com"), COMPANIES, JOBS
+    )
+    assert ev.kind is EmailKind.VERIFICATION
+
+
+def test_person_at_google_is_not_an_account_notice() -> None:
+    ev = classify(
+        msg(
+            "Opportunity at Google",
+            "I'm a recruiter, would you be open to a chat?",
+            sender="jane.recruiter@google.com",
+            name="Jane",
+        ),
+        COMPANIES,
+        JOBS,
+    )
+    assert ev.source != "rules" or ev.kind is not EmailKind.OTHER or ev.needs_review
