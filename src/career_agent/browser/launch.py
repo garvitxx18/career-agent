@@ -11,10 +11,10 @@ from playwright.async_api import Browser, BrowserContext, Playwright, async_play
 from career_agent.browser.guard import NetworkGuard
 
 
-async def launch_browser(pw: Playwright, headless: bool = True) -> Browser:
+async def launch_browser(pw: Playwright, headless: bool = True, slow_mo: float = 0) -> Browser:
     """Bundled Playwright Chromium, or a channel from CA_BROWSER_CHANNEL (e.g. 'chrome') if set."""
     channel = os.environ.get("CA_BROWSER_CHANNEL") or None
-    return await pw.chromium.launch(headless=headless, channel=channel)
+    return await pw.chromium.launch(headless=headless, channel=channel, slow_mo=slow_mo)
 
 
 @asynccontextmanager
@@ -36,9 +36,9 @@ async def guarded_context(
 
 
 @asynccontextmanager
-async def browser_session(headless: bool = True) -> AsyncIterator[Browser]:
+async def browser_session(headless: bool = True, slow_mo: float = 0) -> AsyncIterator[Browser]:
     async with async_playwright() as pw:
-        browser = await launch_browser(pw, headless=headless)
+        browser = await launch_browser(pw, headless=headless, slow_mo=slow_mo)
         try:
             yield browser
         finally:

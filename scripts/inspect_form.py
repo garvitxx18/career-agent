@@ -2,6 +2,10 @@
 
   uv run python scripts/inspect_form.py URL [URL ...] [--headed] [--country IN]
 
+--headed opens a visible window, slowed down, and outlines every detected question on the page:
+green = answered from your profile, orange = needs you, red = sensitive or consent (always you).
+The outline is drawn only in your browser window; nothing is sent. Press Enter to move on.
+
 What it does: opens each page in a fresh isolated browser, reads the form's labels, field types,
 required flags and options, and shows how each field would be answered (profile / owner / sensitive...).
 What it never does: type, select, tick, upload, click, sign in, or send anything. Every write request
@@ -27,7 +31,7 @@ from urllib.parse import urlsplit
 from career_agent.browser.executor import FormExecutor
 from career_agent.browser.guard import GuardMode, NetworkGuard
 from career_agent.browser.launch import browser_session, guarded_context
-from career_agent.browser.mapping import AUTO_SOURCES
+from career_agent.browser.mapping import AUTO_SOURCES, AnswerSource, FillPlan
 from career_agent.domain.profile import load_profile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,6 +50,30 @@ def normalize(url: str) -> str:
     return f"https://{parts.netloc.lower()}{path}{query}"
 
 
+_HIGHLIGHT = """
+(items) => { for (const [key, color, tag] of items) {
+  const els = document.querySelectorAll(key); if (!els.length) continue;
+  const box = els.length > 1 ? (els[0].closest('fieldset,[role=radiogroup],[role=group]') || els[0]) : els[0];
+  const target = (box.type === 'file' && box.closest('label,div')) || box;
+  target.style.outline = '3px solid ' + color; target.style.outlineOffset = '2px';
+  target.setAttribute('title', 'career-agent: ' + tag);
+} }
+"""
+_COLORS = {
+    AnswerSource.MANUAL_SENSITIVE: "#d32f2f",
+    AnswerSource.MANUAL_DECLARATION: "#d32f2f",
+    AnswerSource.MISSING: "#f57c00",
+    AnswerSource.SKIP_OPTIONAL: "#9e9e9e",
+}
+
+
+def highlight_items(plan: FillPlan) -> list[list[str]]:
+    return [
+        [p.key, "#2e7d32" if p.source in AUTO_SOURCES else _COLORS.get(p.source, "#9e9e9e"), p.source.value]
+        for p in plan.fields
+    ]
+
+
 async def inspect_one(url: str, headed: bool, country: str | None) -> dict[str, object]:
     profile_path = ROOT / "config" / "private" / "candidate_profile.yaml"
     if not profile_path.exists():
@@ -53,10 +81,20 @@ async def inspect_one(url: str, headed: bool, country: str | None) -> dict[str, 
     profile = load_profile(profile_path)
     host = urlsplit(url).netloc
     guard = NetworkGuard(frozenset({host}), GuardMode.READ_ONLY)
-    async with browser_session(headless=not headed) as browser, guarded_context(browser, guard) as ctx:
+    async with (
+        browser_session(headless=not headed, slow_mo=300 if headed else 0) as browser,
+        guarded_context(browser, guard) as ctx,
+    ):
         page = await ctx.new_page()
         ex = FormExecutor(page, guard, profile, None, None, country, date.today())
         r = await ex.draft(url, fill=False)
+        if headed and r.steps:
+            await page.evaluate(_HIGHLIGHT, highlight_items(r.plan))
+            await asyncio.to_thread(
+                input,
+                "\n  Browser open: green=profile, orange=you, red=sensitive/consent, "
+                "grey=optional. Press Enter to continue... ",
+            )
     by_key = {p.key: p for p in r.plan.fields}
     fields = [
         {
