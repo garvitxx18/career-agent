@@ -25,6 +25,7 @@ from urllib.parse import urlsplit
 from playwright.async_api import BrowserContext, Page, async_playwright
 from playwright.async_api import Error as PlaywrightError
 
+from career_agent.browser.consent import ConsentResult, decline_cookies, page_blocked
 from career_agent.browser.executor import CONFIRM_TEXT, fill_field
 from career_agent.browser.inspect import filled_state, inspect_form
 from career_agent.browser.mapping import AUTO_SOURCES, AnswerSource, build_plan
@@ -32,7 +33,7 @@ from career_agent.domain.answers import AnswerBank
 from career_agent.domain.profile import CandidateProfile
 
 _BANNER = r"""
-([filled, needYou, done]) => {
+([filled, needYou, done, note]) => {
   let b = document.getElementById('__career_agent_banner');
   if (!b) {
     b = document.createElement('div'); b.id = '__career_agent_banner';
@@ -42,8 +43,8 @@ _BANNER = r"""
     document.documentElement.appendChild(b);
   }
   b.textContent = done ? 'Career Agent: recorded as submitted. You can close this window.'
-    : 'Career Agent filled ' + filled + ' field(s). Orange = ' + needYou + ' for you. ' +
-      'Check everything, then you click Submit.';
+    : (note ? note + ' ' : '') + 'Career Agent filled ' + filled + ' field(s). Orange = ' + needYou +
+      ' for you. Check everything, then you click Submit.';
 }
 """
 _OUTLINE = r"""
@@ -56,6 +57,9 @@ _OUTLINE = r"""
 """
 
 
+MAX_TRIES = 3
+
+
 @dataclass
 class AssistedOutcome:
     status: str  # CONFIRMED | CLOSED_UNCONFIRMED | TIMED_OUT | STOPPED
@@ -64,6 +68,7 @@ class AssistedOutcome:
     pages_seen: int = 0
     left_for_owner: list[str] = field(default_factory=list)  # labels of required fields not filled by us
     fill_problems: list[str] = field(default_factory=list)
+    consent_declined: int = 0  # cookie banners answered with "reject / necessary only"
 
 
 def host_allowed(url: str, allowed: frozenset[str]) -> bool:
@@ -114,7 +119,9 @@ class AssistedSession:
         self._max = max_minutes
         self._linger = confirm_linger_seconds
         self._should_stop = should_stop
-        self._done: set[tuple[str, str]] = set()  # (label, selector) already handled once
+        self._done: set[tuple[str, str]] = set()  # (label, selector) filled successfully: never touched again
+        self._attempts: dict[tuple[str, str], int] = {}  # failed tries per field (retried while still empty)
+        self._consent_clicks: dict[str, int] = {}  # per page URL: at most 2 reject clicks
         self.outcome = AssistedOutcome("STOPPED")
         self.context: BrowserContext | None = None  # exposed for tests and for the dashboard to close
 
@@ -186,7 +193,7 @@ class AssistedSession:
 
     async def _after_confirmation(self, ctx: BrowserContext, page: Page) -> None:
         try:
-            await page.evaluate(_BANNER, [self.outcome.filled, 0, True])
+            await page.evaluate(_BANNER, [self.outcome.filled, 0, True, ""])
         except PlaywrightError:
             return
         loop = asyncio.get_running_loop()
@@ -195,8 +202,18 @@ class AssistedSession:
             await asyncio.sleep(1)
 
     async def _fill_page(self, page: Page) -> None:
+        note = await self._handle_consent(page)
         schema = await inspect_form(page)
         if not schema.fields:
+            if note:
+                await page.evaluate(_BANNER, [self.outcome.filled, 0, False, note])
+            return
+        if await page_blocked(page, [f.key for f in schema.fields]):
+            # A pop-up covers the form: wait (no attempts used up) and tell the owner what is in the way.
+            await page.evaluate(
+                _BANNER,
+                [self.outcome.filled, 0, False, note or "A pop-up is covering the form: close it and I'll continue."],
+            )
             return
         plan = build_plan(
             schema, self._profile, self._country, self._today, self._resume_sha, self._bank, self._company
@@ -207,16 +224,19 @@ class AssistedSession:
         for p in plan.fields:
             ident = (p.label, p.key)
             is_filled = bool(state.get(p.key, {}).get("filled"))
-            if p.source in AUTO_SOURCES and ident not in self._done and not is_filled:
-                self._done.add(ident)  # at most once: never fight the owner's edits
+            tries = self._attempts.get(ident, 0)
+            if p.source in AUTO_SOURCES and ident not in self._done and not is_filled and tries < MAX_TRIES:
                 try:
-                    await fill_field(page, p, self._resume)
+                    await fill_field(page, p, self._resume, timeout_ms=2_000)
+                    self._done.add(ident)  # filled once: anything the owner changes later is left alone
                     self.outcome.filled += 1
                     outlines.append([p.key, "#2e7d32"])
                 except (PlaywrightError, ValueError) as exc:
-                    self.outcome.fill_problems.append(f"{p.label[:60]}: {type(exc).__name__}")
+                    self._attempts[ident] = tries + 1  # retried on later passes while it stays empty
+                    if tries + 1 >= MAX_TRIES:
+                        self.outcome.fill_problems.append(f"{p.label[:60]}: {type(exc).__name__}")
                     outlines.append([p.key, "#f57c00"])
-            elif p.source not in AUTO_SOURCES and p.required and not is_filled:
+            elif not is_filled and (p.source not in AUTO_SOURCES or tries >= MAX_TRIES) and p.required:
                 need_you += 1
                 outlines.append(
                     [
@@ -230,4 +250,18 @@ class AssistedSession:
                     self.outcome.left_for_owner.append(p.label)
         if outlines:
             await page.evaluate(_OUTLINE, outlines)
-        await page.evaluate(_BANNER, [self.outcome.filled, need_you, False])
+        await page.evaluate(_BANNER, [self.outcome.filled, need_you, False, note])
+
+    async def _handle_consent(self, page: Page) -> str:
+        """Reject non-essential cookies when a banner offers it; never accept. Returns a note for the owner."""
+        clicks = self._consent_clicks.get(page.url, 0)
+        if clicks >= 2:
+            return ""
+        result = await decline_cookies(page)
+        if result is ConsentResult.DECLINED:
+            self._consent_clicks[page.url] = clicks + 1
+            self.outcome.consent_declined += 1
+            return ""
+        if result is ConsentResult.ACCEPT_ONLY:
+            return "Cookie banner offers only 'Accept': close it yourself (I never accept cookies for you)."
+        return ""

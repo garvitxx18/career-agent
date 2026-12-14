@@ -62,6 +62,7 @@ ignore = ["S101"]  # asserts are fine in tests
 "tests/**" = ["S105", "S106"]
 "tests/e2e/fake_portal.py" = ["E501", "S105", "S106"]  # inline synthetic HTML/JS
 "src/career_agent/browser/inspect.py" = ["E501"]  # fixed in-page JavaScript
+"src/career_agent/browser/consent.py" = ["E501"]  # fixed in-page JavaScript
 
 [tool.mypy]
 python_version = "3.12"

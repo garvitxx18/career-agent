@@ -171,3 +171,96 @@ def test_does_not_fill_after_leaving_the_site(portal: FakePortal, tmp_path: Path
 
     outcome, value = run(main())
     assert value == "" and outcome.filled == 0
+
+
+# ---------------------------------------------------------------- cookie banners and pop-ups
+
+
+async def _filled_values(page: Any) -> dict[str, Any]:
+    result: dict[str, Any] = await page.evaluate(
+        "() => ({consent: window.__consent, first: first_name.value, country: q_country.value})"
+    )
+    return result
+
+
+@pytest.mark.parametrize("path", ["/job/cookies-onetrust", "/job/cookies-generic"])
+def test_cookie_banner_rejected_never_accepted_then_form_filled(portal: FakePortal, tmp_path: Path, path: str) -> None:
+    s = session(portal, tmp_path, path, country="IN")
+
+    async def owner() -> dict[str, Any]:
+        page = await _page_when(s, path, "() => q_country.value === 'India'")
+        values = await _filled_values(page)
+        await page.close()
+        return values
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    outcome, values = run(main())
+    assert values == {"consent": "rejected", "first": "Example", "country": "India"}
+    assert outcome.consent_declined == 1
+
+
+def test_accept_only_banner_waits_for_owner_then_fills(portal: FakePortal, tmp_path: Path) -> None:
+    s = session(portal, tmp_path, "/job/cookies-accept-only", country="IN")
+
+    async def owner() -> dict[str, Any]:
+        page = await _page_when(
+            s, "/job/cookies-accept-only", "() => !!document.getElementById('__career_agent_banner')"
+        )
+        await asyncio.sleep(1.0)  # several watch cycles with the banner up
+        before = await _filled_values(page)
+        note = await page.evaluate("() => document.getElementById('__career_agent_banner').textContent")
+        await page.click("#ok")  # the owner decides to accept
+        await _page_when(s, "/job/cookies-accept-only", "() => q_country.value === 'India'")
+        after = await _filled_values(page)
+        await page.close()
+        return {"before": before, "note": note, "after": after}
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    outcome, seen = run(main())
+    assert seen["before"] == {"consent": None, "first": "", "country": ""}  # nothing clicked, no tries wasted
+    assert "never accept" in seen["note"]
+    assert seen["after"] == {"consent": "accepted", "first": "Example", "country": "India"}
+    assert outcome.consent_declined == 0 and outcome.fill_problems == []
+
+
+def test_other_popup_is_left_to_owner_and_form_filled_after(portal: FakePortal, tmp_path: Path) -> None:
+    s = session(portal, tmp_path, "/job/popup-alerts", country="IN")
+
+    async def owner() -> dict[str, Any]:
+        page = await _page_when(s, "/job/popup-alerts", "() => !!document.getElementById('__career_agent_banner')")
+        await asyncio.sleep(0.8)
+        still_open = await page.evaluate("() => !!document.getElementById('overlay')")
+        await page.click("#close-popup")
+        await _page_when(s, "/job/popup-alerts", "() => q_country.value === 'India'")
+        values = await _filled_values(page)
+        await page.close()
+        return {"still_open": still_open, **values}
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    _, seen = run(main())
+    assert seen["still_open"] is True  # not a cookie banner: the agent does not click it
+    assert seen["consent"] == "closed" and seen["country"] == "India"
+
+
+def test_field_the_owner_clears_is_not_refilled(portal: FakePortal, tmp_path: Path) -> None:
+    s = session(portal, tmp_path, "/wd/apply/1", country="IN")
+
+    async def owner() -> str:
+        p1 = await _page_when(s, "/wd/apply/1", "() => document.getElementById('input-4').value !== ''")
+        await p1.fill("#input-4", "")  # the owner removes the phone number on purpose
+        await asyncio.sleep(1.0)
+        value: str = await p1.evaluate("() => document.getElementById('input-4').value")
+        await p1.close()
+        return value
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    _, value = run(main())
+    assert value == ""
