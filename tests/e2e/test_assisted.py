@@ -132,7 +132,8 @@ def test_never_submits_and_respects_owner_edits(portal: FakePortal, tmp_path: Pa
     before = len(portal.submissions)
 
     async def owner() -> str:
-        p1 = await _page_when(s, "/wd/apply/1", "() => document.getElementById('input-1').value !== ''")
+        # wait until the window has finished its pass on this page (outlines are drawn at the end of a pass)
+        p1 = await _page_when(s, "/wd/apply/1", "() => document.getElementById('input-1').style.outlineColor !== ''")
         await p1.fill("#input-1", "Garv")  # owner changes a filled value
         await asyncio.sleep(1.0)  # several watch cycles
         value: str = await p1.evaluate("() => document.getElementById('input-1').value")
@@ -252,7 +253,7 @@ def test_field_the_owner_clears_is_not_refilled(portal: FakePortal, tmp_path: Pa
     s = session(portal, tmp_path, "/wd/apply/1", country="IN")
 
     async def owner() -> str:
-        p1 = await _page_when(s, "/wd/apply/1", "() => document.getElementById('input-4').value !== ''")
+        p1 = await _page_when(s, "/wd/apply/1", "() => document.getElementById('input-4').style.outlineColor !== ''")
         await p1.fill("#input-4", "")  # the owner removes the phone number on purpose
         await asyncio.sleep(1.0)
         value: str = await p1.evaluate("() => document.getElementById('input-4').value")
