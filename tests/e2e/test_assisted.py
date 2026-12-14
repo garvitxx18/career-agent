@@ -264,3 +264,35 @@ def test_field_the_owner_clears_is_not_refilled(portal: FakePortal, tmp_path: Pa
 
     _, value = run(main())
     assert value == ""
+
+
+def test_gemini_draft_fills_question_with_no_saved_answer(portal: FakePortal, tmp_path: Path) -> None:
+    from career_agent.browser.llm_answer import DraftedAnswer
+
+    asked: list[str] = []
+
+    def drafter(f: Any) -> DraftedAnswer | None:
+        asked.append(f.label)
+        return DraftedAnswer("I build Java and Kafka backend services.", ("F.1",)) if "interested" in f.label else None
+
+    s = session(portal, tmp_path, "/wd/apply/2", country="IN")
+    s._drafter = drafter
+
+    async def owner() -> dict[str, str]:
+        p2 = await _page_when(s, "/wd/apply/2", "() => document.getElementById('input-10').value !== ''")
+        seen = await p2.evaluate(
+            "() => ({why: document.getElementById('input-10').value,"
+            " outline: document.getElementById('input-10').style.outlineColor})"
+        )
+        await p2.close()
+        return seen
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    outcome, seen = run(main())
+    assert seen["why"] == "I build Java and Kafka backend services."
+    assert seen["outline"] == "rgb(37, 99, 235)"  # blue: drafted, owner reads it
+    assert outcome.drafted == ["Why are you interested in this role?"]
+    assert "Why are you interested in this role?" not in outcome.left_for_owner
+    assert all("sponsorship" not in a for a in asked)  # answered by the visa rule, never sent to the drafter

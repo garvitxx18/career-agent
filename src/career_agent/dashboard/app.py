@@ -108,7 +108,11 @@ def create_dashboard(
         elif view == "all":
             rows = [d for d in docs if d["gate"] != "SKIP"]
         else:
-            rows = [d for d in docs if d["matched"] and d.get("tier") in ("PRIORITY", "STANDARD", "REVIEW")]
+            rows = [
+                d
+                for d in docs
+                if d["matched"] and d["gate"] != "SKIP" and d.get("tier") in ("PRIORITY", "STANDARD", "REVIEW")
+            ]
         rows.sort(key=lambda d: (_TIER_ORDER.get(d.get("tier"), 4), -(d.get("score") or 0), d["title"]))
         tabs = (
             "<nav class=tabs><a href='/?view=top'>Top matches</a><a href='/?view=held'>Held for you "
@@ -242,6 +246,13 @@ def create_dashboard(
                 parts.append(
                     "<p class=muted>The browser window is open. Fill the orange fields, check everything, "
                     "then click Submit there. Reload this page afterwards.</p>"
+                )
+            drafted = sess.get("drafted") or []
+            if drafted:
+                parts.append(
+                    "<p>Answers Gemini drafted from your profile (check them in the form):</p><ul>"
+                    + "".join(f"<li>{_e(x)}</li>" for x in drafted)
+                    + "</ul>"
                 )
             left = sess.get("left_for_owner") or []
             if left:

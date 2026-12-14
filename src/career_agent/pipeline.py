@@ -102,7 +102,7 @@ def refresh(
                 except LLMError:
                     report.match_errors += 1
             elif existing and existing.get("matched"):
-                continue  # keep the earlier match summary; this run's budget is spent
+                continue  # still eligible; keep the earlier match summary (this run's budget is spent)
         save_summary(store, summary_doc(job, gate, match))
 
     # Jobs that closed since the last refresh: mark their summaries closed.

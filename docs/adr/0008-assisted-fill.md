@@ -28,3 +28,15 @@ AUTHORIZED_AUTO stays off and cannot be enabled from the dashboard.
 - `UNKNOWN` automation permission no longer blocks *filling in the owner's own window*; it still blocks any
   system submission (SUBMIT) and draft filling without the owner present (FILL_DRAFT).
 - Saved sign-ins (browser profiles) are credential-equivalent: stored under ~/.career-agent/browser-profiles (0700).
+
+## Amendment 2026-12-15 (owner)
+- Questions with no saved answer: Gemini drafts an answer from the owner's profile facts only (no contact
+  details sent), citing fact ids; text drafts must pass the resume truthfulness check (no new numbers, tools,
+  employers); option questions may only pick an offered option. Never used for sensitive questions,
+  declarations, work authorization/visa, salary, dates, counts of years, contact details, links, relocation,
+  location or previous-employment questions. Drafts are filled with a blue outline and listed on the
+  application page; the owner reads them before clicking Submit. `--no-gemini-answers` turns this off.
+- The Gemini "which saved answer is this?" matcher (key only) is on in the Apply window.
+- Resume: attached unchanged by default (config/private/resume.pdf if present, else the profile in its original
+  order). Per-job tailoring only with `--tailor-resume`.
+- Jobs requiring more than 3 years are skipped (owner profile: max_required_years: 3).

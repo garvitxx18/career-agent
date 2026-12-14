@@ -36,6 +36,7 @@ class AnswerSource(StrEnum):
     MANUAL_DECLARATION = "MANUAL_DECLARATION"
     MISSING = "MISSING"
     SKIP_OPTIONAL = "SKIP_OPTIONAL"
+    LLM_DRAFT = "LLM_DRAFT"  # Gemini answer from profile facts, filled for the owner to read (blue outline)
 
 
 AUTO_SOURCES = frozenset(

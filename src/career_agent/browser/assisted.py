@@ -28,7 +28,9 @@ from playwright.async_api import Error as PlaywrightError
 from career_agent.browser.consent import ConsentResult, decline_cookies, page_blocked
 from career_agent.browser.executor import CONFIRM_TEXT, fill_field
 from career_agent.browser.inspect import filled_state, inspect_form
-from career_agent.browser.mapping import AUTO_SOURCES, AnswerSource, build_plan
+from career_agent.browser.llm_answer import DraftedAnswer
+from career_agent.browser.mapping import AUTO_SOURCES, AnswerSource, FieldPlan, KeyMatcher, build_plan
+from career_agent.browser.schema import FormField
 from career_agent.domain.answers import AnswerBank
 from career_agent.domain.profile import CandidateProfile
 
@@ -43,8 +45,8 @@ _BANNER = r"""
     document.documentElement.appendChild(b);
   }
   b.textContent = done ? 'Career Agent: recorded as submitted. You can close this window.'
-    : (note ? note + ' ' : '') + 'Career Agent filled ' + filled + ' field(s). Orange = ' + needYou +
-      ' for you. Check everything, then you click Submit.';
+    : (note ? note + ' ' : '') + 'Career Agent filled ' + filled + ' field(s) (blue = drafted by Gemini from ' +
+      'your profile: read them). Orange = ' + needYou + ' for you. Check everything, then you click Submit.';
 }
 """
 _OUTLINE = r"""
@@ -69,6 +71,7 @@ class AssistedOutcome:
     left_for_owner: list[str] = field(default_factory=list)  # labels of required fields not filled by us
     fill_problems: list[str] = field(default_factory=list)
     consent_declined: int = 0  # cookie banners answered with "reject / necessary only"
+    drafted: list[str] = field(default_factory=list)  # labels Gemini answered from profile facts (owner checks)
 
 
 def host_allowed(url: str, allowed: frozenset[str]) -> bool:
@@ -103,7 +106,11 @@ class AssistedSession:
         max_minutes: float = 45,
         confirm_linger_seconds: float = 120,
         should_stop: Callable[[], bool] = lambda: False,
+        key_matcher: KeyMatcher | None = None,
+        drafter: Callable[[FormField], DraftedAnswer | None] | None = None,
     ) -> None:
+        self._key_matcher = key_matcher
+        self._drafter = drafter
         self.url = url
         self.allowed = allowed_hosts
         self._profile = profile
@@ -215,28 +222,41 @@ class AssistedSession:
                 [self.outcome.filled, 0, False, note or "A pop-up is covering the form: close it and I'll continue."],
             )
             return
-        plan = build_plan(
-            schema, self._profile, self._country, self._today, self._resume_sha, self._bank, self._company
+        plan = await asyncio.to_thread(
+            build_plan,
+            schema,
+            self._profile,
+            self._country,
+            self._today,
+            self._resume_sha,
+            self._bank,
+            self._company,
+            self._key_matcher,
         )
         state = {s["key"]: s for s in await filled_state(page, [f.key for f in schema.fields])}
         outlines: list[list[str]] = []
         need_you = 0
-        for p in plan.fields:
+        for planned in plan.fields:
+            p = await self._maybe_draft(planned, schema.field(planned.key))
             ident = (p.label, p.key)
             is_filled = bool(state.get(p.key, {}).get("filled"))
             tries = self._attempts.get(ident, 0)
-            if p.source in AUTO_SOURCES and ident not in self._done and not is_filled and tries < MAX_TRIES:
+            fillable = p.source in AUTO_SOURCES or p.source is AnswerSource.LLM_DRAFT
+            if fillable and ident not in self._done and not is_filled and tries < MAX_TRIES:
                 try:
                     await fill_field(page, p, self._resume, timeout_ms=2_000)
                     self._done.add(ident)  # filled once: anything the owner changes later is left alone
                     self.outcome.filled += 1
-                    outlines.append([p.key, "#2e7d32"])
+                    drafted = p.source is AnswerSource.LLM_DRAFT
+                    if drafted and p.label not in self.outcome.drafted:
+                        self.outcome.drafted.append(p.label)
+                    outlines.append([p.key, "#2563eb" if drafted else "#2e7d32"])
                 except (PlaywrightError, ValueError) as exc:
                     self._attempts[ident] = tries + 1  # retried on later passes while it stays empty
                     if tries + 1 >= MAX_TRIES:
                         self.outcome.fill_problems.append(f"{p.label[:60]}: {type(exc).__name__}")
                     outlines.append([p.key, "#f57c00"])
-            elif not is_filled and (p.source not in AUTO_SOURCES or tries >= MAX_TRIES) and p.required:
+            elif not is_filled and (not fillable or tries >= MAX_TRIES) and p.required:
                 need_you += 1
                 outlines.append(
                     [
@@ -251,6 +271,25 @@ class AssistedSession:
         if outlines:
             await page.evaluate(_OUTLINE, outlines)
         await page.evaluate(_BANNER, [self.outcome.filled, need_you, False, note])
+
+    async def _maybe_draft(self, p: FieldPlan, f: FormField | None) -> FieldPlan:
+        """No saved answer for a required question: ask Gemini for a facts-only draft (cached per question)."""
+        if self._drafter is None or f is None or p.source is not AnswerSource.MISSING or not p.required:
+            return p
+        if (p.label, p.key) in self._done:
+            return p
+        draft = await asyncio.to_thread(self._drafter, f)
+        if draft is None:
+            return p
+        return FieldPlan(
+            p.key,
+            p.label,
+            p.kind,
+            p.required,
+            AnswerSource.LLM_DRAFT,
+            draft.value,
+            "gemini:" + ",".join(draft.fact_ids),
+        )
 
     async def _handle_consent(self, page: Page) -> str:
         """Reject non-essential cookies when a banner offers it; never accept. Returns a note for the owner."""
