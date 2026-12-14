@@ -50,3 +50,10 @@ submit, sign-in/up, accept/consent, payment, social or download controls; links 
 navigates away from a page with form fields (e.g. sign-in). Greenhouse postings open the form URL first
 (`/embed/job_app?for=<board>&token=<id>`) and fall back to the posting page. Screenshots are not sent to the model:
 they would contain the owner's filled-in personal data.
+
+## Amendment 2026-12-15c: fills are pinned to the checked page
+CI caught a race: the site check happened, the page navigated to another site, then a fill ran on the new page.
+Fills now act on element handles taken after the site check (a handle belongs to one document, so a navigation
+makes the action fail instead of typing elsewhere), the site is re-checked before each field, and the pass stops
+at the first sign of a different site. Test: a page that jumps to another host on the first keystroke; the other
+page receives nothing (fails on the previous code 3/3).

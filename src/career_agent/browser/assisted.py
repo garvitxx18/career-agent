@@ -26,7 +26,7 @@ from playwright.async_api import BrowserContext, Page, async_playwright
 from playwright.async_api import Error as PlaywrightError
 
 from career_agent.browser.consent import ConsentResult, decline_cookies, page_blocked
-from career_agent.browser.executor import CONFIRM_TEXT, fill_field
+from career_agent.browser.executor import CONFIRM_TEXT, LeftAllowedSite, fill_field, host_allowed
 from career_agent.browser.inspect import filled_state, inspect_form
 from career_agent.browser.llm_answer import DraftedAnswer
 from career_agent.browser.mapping import AUTO_SOURCES, AnswerSource, FieldPlan, KeyMatcher, build_plan
@@ -86,11 +86,6 @@ class AssistedOutcome:
     consent_declined: int = 0  # cookie banners answered with "reject / necessary only"
     drafted: list[str] = field(default_factory=list)  # labels Gemini answered from profile facts (owner checks)
     navigation: list[str] = field(default_factory=list)  # how the window reached the form, e.g. "apply_button"
-
-
-def host_allowed(url: str, allowed: frozenset[str]) -> bool:
-    host = (urlsplit(url).hostname or "").lower()
-    return bool(host) and any(host == h or host.endswith("." + h) for h in allowed)
 
 
 def profile_dir(root: Path, url: str) -> Path:
@@ -268,13 +263,15 @@ class AssistedSession:
             fillable = p.source in AUTO_SOURCES or p.source is AnswerSource.LLM_DRAFT
             if fillable and ident not in self._done and not is_filled and tries < MAX_TRIES:
                 try:
-                    await fill_field(page, p, self._resume, timeout_ms=2_000)
+                    await fill_field(page, p, self._resume, timeout_ms=2_000, allowed=self.allowed)
                     self._done.add(ident)  # filled once: anything the owner changes later is left alone
                     self.outcome.filled += 1
                     drafted = p.source is AnswerSource.LLM_DRAFT
                     if drafted and p.label not in self.outcome.drafted:
                         self.outcome.drafted.append(p.label)
                     outlines.append([p.key, "#2563eb" if drafted else "#2e7d32"])
+                except LeftAllowedSite:
+                    return  # the page went to another site mid-pass: stop filling at once
                 except (PlaywrightError, ValueError) as exc:
                     self._attempts[ident] = tries + 1  # retried on later passes while it stays empty
                     if tries + 1 >= MAX_TRIES:

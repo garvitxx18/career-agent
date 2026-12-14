@@ -373,3 +373,22 @@ def test_embed_url_for_greenhouse_postings() -> None:
         "https://job-boards.greenhouse.io/coinbase/jobs/8165441",
     )
     assert embed_form_url("https://jobs.lever.co/cred/abc/apply") == ("https://jobs.lever.co/cred/abc/apply", None)
+
+
+def test_page_jumping_to_another_site_mid_fill_gets_nothing(portal: FakePortal, tmp_path: Path) -> None:
+    s = session(portal, tmp_path, "/job/race", country="IN")
+    s._max = 0.06
+
+    async def owner() -> dict[str, str]:
+        page = await _page_when(s, "localhost", "() => document.readyState === 'complete'")
+        await asyncio.sleep(1.5)  # several fill passes while on the other site
+        values: dict[str, str] = await page.evaluate(
+            "() => ({first: first_name.value, last: last_name.value, email: email.value, phone: phone.value})"
+        )
+        return values
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    _, values = run(main())
+    assert values == {"first": "", "last": "", "email": "", "phone": ""}

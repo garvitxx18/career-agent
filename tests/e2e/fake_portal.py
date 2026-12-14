@@ -389,6 +389,16 @@ class FakePortal:
                     self._send(302, headers={"Location": "/gh-board?error=true"})
                 elif path == "/job/redirect":
                     self._send(302, headers={"Location": f"http://localhost:{portal.port}/job/simple"})
+                elif path == "/job/race":  # typing in the first field sends the page to another site
+                    other = f"http://localhost:{portal.port}/job/simple"
+                    self._send(
+                        200,
+                        _page(
+                            "Engineer - Raceco",
+                            _form("/apply", _CORE)
+                            + f"<script>first_name.addEventListener('input', () => location.href = '{other}');</script>",
+                        ),
+                    )
                 elif path == "/co/job-offsite":
                     self._send(
                         200, _page("Engineer", f'<a href="http://localhost:{portal.port}/job/simple">Apply now</a>')
