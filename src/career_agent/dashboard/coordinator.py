@@ -191,6 +191,7 @@ class ApplyCoordinator:
             "pages_seen": outcome.pages_seen,
             "left_for_owner": outcome.left_for_owner[:30],
             "problems": outcome.fill_problems[:30],
+            "drafted": outcome.drafted[:30],
             "needs_owner_answer": outcome.status in ("CLOSED_UNCONFIRMED", "TIMED_OUT")
             or (outcome.status == "STOPPED" and outcome.pages_seen > 0),
         }

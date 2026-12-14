@@ -7,8 +7,10 @@ uv run python scripts/dashboard.py            # opens http://127.0.0.1:8765
 ```
 
 1. Top bar: **Switch to Assisted** (needed once). **Stop everything** pauses all applying immediately.
-2. Jobs → **Apply**: a tailored resume PDF is made (Gemini, ~₹1; `--baseline-resume` skips it), then a browser
-   window opens on the job's application page.
+2. Jobs → **Apply**: your resume is attached unchanged (put your own PDF at `config/private/resume.pdf`, else your
+   profile is rendered in its original order; `--tailor-resume` lets Gemini tailor it). A browser window opens on
+   the job's application page. Questions with no saved answer get a Gemini draft from your profile facts (blue
+   outline: read it); `--no-gemini-answers` turns that off.
 3. In the window: sign in or create the account yourself if the site asks (Workday does; the sign-in is saved for
    that site next time). The agent fills what it knows as each page appears; green outlines = filled by it,
    orange = yours, red = sensitive/consent. Cookie banners get "Reject all / necessary only" automatically (never
