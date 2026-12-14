@@ -21,7 +21,10 @@ class Settings(BaseSettings):
     model_tailor: str | None = None
     daily_token_budget: int = 400_000
     max_applications_per_day: int = 0
-    store: str = "memory"  # memory | firestore
+    store: str = "memory"  # memory | firestore | sqlite
+    state_db: Path = Path.home() / ".career-agent" / "state.db"  # local durable store (outside the repo)
+    browser_profiles: Path = Path.home() / ".career-agent" / "browser-profiles"  # saved sign-ins per site
+    artifacts_dir: Path = Path.home() / ".career-agent" / "artifacts"  # tailored resume PDFs
     registry_path: Path = Path("config/companies.registry.yaml")
     profile_path: Path = Path("config/private/candidate_profile.yaml")
     display_tz: str = "Asia/Kolkata"

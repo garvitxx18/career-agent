@@ -77,6 +77,17 @@ def evaluate(ctx: PolicyContext) -> Decision:
     # Everything below touches an external portal on the owner's behalf.
     if s.mode is Mode.DISCOVERY_ONLY:
         return _deny("mode_discovery_only")
+
+    if ctx.action is ExternalAction.ASSISTED_FILL:
+        # ADR-0008: the owner is present, watches every field and clicks Submit. Allowed on the posting's own
+        # site unless the company's automation permission is DENIED. Never a submission by the system.
+        if ctx.company is None:
+            return _deny("unknown_company")
+        if ctx.company.application_automation_permission is AutomationPermission.DENIED:
+            return _deny("automation_denied")
+        if not ctx.destination_host:
+            return _deny("destination_not_allowlisted")
+        return Decision(Verdict.ALLOW)
     if ctx.company is None:
         return _deny("unknown_company")
     if ctx.company.application_automation_permission is not AutomationPermission.VERIFIED_ALLOWED:

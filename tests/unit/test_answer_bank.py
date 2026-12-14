@@ -229,3 +229,10 @@ def test_previously_worked_here_is_yes_for_a_past_employer() -> None:
     past = PROFILE.roles[-1].employer
     p = ask("Have you previously worked for us?", FieldKind.SELECT, options=["Yes", "No"], company=past)
     assert (p.source, p.value) == (AnswerSource.APPROVED_ANSWER, "Yes")
+
+
+def test_password_fields_are_never_filled_even_with_a_matching_saved_answer() -> None:
+    risky = PROFILE.model_copy(update={"approved_answers": {"Password": "should-never-be-typed"}})
+    f = FormField(key="#pw", label="Password", kind=FieldKind.PASSWORD, required=True)
+    p = map_field(f, risky, "IN", TODAY, FILLED)
+    assert p.source is AnswerSource.MISSING and p.value is None

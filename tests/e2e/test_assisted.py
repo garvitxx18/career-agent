@@ -1,0 +1,173 @@
+"""Assisted apply window on the synthetic portal. The test plays the owner (clicks Next/Submit, edits, closes)."""
+
+from __future__ import annotations
+
+import asyncio
+import hashlib
+import os
+from datetime import date
+from pathlib import Path
+from typing import Any
+
+import pytest
+import yaml
+from playwright.async_api import Error as PlaywrightError
+
+from career_agent.browser.assisted import AssistedSession
+from career_agent.domain.answers import AnswerBank
+from career_agent.domain.profile import load_profile
+
+from .fake_portal import FakePortal
+
+ROOT = Path(__file__).resolve().parents[2]
+BASE = load_profile(ROOT / "tests" / "fixtures" / "profile_example.yaml")
+PROFILE = BASE.model_copy(
+    update={
+        "identity": BASE.identity.model_copy(update={"phone": "+91 90000 00000"}),
+        "work_authorization": BASE.work_authorization.model_copy(
+            update={"by_country": {"IN": "yes"}, "other_countries": "no"}
+        ),
+    }
+)
+_data = yaml.safe_load((ROOT / "config" / "answer_bank.template.yaml").read_text())
+_data["sourcing"]["how_did_you_hear"] = "Company careers page"
+BANK = AnswerBank.model_validate(_data)
+
+
+@pytest.fixture(scope="module")
+def portal() -> Any:
+    p = FakePortal().start()
+    yield p
+    p.stop()
+
+
+def session(
+    portal: FakePortal, tmp_path: Path, path: str, country: str | None = "CA", allowed: frozenset[str] | None = None
+) -> AssistedSession:
+    resume = tmp_path / "resume.pdf"
+    resume.write_bytes(b"%PDF-1.4\n% synthetic\n%%EOF\n")
+    return AssistedSession(
+        portal.base + path,
+        allowed or frozenset({portal.host}),
+        PROFILE,
+        BANK,
+        resume,
+        hashlib.sha256(resume.read_bytes()).hexdigest(),
+        country,
+        "Workco",
+        tmp_path / "profiles",
+        date(2026, 12, 14),
+        headless=True,
+        poll_seconds=0.2,
+        max_minutes=1,
+        confirm_linger_seconds=0,
+    )
+
+
+async def _page_when(s: AssistedSession, url_part: str, js_ready: str) -> Any:
+    for _ in range(150):
+        if s.context and s.context.pages:
+            page = s.context.pages[-1]
+            try:
+                if url_part in page.url and await page.evaluate(js_ready):
+                    return page
+            except PlaywrightError:
+                pass
+        await asyncio.sleep(0.1)
+    raise AssertionError(f"timed out waiting for {url_part}")
+
+
+def run(coro: Any) -> Any:
+    try:
+        return asyncio.run(coro)
+    except PlaywrightError as exc:
+        if os.environ.get("CI"):
+            raise
+        pytest.skip(f"no Chromium: {str(exc).splitlines()[0][:80]}")
+
+
+def test_workday_style_flow_owner_submits(portal: FakePortal, tmp_path: Path) -> None:
+    s = session(portal, tmp_path, "/wd/login")
+    before = len(portal.submissions)
+
+    async def owner() -> dict[str, Any]:
+        login = await _page_when(s, "/wd/login", "() => wd_email.value !== ''")
+        seen: dict[str, Any] = {"pw": await login.evaluate("() => wd_pw.value")}
+        await login.fill("#wd_pw", "owner-types-this")  # the owner signs in, not the agent
+        await login.click("#signin")
+        p1 = await _page_when(s, "/wd/apply/1", "() => wd_country.dataset.value === 'India'")
+        seen["p1"] = await p1.evaluate(
+            "() => [document.getElementById('input-1').value, document.getElementById('input-2').value,"
+            " document.getElementById('input-4').value]"
+        )
+        await p1.click("#next")
+        p2 = await _page_when(
+            s,
+            "/wd/apply/2",
+            "() => wd_sponsor.dataset.value && wd_resume.files.length === 1"
+            " && document.getElementById('input-9').value !== ''",
+        )
+        seen["sponsor"] = await p2.evaluate("() => wd_sponsor.dataset.value")
+        seen["source"] = await p2.evaluate("() => document.getElementById('input-9').value")
+        seen["subs_before_owner_click"] = len(portal.submissions)
+        await p2.fill("#input-10", "Owner's own answer")
+        await p2.click("text=Submit")
+        return seen
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    outcome, seen = run(main())
+    assert seen["pw"] == ""  # never types a password
+    assert seen["p1"] == ["Example", "Candidate", "+91 90000 00000"]
+    assert seen["sponsor"] == "Yes" and seen["source"] == "Company careers page"
+    assert seen["subs_before_owner_click"] == before  # nothing sent until the owner clicked Submit
+    assert outcome.status == "CONFIRMED" and "submitted" in outcome.evidence["phrase"].lower()
+    assert "Why are you interested in this role?" in outcome.left_for_owner
+    assert len(portal.submissions) == before + 1 and portal.submissions[-1].files["resume"]
+
+
+def test_never_submits_and_respects_owner_edits(portal: FakePortal, tmp_path: Path) -> None:
+    s = session(portal, tmp_path, "/wd/apply/1", country="IN")
+    before = len(portal.submissions)
+
+    async def owner() -> str:
+        p1 = await _page_when(s, "/wd/apply/1", "() => document.getElementById('input-1').value !== ''")
+        await p1.fill("#input-1", "Garv")  # owner changes a filled value
+        await asyncio.sleep(1.0)  # several watch cycles
+        value: str = await p1.evaluate("() => document.getElementById('input-1').value")
+        await p1.close()  # owner closes the window without submitting
+        return value
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    outcome, value = run(main())
+    assert value == "Garv"
+    assert outcome.status == "CLOSED_UNCONFIRMED"
+    assert len(portal.submissions) == before
+
+
+def test_does_not_fill_on_another_site(portal: FakePortal, tmp_path: Path) -> None:
+    other = frozenset({"jobs.example.com"})
+    s = session(portal, tmp_path, "/wd/apply/1", allowed=other)
+    outcome = run(s.run())
+    assert outcome.status == "STOPPED" and outcome.filled == 0
+
+
+def test_does_not_fill_after_leaving_the_site(portal: FakePortal, tmp_path: Path) -> None:
+    s = session(portal, tmp_path, "/wd/job")
+
+    async def owner() -> str:
+        page = await _page_when(s, "/wd/job", "() => true")
+        await page.goto(f"http://localhost:{portal.port}/wd/apply/1")  # a different host name
+        await asyncio.sleep(1.0)
+        v: str = await page.evaluate("() => document.getElementById('input-1').value")
+        await page.close()
+        return v
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    outcome, value = run(main())
+    assert value == "" and outcome.filled == 0
