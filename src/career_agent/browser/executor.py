@@ -265,15 +265,15 @@ class FormExecutor:
         )
 
 
-async def fill_field(page: Page, p: FieldPlan, resume: Path | None) -> None:
+async def fill_field(page: Page, p: FieldPlan, resume: Path | None, timeout_ms: int = 5_000) -> None:
     """Fill one planned field. Shared by the executor and the assisted window. Never clicks submit."""
     loc = page.locator(p.key)
     if p.kind is FieldKind.FILE:
         if resume is None:
             raise ValueError("no resume artifact")
-        await loc.set_input_files(str(resume), timeout=5_000)
+        await loc.set_input_files(str(resume), timeout=timeout_ms)
     elif p.kind is FieldKind.SELECT:
-        await loc.select_option(label=p.value, timeout=5_000)
+        await loc.select_option(label=p.value, timeout=timeout_ms)
     elif p.kind is FieldKind.RADIO:
         idx: int = await loc.evaluate_all(
             "(els, want) => els.findIndex(e => ((e.labels && e.labels[0] ? e.labels[0].textContent : e.value)"
@@ -282,14 +282,14 @@ async def fill_field(page: Page, p: FieldPlan, resume: Path | None) -> None:
         )
         if idx < 0:
             raise ValueError("radio option not found")
-        await loc.nth(idx).check(timeout=5_000)
+        await loc.nth(idx).check(timeout=timeout_ms)
     elif p.kind is FieldKind.CHECKBOX:
         if (p.value or "").lower() in ("yes", "true", "checked"):
-            await loc.first.check(timeout=5_000)
+            await loc.first.check(timeout=timeout_ms)
     elif p.kind is FieldKind.COMBOBOX:
-        await loc.click(timeout=5_000)
+        await loc.click(timeout=timeout_ms)
         if await loc.evaluate("e => e.tagName === 'INPUT'"):
-            await loc.fill(p.value or "", timeout=5_000)  # typing filters the list
+            await loc.fill(p.value or "", timeout=timeout_ms)  # typing filters the list
         # a button-style dropdown (Workday) just opens its list: nothing is typed into it
         opt = page.get_by_role("option", name=p.value or "", exact=True)
         if await opt.count() == 0 and p.value:
@@ -300,12 +300,14 @@ async def fill_field(page: Page, p: FieldPlan, resume: Path | None) -> None:
         if await opt.count() == 0 and DECLINE_VALUE.search(p.value or ""):
             # "Decline to self-identify": open the full list and pick this form's decline wording
             if await loc.evaluate("e => e.tagName === 'INPUT'"):
-                await loc.fill("", timeout=5_000)
+                await loc.fill("", timeout=timeout_ms)
                 await loc.press("ArrowDown")
             opt = page.get_by_role("option", name=DECLINE_OPTION)
         if await opt.count() == 0:
             await page.keyboard.press("Escape")
+            if await loc.evaluate("e => e.tagName === 'INPUT'"):
+                await loc.fill("", timeout=timeout_ms)  # leave no half-typed text behind
             raise ValueError("combobox option not found")
-        await opt.first.click(timeout=5_000)
+        await opt.first.click(timeout=timeout_ms)
     else:
-        await loc.fill(p.value or "", timeout=5_000)
+        await loc.fill(p.value or "", timeout=timeout_ms)

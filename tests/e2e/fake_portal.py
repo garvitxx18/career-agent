@@ -277,6 +277,57 @@ PAGES["/wd/apply/2"] = _page(
 PAGES["/wd/done"] = _page("Done - Workco", "<p>Congratulations! Your application has been submitted.</p>")
 
 
+# Consent banners and pop-ups seen on career sites: they cover the form until answered.
+_OVERLAY = (
+    "position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:9999;display:flex;align-items:flex-end;"
+    "justify-content:center"
+)
+
+
+def _consent_page(title: str, banner: str) -> str:
+    form = (
+        _form(
+            "/apply",
+            _CORE
+            + _combo("q_country", "What is your current country of residence?", ["Canada", "India", "Poland"], True),
+        )
+        + _COMBO_JS
+    )
+    script = """<script>window.__consent = null;
+for (const b of document.querySelectorAll('[data-choice]')) b.addEventListener('click', () => {
+  window.__consent = b.dataset.choice; document.getElementById('overlay').remove(); });</script>"""
+    return _page(title, form + banner + script)
+
+
+PAGES["/job/cookies-onetrust"] = _consent_page(
+    "Engineer - Trustco",
+    f"""
+<div id="overlay" class="onetrust-pc-dark-filter" style="{_OVERLAY}"><div id="onetrust-banner-sdk" style="background:#fff;padding:20px">
+<p>We use cookies to personalise content. See our privacy notice.</p>
+<button id="onetrust-accept-btn-handler" data-choice="accepted">Accept All Cookies</button>
+<button id="onetrust-reject-all-handler" data-choice="rejected">Reject All</button></div></div>""",
+)
+PAGES["/job/cookies-generic"] = _consent_page(
+    "Engineer - Genco",
+    f"""
+<div id="overlay" style="{_OVERLAY}"><div style="background:#fff;padding:20px"><p>This site uses cookies for analytics.</p>
+<a href="#" role="button" data-choice="accepted">Accept all</a>
+<a href="#" role="button" data-choice="rejected">Accept only necessary</a></div></div>""",
+)
+PAGES["/job/cookies-accept-only"] = _consent_page(
+    "Engineer - Okco",
+    f"""
+<div id="overlay" style="{_OVERLAY}"><div style="background:#fff;padding:20px"><p>We use cookies to run this site.</p>
+<button id="ok" data-choice="accepted">Accept</button></div></div>""",
+)
+PAGES["/job/popup-alerts"] = _consent_page(
+    "Engineer - Popco",
+    f"""
+<div id="overlay" style="{_OVERLAY}"><div style="background:#fff;padding:20px"><p>Get job alerts by email!</p>
+<button id="close-popup" data-choice="closed">No thanks</button></div></div>""",
+)
+
+
 @dataclass
 class Submission:
     path: str

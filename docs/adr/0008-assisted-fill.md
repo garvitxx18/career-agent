@@ -12,8 +12,12 @@ most details; the owner handles CAPTCHA, sign-in and new questions and clicks Su
 Add policy action `ASSISTED_FILL`, allowed when: not paused; mode is ASSISTED (switched by the owner in the
 dashboard); company known and its automation permission is not DENIED; destination is the posting's own site.
 The window is a visible, local browser with a saved profile per site. It:
-- fills only empty fields, each at most once, only on the posting's site; never overwrites the owner's input;
-- never clicks Submit/Next/any button, never types a password, never creates an account;
+- fills only empty fields, only on the posting's site; a field it filled is never touched again (owner edits and
+  deletions are left alone); a field that failed is retried up to 3 times while it stays empty;
+- waits, without using up retries, while a large pop-up covers the form, and says what is in the way;
+- never clicks Submit/Next/any button, never types a password, never creates an account. Single exception
+  (owner request 2026-12-14): on a cookie banner it clicks the privacy-preserving choice (reject / necessary only),
+  never Accept; a banner offering only Accept is left to the owner;
 - records SUBMISSION_CONFIRMED only from a confirmation page seen in the window, or the owner's "I submitted it";
 - after a window closes without confirmation, the owner must answer before the application can be reopened.
 
