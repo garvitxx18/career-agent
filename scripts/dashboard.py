@@ -29,6 +29,7 @@ from career_agent.agents.llm import LLMGateway, VertexGeminiBackend
 from career_agent.browser.assisted import AssistedSession
 from career_agent.browser.llm_answer import LlmAnswerDrafter
 from career_agent.browser.llm_match import LlmKeyMatcher
+from career_agent.browser.navigate import GeminiNavChooser
 from career_agent.config import Settings
 from career_agent.dashboard.app import create_dashboard
 from career_agent.dashboard.coordinator import ApplyCoordinator, job_countries
@@ -90,7 +91,9 @@ def main() -> int:
     def session_factory(
         url: str, allowed: frozenset[str], job: Job, company: Company, pdf: Path, sha: str
     ) -> AssistedSession:
-        key_matcher = drafter = None
+        key_matcher = drafter = nav = None
+        if gateway is not None:
+            nav = GeminiNavChooser(gateway, "gemini-3.5-flash-lite", job.title, company.name)
         if gateway is not None and not args.no_gemini_answers:
             key_matcher = LlmKeyMatcher(gateway, "gemini-3.5-flash-lite")
             drafter = LlmAnswerDrafter(
@@ -111,6 +114,7 @@ def main() -> int:
             should_stop=lambda: settings.get().paused,
             key_matcher=key_matcher,
             drafter=drafter,
+            nav_chooser=nav,
         )
 
     coordinator = ApplyCoordinator(store, apps, settings, job_for, companies, prepare_resume, session_factory)

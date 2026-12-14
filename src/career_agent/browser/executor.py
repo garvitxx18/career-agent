@@ -265,31 +265,60 @@ class FormExecutor:
         )
 
 
-async def fill_field(page: Page, p: FieldPlan, resume: Path | None, timeout_ms: int = 5_000) -> None:
-    """Fill one planned field. Shared by the executor and the assisted window. Never clicks submit."""
-    loc = page.locator(p.key)
+class LeftAllowedSite(Exception):
+    """The page moved to another site between the check and the fill: nothing was typed there."""
+
+
+def host_allowed(url: str, allowed: frozenset[str]) -> bool:
+    host = (urlsplit(url).hostname or "").lower()
+    return bool(host) and any(host == h or host.endswith("." + h) for h in allowed)
+
+
+async def fill_field(
+    page: Page, p: FieldPlan, resume: Path | None, timeout_ms: int = 5_000, allowed: frozenset[str] | None = None
+) -> None:
+    """Fill one planned field. Shared by the executor and the assisted window. Never clicks submit.
+
+    Works on element handles taken after the site check: a handle belongs to that one document, so if the page
+    navigates away (even to another site) mid-fill, the action fails instead of typing into the new page.
+    """
+
+    def check_site() -> None:
+        if allowed is not None and not host_allowed(page.url, allowed):
+            raise LeftAllowedSite(urlsplit(page.url).hostname or "")
+
+    check_site()
+    handles = await page.locator(p.key).element_handles()
+    if not handles:
+        raise ValueError("field not found")
+    check_site()  # the handles now pin this document
+    h = handles[0]
     if p.kind is FieldKind.FILE:
         if resume is None:
             raise ValueError("no resume artifact")
-        await loc.set_input_files(str(resume), timeout=timeout_ms)
+        await h.set_input_files(str(resume), timeout=timeout_ms)
     elif p.kind is FieldKind.SELECT:
-        await loc.select_option(label=p.value, timeout=timeout_ms)
+        await h.select_option(label=p.value, timeout=timeout_ms)
     elif p.kind is FieldKind.RADIO:
-        idx: int = await loc.evaluate_all(
-            "(els, want) => els.findIndex(e => ((e.labels && e.labels[0] ? e.labels[0].textContent : e.value)"
-            " || '').replace(/\\s+/g,' ').trim().toLowerCase() === want.toLowerCase())",
-            p.value,
-        )
-        if idx < 0:
+        want = (p.value or "").strip().lower()
+        for rh in handles:
+            text: str = await rh.evaluate(
+                "e => ((e.labels && e.labels[0] ? e.labels[0].textContent : e.value) || '')"
+                ".replace(/\\s+/g, ' ').trim().toLowerCase()"
+            )
+            if text == want:
+                await rh.check(timeout=timeout_ms)
+                break
+        else:
             raise ValueError("radio option not found")
-        await loc.nth(idx).check(timeout=timeout_ms)
     elif p.kind is FieldKind.CHECKBOX:
         if (p.value or "").lower() in ("yes", "true", "checked"):
-            await loc.first.check(timeout=timeout_ms)
+            await h.check(timeout=timeout_ms)
     elif p.kind is FieldKind.COMBOBOX:
-        await loc.click(timeout=timeout_ms)
-        if await loc.evaluate("e => e.tagName === 'INPUT'"):
-            await loc.fill(p.value or "", timeout=timeout_ms)  # typing filters the list
+        is_input = await h.evaluate("e => e.tagName === 'INPUT'")
+        await h.click(timeout=timeout_ms)
+        if is_input:
+            await h.fill(p.value or "", timeout=timeout_ms)  # typing filters the list
         # a button-style dropdown (Workday) just opens its list: nothing is typed into it
         opt = page.get_by_role("option", name=p.value or "", exact=True)
         if await opt.count() == 0 and p.value:
@@ -299,15 +328,19 @@ async def fill_field(page: Page, p: FieldPlan, resume: Path | None, timeout_ms: 
                 opt = page.get_by_role("option", name=p.value, exact=True)
         if await opt.count() == 0 and DECLINE_VALUE.search(p.value or ""):
             # "Decline to self-identify": open the full list and pick this form's decline wording
-            if await loc.evaluate("e => e.tagName === 'INPUT'"):
-                await loc.fill("", timeout=timeout_ms)
-                await loc.press("ArrowDown")
+            if is_input:
+                await h.fill("", timeout=timeout_ms)
+                await h.press("ArrowDown")
             opt = page.get_by_role("option", name=DECLINE_OPTION)
         if await opt.count() == 0:
             await page.keyboard.press("Escape")
-            if await loc.evaluate("e => e.tagName === 'INPUT'"):
-                await loc.fill("", timeout=timeout_ms)  # leave no half-typed text behind
+            if is_input:
+                await h.fill("", timeout=timeout_ms)  # leave no half-typed text behind
             raise ValueError("combobox option not found")
-        await opt.first.click(timeout=timeout_ms)
+        option = await opt.first.element_handle(timeout=timeout_ms)
+        check_site()
+        if not await h.evaluate("(e, o) => e.ownerDocument === o.ownerDocument", option):
+            raise LeftAllowedSite("option_on_another_page")
+        await option.click(timeout=timeout_ms)
     else:
-        await loc.fill(p.value or "", timeout=timeout_ms)
+        await h.fill(p.value or "", timeout=timeout_ms)
