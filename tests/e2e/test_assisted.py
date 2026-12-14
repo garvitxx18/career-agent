@@ -296,3 +296,80 @@ def test_gemini_draft_fills_question_with_no_saved_answer(portal: FakePortal, tm
     assert outcome.drafted == ["Why are you interested in this role?"]
     assert "Why are you interested in this role?" not in outcome.left_for_owner
     assert all("sponsorship" not in a for a in asked)  # answered by the visa rule, never sent to the drafter
+
+
+# ---------------------------------------------------------------- reaching the form from a company page
+
+
+def _wait_filled(path: str) -> str:
+    return "() => { const f = document.getElementById('first_name'); return !!f && f.value !== ''; }"
+
+
+def test_apply_button_then_embedded_form(portal: FakePortal, tmp_path: Path) -> None:
+    s = session(portal, tmp_path, "/co/job", country="IN")
+
+    async def owner() -> str:
+        page = await _page_when(s, "/job/simple", _wait_filled("/job/simple"))
+        v: str = await page.evaluate("() => first_name.value")
+        await page.close()
+        return v
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    outcome, value = run(main())
+    assert value == "Example" and outcome.navigation == ["apply_button", "embedded_form"]
+
+
+def test_gemini_picks_odd_apply_link_but_decoys_are_refused(portal: FakePortal, tmp_path: Path) -> None:
+    picks: list[list[str]] = []
+
+    def chooser(items: list[dict[str, Any]]) -> int | None:
+        picks.append([it["text"] for it in items])
+        return next(it["i"] for it in items if it["text"].startswith("Join us"))
+
+    s = session(portal, tmp_path, "/co/job-odd", country="IN")
+    s._nav_chooser = chooser
+
+    async def owner() -> str:
+        page = await _page_when(s, "/job/simple", _wait_filled("/job/simple"))
+        v: str = await page.evaluate("() => first_name.value")
+        await page.close()
+        return v
+
+    async def main() -> tuple[Any, Any]:
+        return await asyncio.gather(s.run(), owner())
+
+    outcome, value = run(main())
+    assert value == "Example" and outcome.navigation == ["gemini"]
+    assert "Sign in" not in picks[0] and "Get started" in picks[0]  # forbidden controls are never even offered
+
+
+def test_model_choice_of_a_forbidden_control_is_refused(portal: FakePortal, tmp_path: Path) -> None:
+    s = session(portal, tmp_path, "/co/job-odd", country="IN")
+    s._nav_chooser = lambda items: 0  # would be "Sign in" if it were offered; index 0 is filtered out
+    s._max = 0.05  # 3 seconds
+
+    async def main() -> Any:
+        return await s.run()
+
+    outcome = run(main())
+    assert outcome.navigation == [] and outcome.filled == 0
+
+
+def test_apply_link_to_another_site_is_not_followed(portal: FakePortal, tmp_path: Path) -> None:
+    s = session(portal, tmp_path, "/co/job-offsite", country="IN")
+    s._max = 0.05
+
+    outcome = run(s.run())
+    assert outcome.navigation == [] and outcome.filled == 0
+
+
+def test_embed_url_for_greenhouse_postings() -> None:
+    from career_agent.browser.assisted import embed_form_url
+
+    assert embed_form_url("https://job-boards.greenhouse.io/coinbase/jobs/8165441") == (
+        "https://job-boards.greenhouse.io/embed/job_app?for=coinbase&token=8165441",
+        "https://job-boards.greenhouse.io/coinbase/jobs/8165441",
+    )
+    assert embed_form_url("https://jobs.lever.co/cred/abc/apply") == ("https://jobs.lever.co/cred/abc/apply", None)

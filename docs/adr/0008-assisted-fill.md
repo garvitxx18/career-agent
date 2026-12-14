@@ -40,3 +40,13 @@ AUTHORIZED_AUTO stays off and cannot be enabled from the dashboard.
 - Resume: attached unchanged by default (config/private/resume.pdf if present, else the profile in its original
   order). Per-job tailoring only with `--tailor-resume`.
 - Jobs requiring more than 3 years are skipped (owner profile: max_required_years: 3).
+
+## Amendment 2026-12-15b (owner): reaching the form
+When the window lands on a job page rather than the form (e.g. coinbase.com careers pages), it takes at most 3
+validated steps: (1) open an embedded form whose source is on an allowed host; (2) click a plainly labelled
+"Apply" control; (3) ask Gemini which visible control leads to the application. The model sees only control
+labels and link destinations (no field values, no screenshots); code re-checks its pick: never form buttons,
+submit, sign-in/up, accept/consent, payment, social or download controls; links only to allowed hosts. It never
+navigates away from a page with form fields (e.g. sign-in). Greenhouse postings open the form URL first
+(`/embed/job_app?for=<board>&token=<id>`) and fall back to the posting page. Screenshots are not sent to the model:
+they would contain the owner's filled-in personal data.

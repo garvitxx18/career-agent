@@ -30,7 +30,8 @@ from career_agent.browser.executor import CONFIRM_TEXT, fill_field
 from career_agent.browser.inspect import filled_state, inspect_form
 from career_agent.browser.llm_answer import DraftedAnswer
 from career_agent.browser.mapping import AUTO_SOURCES, AnswerSource, FieldPlan, KeyMatcher, build_plan
-from career_agent.browser.schema import FormField
+from career_agent.browser.navigate import Chooser, find_route, take_step
+from career_agent.browser.schema import Blocker, FieldKind, FormField
 from career_agent.domain.answers import AnswerBank
 from career_agent.domain.profile import CandidateProfile
 
@@ -60,6 +61,18 @@ _OUTLINE = r"""
 
 
 MAX_TRIES = 3
+_FORM_LABEL = re.compile(r"name|e ?mail|resume|\bcv\b|phone", re.I)
+MAX_NAV_STEPS = 3  # clicks/redirects the window may make to reach the form
+_GH_POSTING = re.compile(r"^https://(job-boards(?:\.eu)?\.greenhouse\.io)/([^/?#]+)/jobs/(\d+)")
+
+
+def embed_form_url(url: str) -> tuple[str, str | None]:
+    """Greenhouse postings: open the application form itself first (fallback: the posting page)."""
+    m = _GH_POSTING.match(url)
+    if not m:
+        return url, None
+    host, tenant, job_id = m.groups()
+    return f"https://{host}/embed/job_app?for={tenant}&token={job_id}", url
 
 
 @dataclass
@@ -72,6 +85,7 @@ class AssistedOutcome:
     fill_problems: list[str] = field(default_factory=list)
     consent_declined: int = 0  # cookie banners answered with "reject / necessary only"
     drafted: list[str] = field(default_factory=list)  # labels Gemini answered from profile facts (owner checks)
+    navigation: list[str] = field(default_factory=list)  # how the window reached the form, e.g. "apply_button"
 
 
 def host_allowed(url: str, allowed: frozenset[str]) -> bool:
@@ -108,7 +122,12 @@ class AssistedSession:
         should_stop: Callable[[], bool] = lambda: False,
         key_matcher: KeyMatcher | None = None,
         drafter: Callable[[FormField], DraftedAnswer | None] | None = None,
+        nav_chooser: Chooser | None = None,
     ) -> None:
+        self._nav_chooser = nav_chooser
+        self._nav_steps = 0
+        self._no_form_seen: dict[str, int] = {}
+        self._fallback_url: str | None = None
         self._key_matcher = key_matcher
         self._drafter = drafter
         self.url = url
@@ -150,7 +169,8 @@ class AssistedSession:
             self.context = ctx
             try:
                 page = ctx.pages[0] if ctx.pages else await ctx.new_page()
-                await page.goto(self.url, wait_until="domcontentloaded", timeout=45_000)
+                start, self._fallback_url = embed_form_url(self.url)
+                await page.goto(start, wait_until="domcontentloaded", timeout=45_000)
                 await self._watch(ctx)
             finally:
                 try:
@@ -211,8 +231,12 @@ class AssistedSession:
     async def _fill_page(self, page: Page) -> None:
         note = await self._handle_consent(page)
         schema = await inspect_form(page)
-        if not schema.fields:
-            if note:
+        form_like = any(
+            f.required or _FORM_LABEL.search(f.label) or f.kind is FieldKind.PASSWORD for f in schema.fields
+        )
+        if Blocker.IFRAME_FORM in schema.blockers or not form_like:  # a job page, not the form (or sign-in)
+            moved = await self._navigate(page)
+            if not moved and note:
                 await page.evaluate(_BANNER, [self.outcome.filled, 0, False, note])
             return
         if await page_blocked(page, [f.key for f in schema.fields]):
@@ -271,6 +295,30 @@ class AssistedSession:
         if outlines:
             await page.evaluate(_OUTLINE, outlines)
         await page.evaluate(_BANNER, [self.outcome.filled, need_you, False, note])
+
+    async def _navigate(self, page: Page) -> bool:
+        """No form here: after two quiet passes, take one validated step towards the application form."""
+        seen = self._no_form_seen.get(page.url, 0) + 1
+        self._no_form_seen[page.url] = seen
+        if seen < 2 or self._nav_steps >= MAX_NAV_STEPS or await page_blocked(page, []):
+            return False
+        if self._fallback_url and page.url.split("#")[0] != self._fallback_url and "embed/job_app" in page.url:
+            target, self._fallback_url = self._fallback_url, None
+            self._nav_steps += 1
+            self.outcome.navigation.append("posting_page")
+            await page.goto(target, wait_until="domcontentloaded", timeout=30_000)
+            return True
+        step = await find_route(page, self.allowed, self._nav_chooser)
+        if step is None:
+            await page.evaluate(
+                _BANNER,
+                [self.outcome.filled, 0, False, "I can't see the application form here: open it and I'll fill it."],
+            )
+            return False
+        self._nav_steps += 1
+        self.outcome.navigation.append(step.via)
+        await take_step(page, step)
+        return True
 
     async def _maybe_draft(self, p: FieldPlan, f: FormField | None) -> FieldPlan:
         """No saved answer for a required question: ask Gemini for a facts-only draft (cached per question)."""

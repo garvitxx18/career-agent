@@ -59,7 +59,7 @@ def _form(action: str, inner: str) -> str:
     )
 
 
-PAGES: dict[str, str] = {
+PAGES: dict[str, str | None] = {
     "/job/simple": _page("Backend Engineer - Fakeco", _form("/apply", _CORE + _REST)),
     "/job/slow": _page("Backend Engineer - Slowco", _form("/apply-slow", _CORE + _REST)),
     "/job/multistep": _page(
@@ -328,6 +328,22 @@ PAGES["/job/popup-alerts"] = _consent_page(
 )
 
 
+# Company career pages that sit in front of the real form (like coinbase.com/careers/positions/...).
+_NAV = '<nav><a href="/co/signin">Sign in</a> <a href="/co/start">Get started</a> <a href="/co/jobs">Back to jobs</a></nav>'
+PAGES["/co/job"] = _page(
+    "Software Engineer, Security Platform",
+    _NAV + '<p>Remote - India</p><a class="btn" href="/co/apply">Apply now</a><p>We build the future of finance.</p>',
+)
+PAGES["/co/apply"] = _page("Apply - Coco", '<iframe src="/job/simple?embedded=1" width="900" height="900"></iframe>')
+PAGES["/co/job-odd"] = _page("Software Engineer", _NAV + '<a href="/job/simple">Join us for this role &rarr;</a>')
+PAGES["/co/signin"] = _page(
+    "Sign in",
+    '<label for="si_email">Email</label><input id="si_email" type="email">'
+    '<label for="si_pw">Password</label><input id="si_pw" type="password">',
+)
+PAGES["/co/job-offsite"] = None  # built at request time (needs the port)
+
+
 @dataclass
 class Submission:
     path: str
@@ -373,8 +389,12 @@ class FakePortal:
                     self._send(302, headers={"Location": "/gh-board?error=true"})
                 elif path == "/job/redirect":
                     self._send(302, headers={"Location": f"http://localhost:{portal.port}/job/simple"})
+                elif path == "/co/job-offsite":
+                    self._send(
+                        200, _page("Engineer", f'<a href="http://localhost:{portal.port}/job/simple">Apply now</a>')
+                    )
                 elif path in PAGES:
-                    self._send(200, PAGES[path])
+                    self._send(200, PAGES[path] or "")
                 else:
                     self._send(404, "not found")
 
