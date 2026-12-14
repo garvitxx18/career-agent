@@ -36,8 +36,12 @@ def _firestore_store():
     return FirestoreStore(firestore.Client(project=f"demo-test-{uuid.uuid4().hex[:8]}"))
 
 
-@pytest.fixture(params=["memory", pytest.param("firestore", marks=pytest.mark.firestore)])
+@pytest.fixture(params=["memory", "sqlite", pytest.param("firestore", marks=pytest.mark.firestore)])
 def store(request):
+    if request.param == "sqlite":
+        from career_agent.persistence.sqlite import SqliteStore
+
+        return SqliteStore(request.getfixturevalue("tmp_path") / "state.db")
     return InMemoryStore() if request.param == "memory" else _firestore_store()
 
 

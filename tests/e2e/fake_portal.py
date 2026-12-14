@@ -208,6 +208,75 @@ PAGES["/gh-board"] = _page(
 )
 
 
+# Modelled on a Workday-style candidate flow: sign-in page, then multi-step pages reached with Next,
+# labels with <abbr>*</abbr>, and button dropdowns (aria-haspopup="listbox") showing "Select One".
+_WD_LISTBOX_JS = """<script>
+for (const b of document.querySelectorAll('button[aria-haspopup=listbox]')) {
+  const list = document.getElementById(b.getAttribute('aria-controls'));
+  b.addEventListener('click', () => { list.hidden = !list.hidden; });
+  for (const li of list.querySelectorAll('[role=option]')) li.addEventListener('click', () => {
+    b.textContent = li.textContent; b.setAttribute('data-value', li.textContent); list.hidden = true;
+    const h = document.getElementById(b.id + '_value'); if (h) h.value = li.textContent;
+  });
+}
+</script>"""
+
+
+def _wd_listbox(fid: str, label: str, options: list[str], required: bool) -> str:
+    star = "<abbr>*</abbr>" if required else ""
+    opts = "".join(f'<li role="option">{o}</li>' for o in options)
+    return (
+        f'<div><label id="{fid}_lbl">{label}{star}</label>'
+        f'<button type="button" id="{fid}" aria-haspopup="listbox" aria-labelledby="{fid}_lbl" '
+        f'aria-controls="{fid}_list"{' aria-required="true"' if required else ""}>Select One</button>'
+        f'<ul id="{fid}_list" role="listbox" hidden>{opts}</ul>'
+        f'<input type="hidden" name="{fid}" id="{fid}_value"></div>'
+    )
+
+
+PAGES["/wd/job"] = _page("Software Engineer - Workco", '<p>Build services.</p><a id="apply" href="/wd/login">Apply</a>')
+PAGES["/wd/login"] = _page(
+    "Sign In - Workco",
+    """
+<label for="wd_email">Email Address<abbr>*</abbr></label><input id="wd_email" type="email" aria-required="true">
+<label for="wd_pw">Password<abbr>*</abbr></label><input id="wd_pw" type="password" aria-required="true">
+<button type="button" id="signin" onclick="location.href='/wd/apply/1'">Sign In</button>""",
+)
+PAGES["/wd/apply/1"] = _page(
+    "My Information - Workco",
+    """
+<label for="input-1">Given Name(s)<abbr>*</abbr></label><input id="input-1" aria-required="true">
+<label for="input-2">Family Name<abbr>*</abbr></label><input id="input-2" aria-required="true">
+<label for="input-3">Email Address<abbr>*</abbr></label><input id="input-3" type="email" aria-required="true">
+<label for="input-4">Phone Number<abbr>*</abbr></label><input id="input-4" type="tel" aria-required="true">
+"""
+    + _wd_listbox("wd_country", "Country", ["Canada", "India", "Poland"], True)
+    + """
+<button type="button" id="next" onclick="location.href='/wd/apply/2'">Save and Continue</button>"""
+    + _WD_LISTBOX_JS,
+)
+PAGES["/wd/apply/2"] = _page(
+    "Application Questions - Workco",
+    """
+<form method="post" action="/wd/submit" enctype="multipart/form-data">
+"""
+    + _wd_listbox(
+        "wd_sponsor",
+        "Will you now or in the future require sponsorship for a visa to remain in your current location?",
+        ["Yes", "No"],
+        True,
+    )
+    + """
+<div><div id="resume_caption">Resume/CV<abbr>*</abbr></div>
+  <label>Select files<input id="wd_resume" name="resume" type="file" style="opacity:0;width:1px"></label></div>
+<label for="input-9">How did you hear about us?</label><input id="input-9" name="source">
+<label for="input-10">Why are you interested in this role?<abbr>*</abbr></label><textarea id="input-10" name="why" aria-required="true"></textarea>
+<button type="submit">Submit</button></form>"""
+    + _WD_LISTBOX_JS,
+)
+PAGES["/wd/done"] = _page("Done - Workco", "<p>Congratulations! Your application has been submitted.</p>")
+
+
 @dataclass
 class Submission:
     path: str
@@ -274,6 +343,9 @@ class FakePortal:
                         else:
                             fields[str(name)] = payload.decode(errors="replace")
                 portal.submissions.append(Submission(self.path, fields, files))
+                if self.path == "/wd/submit":
+                    self._send(303, headers={"Location": "/wd/done"})
+                    return
                 if self.path == "/apply-slow":
                     time.sleep(3)
                     self._send(200, _page("Processing", "<p>Please wait...</p>"))

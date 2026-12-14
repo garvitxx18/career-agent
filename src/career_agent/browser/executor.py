@@ -199,47 +199,7 @@ class FormExecutor:
         return problems
 
     async def _fill_one(self, p: FieldPlan) -> None:
-        loc = self._page.locator(p.key)
-        if p.kind is FieldKind.FILE:
-            if self._resume is None:
-                raise ValueError("no resume artifact")
-            await loc.set_input_files(str(self._resume), timeout=5_000)
-        elif p.kind is FieldKind.SELECT:
-            await loc.select_option(label=p.value, timeout=5_000)
-        elif p.kind is FieldKind.RADIO:
-            idx: int = await loc.evaluate_all(
-                "(els, want) => els.findIndex(e => ((e.labels && e.labels[0] ? e.labels[0].textContent : e.value)"
-                " || '').replace(/\\s+/g,' ').trim().toLowerCase() === want.toLowerCase())",
-                p.value,
-            )
-            if idx < 0:
-                raise ValueError("radio option not found")
-            await loc.nth(idx).check(timeout=5_000)
-        elif p.kind is FieldKind.CHECKBOX:
-            if (p.value or "").lower() in ("yes", "true", "checked"):
-                await loc.first.check(timeout=5_000)
-        elif p.kind is FieldKind.COMBOBOX:
-            await loc.click(timeout=5_000)
-            await loc.fill(p.value or "", timeout=5_000) if await loc.evaluate(
-                "e => e.tagName === 'INPUT'"
-            ) else await self._page.keyboard.type(p.value or "")
-            opt = self._page.get_by_role("option", name=p.value or "", exact=True)
-            if await opt.count() == 0 and p.value:
-                # "India" vs "India +91" (phone-country pickers): accept an option that starts with the value
-                opt = self._page.get_by_role("option", name=re.compile(rf"^{re.escape(p.value)}\b", re.I))
-                if await opt.count() != 1:
-                    opt = self._page.get_by_role("option", name=p.value, exact=True)
-            if await opt.count() == 0 and DECLINE_VALUE.search(p.value or ""):
-                # "Decline to self-identify": open the full list and pick this form's decline wording
-                await loc.fill("", timeout=5_000)
-                await loc.press("ArrowDown")
-                opt = self._page.get_by_role("option", name=DECLINE_OPTION)
-            if await opt.count() == 0:
-                await self._page.keyboard.press("Escape")
-                raise ValueError("combobox option not found")
-            await opt.first.click(timeout=5_000)
-        else:
-            await loc.fill(p.value or "", timeout=5_000)
+        await fill_field(self._page, p, self._resume)
 
     # ------------------------------------------------------------ validate
 
@@ -303,3 +263,49 @@ class FormExecutor:
             "confirmation_text",
             {"final_url": self._page.url.split("?")[0], "phrase": m.group(0) if m else ""},
         )
+
+
+async def fill_field(page: Page, p: FieldPlan, resume: Path | None) -> None:
+    """Fill one planned field. Shared by the executor and the assisted window. Never clicks submit."""
+    loc = page.locator(p.key)
+    if p.kind is FieldKind.FILE:
+        if resume is None:
+            raise ValueError("no resume artifact")
+        await loc.set_input_files(str(resume), timeout=5_000)
+    elif p.kind is FieldKind.SELECT:
+        await loc.select_option(label=p.value, timeout=5_000)
+    elif p.kind is FieldKind.RADIO:
+        idx: int = await loc.evaluate_all(
+            "(els, want) => els.findIndex(e => ((e.labels && e.labels[0] ? e.labels[0].textContent : e.value)"
+            " || '').replace(/\\s+/g,' ').trim().toLowerCase() === want.toLowerCase())",
+            p.value,
+        )
+        if idx < 0:
+            raise ValueError("radio option not found")
+        await loc.nth(idx).check(timeout=5_000)
+    elif p.kind is FieldKind.CHECKBOX:
+        if (p.value or "").lower() in ("yes", "true", "checked"):
+            await loc.first.check(timeout=5_000)
+    elif p.kind is FieldKind.COMBOBOX:
+        await loc.click(timeout=5_000)
+        if await loc.evaluate("e => e.tagName === 'INPUT'"):
+            await loc.fill(p.value or "", timeout=5_000)  # typing filters the list
+        # a button-style dropdown (Workday) just opens its list: nothing is typed into it
+        opt = page.get_by_role("option", name=p.value or "", exact=True)
+        if await opt.count() == 0 and p.value:
+            # "India" vs "India +91" (phone-country pickers): accept an option that starts with the value
+            opt = page.get_by_role("option", name=re.compile(rf"^{re.escape(p.value)}\b", re.I))
+            if await opt.count() != 1:
+                opt = page.get_by_role("option", name=p.value, exact=True)
+        if await opt.count() == 0 and DECLINE_VALUE.search(p.value or ""):
+            # "Decline to self-identify": open the full list and pick this form's decline wording
+            if await loc.evaluate("e => e.tagName === 'INPUT'"):
+                await loc.fill("", timeout=5_000)
+                await loc.press("ArrowDown")
+            opt = page.get_by_role("option", name=DECLINE_OPTION)
+        if await opt.count() == 0:
+            await page.keyboard.press("Escape")
+            raise ValueError("combobox option not found")
+        await opt.first.click(timeout=5_000)
+    else:
+        await loc.fill(p.value or "", timeout=5_000)

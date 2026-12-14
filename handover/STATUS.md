@@ -1,6 +1,6 @@
 # STATUS: Career Agent
 
-**Updated:** 2026-12-13 (Asia/Kolkata) · **Milestone:** M05 browser executor built and tested on a fake portal; live read-only inspection pending · **Branches:** `main` (M00–M03 merged), `feature/m05-browser` (M05) · **Remote:** `garvitxx18/career-agent` (private)
+**Updated:** 2026-12-13 (Asia/Kolkata) · **Milestone:** M06 dashboard + assisted apply built and tested on fake sites; owner trial pending · **Branches:** `main` (M00–M03 merged), `feature/m05-browser` (M05) · **Remote:** `garvitxx18/career-agent` (private)
 
 ## M05: browser / form executor (`feature/m05-browser`)
 
@@ -16,6 +16,22 @@ Details: `docs/research/M05_BROWSER_EXECUTOR.md`. Owner decision 2026-12-14: rea
 Tests (2026-12-14, cloud workspace): **428 passed, 15 skipped**; 19 browser tests on the fake portal; ruff, mypy --strict clean. 5 deliberate breaks of safety checks were each caught (one only after the dry-run test was strengthened). CI now installs Chromium.
 **Evidence class:** synthetic for fill/submit. **Live read-only (2026-12-14):** 4 postings inspected (2 closed GitLab jobs, 1 GitLab form, 1 Lever form with hCaptcha); 11 write attempts by the Lever page blocked; nothing typed or sent. 6 mapping/inspection defects found and fixed (see M05 doc).
 Next: owner runs the read-only inspection on 3–5 shortlisted postings; then mapping fixes from what real forms ask, then M06 (durable workflow, approvals, dashboard).
+
+## M06: dashboard and assisted apply (`feature/m06-assisted`)
+
+Owner decision 2026-12-14 (ADR-0008): Apply opens a visible window that fills known fields; the owner does sign-in, CAPTCHA, new questions and Submit. Runbook: `docs/runbooks/DASHBOARD.md`.
+
+| Delivered | Notes |
+|---|---|
+| Local database | `SqliteStore` (~/.career-agent/state.db), same transaction rules; passes all 30 store/service contract tests |
+| Refresh pipeline | `scripts/refresh.py`: discovery → prefilter → capped, cached Gemini match → saved job summaries |
+| Assisted window | `browser/assisted.py`: per-site saved sign-in; fills each page as it appears (incl. Workday-style multi-step and button dropdowns); never submits, never types passwords, never overwrites the owner; fills only on the posting's site; detects confirmation |
+| Dashboard | `scripts/dashboard.py` on 127.0.0.1: jobs inbox (top / held / all), job detail, add a job by link, Apply, applications, "Did you submit it?", mode switch, stop switch; CSRF + origin check; all job text escaped |
+| Policy | `ASSISTED_FILL` action; evidence = confirmation page or owner's "I submitted it" |
+
+Tests (2026-12-14): see the M06 PR; all synthetic (fake Workday-style and Greenhouse-style sites; fake window for dashboard tests). Mutation checks: 13 safety rules, all caught (password rule only after a new test).
+Pending owner: run refresh + dashboard, try Apply on 1–2 real jobs (you submit).
+Not yet: Gmail-based confirmation for applications closed without a confirmation page; per-job "Why us?" drafts; Workday companies in the registry (add via "Add a job" needs the company in the registry first).
 
 ## Owner rule: sponsorship (2026-12-14, `feature/sponsorship-rule`)
 Any job outside India → "Yes, I will require sponsorship"; India → "No". Job countries are read from the posting's location in the listing API; unknown or India+other mixes go to the owner. 18 tests; 2 mutants caught.

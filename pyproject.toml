@@ -19,6 +19,7 @@ dependencies = [
   "keyring>=25.7,<26",
   "google-auth-oauthlib>=1.5,<2",
   "playwright>=1.5",
+  "python-multipart>=0.0.20,<1",
 ]
 
 [project.optional-dependencies]

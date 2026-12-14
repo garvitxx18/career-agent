@@ -117,7 +117,12 @@ class ApplicationService:
                     to_state=to_state,
                     actor=actor,
                     submission_attempted=app.submission_attempted,
-                    has_evidence=bool(evidence.get("receipt_id") or evidence.get("confirmation_message_id")),
+                    has_evidence=bool(
+                        evidence.get("receipt_id")
+                        or evidence.get("confirmation_message_id")
+                        or evidence.get("confirmation_page")  # confirmation page seen in the assisted window
+                        or (actor is Actor.OWNER and evidence.get("owner_attested"))  # "I submitted it"
+                    ),
                 )
             )
             now = self._now()

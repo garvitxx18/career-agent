@@ -87,3 +87,4 @@ class ExternalAction(StrEnum):
     CREATE_ACCOUNT = "CREATE_ACCOUNT"
     FILL_DRAFT = "FILL_DRAFT"
     SUBMIT = "SUBMIT"
+    ASSISTED_FILL = "ASSISTED_FILL"  # fill in the owner's visible window; the owner clicks Submit (ADR-0008)

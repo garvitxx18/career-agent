@@ -63,7 +63,7 @@ _EXTRACT = r"""
     return null;
   };
   const out = []; const groups = {};
-  for (const el of document.querySelectorAll('input, select, textarea, [role="combobox"]')) {
+  for (const el of document.querySelectorAll('input, select, textarea, [role="combobox"], button[aria-haspopup="listbox"]')) {
     if (el.tagName === 'INPUT' && ['hidden','submit','button','reset','image'].includes(el.type)) continue;
     if (el.disabled || !vis(el)) continue;
     const required = !!(el.required || el.getAttribute('aria-required') === 'true');
@@ -75,7 +75,8 @@ _EXTRACT = r"""
       continue;
     }
     const key = sel(el); if (!key) continue;
-    const kind = el.getAttribute('role') === 'combobox' && el.tagName !== 'SELECT' ? 'combobox'
+    const listy = el.getAttribute('role') === 'combobox' || el.getAttribute('aria-haspopup') === 'listbox';
+    const kind = listy && el.tagName !== 'SELECT' ? 'combobox'
       : el.tagName === 'SELECT' ? 'select' : el.tagName === 'TEXTAREA' ? 'textarea' : (el.type || 'text');
     const f = {key, label: labelOf(el), kind, required, options: []};
     if (el.tagName === 'SELECT') f.options = Array.from(el.options).filter(o => o.value !== '').map(o => clean(o.textContent));
@@ -165,7 +166,8 @@ _FILLED = r"""
   let filled;
   if (e.type === 'radio' || e.type === 'checkbox') filled = els.some(x => x.checked);
   else if (e.type === 'file') filled = e.files && e.files.length > 0;
-  else if (e.getAttribute('role') === 'combobox' && e.tagName !== 'INPUT') filled = !!(e.getAttribute('data-value') || e.textContent.trim());
+  else if ((e.getAttribute('role') === 'combobox' || e.getAttribute('aria-haspopup') === 'listbox') && e.tagName !== 'INPUT')
+    filled = !!(e.getAttribute('data-value') || (e.textContent.trim() && !/^select\b/i.test(e.textContent.trim())));
   else filled = (e.value || '').trim().length > 0;
   const valid = els.every(x => typeof x.checkValidity !== 'function' || x.checkValidity());
   return {key: k, present: true, filled, valid};
