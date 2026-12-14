@@ -7,6 +7,7 @@ profile, so re-running is free for jobs that did not change.
 from __future__ import annotations
 
 from collections import Counter
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date
 
@@ -60,14 +61,19 @@ def refresh(
     max_llm: int,
     today: date,
     only: list[str] | None = None,
+    progress: Callable[[str], None] = lambda _msg: None,
 ) -> RefreshReport:
     report = RefreshReport()
-    for cid in only or list(companies):
+    targets = only or list(companies)
+    for i, cid in enumerate(targets, 1):
+        progress(f"[{i}/{len(targets)}] {cid} ...")
         r = discovery.run_company(cid)
         report.companies[cid] = str(r.status)
+        progress(f"[{i}/{len(targets)}] {cid}: {r.status} postings={r.postings}")
 
     jobs = [j for j in discovery.jobs() if not only or j.company_id in only]
     report.open_jobs = len(jobs)
+    progress(f"prefiltering {len(jobs)} open jobs and saving summaries ...")
     budget = max_llm
     # Matching order: PASS before REVIEW, newest first, so the cap spends on the likeliest fits.
     gated = [(j, prefilter(j, companies[j.company_id], profile, today)) for j in jobs]
@@ -87,6 +93,8 @@ def refresh(
             cached = store.get(MATCHES, matcher.cache_key(job)) is not None  # same content + profile: free
             if cached or budget > 0:
                 try:
+                    if not cached:
+                        progress(f"scoring with Gemini: {job.title[:70]} ({job.company_id})")
                     match = matcher.evaluate(job, companies[job.company_id])
                     budget -= 0 if cached else 1
                     report.matched += 1

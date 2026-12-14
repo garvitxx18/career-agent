@@ -58,7 +58,18 @@ def main() -> int:
         gw = LLMGateway(VertexGeminiBackend(project=settings.gcp_project), store)
         matcher = MatchService(gw, store, profile, model=args.model)
     try:
-        r = refresh(store, disc, by_id, profile, matcher, args.max_llm, date.today(), args.companies)
+        print("Refreshing (first run takes a few minutes; later runs are quicker) ...", flush=True)
+        r = refresh(
+            store,
+            disc,
+            by_id,
+            profile,
+            matcher,
+            args.max_llm,
+            date.today(),
+            args.companies,
+            progress=lambda m: print("  " + m, flush=True),
+        )
     finally:
         fetcher.close()
     ok = sum(1 for s in r.companies.values() if s in ("OK", "SUSPICIOUS"))

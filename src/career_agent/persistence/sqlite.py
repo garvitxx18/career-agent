@@ -82,6 +82,7 @@ class SqliteStore:
         if conn is None:
             conn = sqlite3.connect(self._path, timeout=30, isolation_level=None)
             conn.execute("PRAGMA journal_mode=WAL")
+            conn.execute("PRAGMA synchronous=NORMAL")  # safe with WAL; avoids a disk flush per small write
             self._local.conn = conn
         return conn
 
