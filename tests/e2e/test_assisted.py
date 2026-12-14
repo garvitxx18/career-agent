@@ -101,7 +101,12 @@ def test_workday_style_flow_owner_submits(portal: FakePortal, tmp_path: Path) ->
             " document.getElementById('input-4').value]"
         )
         await p1.click("#next")
-        p2 = await _page_when(s, "/wd/apply/2", "() => wd_sponsor.dataset.value && wd_resume.files.length === 1")
+        p2 = await _page_when(
+            s,
+            "/wd/apply/2",
+            "() => wd_sponsor.dataset.value && wd_resume.files.length === 1"
+            " && document.getElementById('input-9').value !== ''",
+        )
         seen["sponsor"] = await p2.evaluate("() => wd_sponsor.dataset.value")
         seen["source"] = await p2.evaluate("() => document.getElementById('input-9').value")
         seen["subs_before_owner_click"] = len(portal.submissions)
